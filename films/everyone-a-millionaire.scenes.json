@@ -1,0 +1,6976 @@
+{
+  "format": "inkline",
+  "title": "What If Everyone in America Woke Up With $1 Million?",
+  "fps": 30,
+  "palette": {
+    "paper": "#F3EEE3",
+    "ink": "#1E1B18",
+    "a": "#2E6B3F",
+    "b": "#9C3D2E"
+  },
+  "spine": "none",
+  "voices": {
+    "narrator": "aura-2-zeus-en"
+  },
+  "vo_file": null,
+  "music_file": null,
+  "sfx": true,
+  "counter": {
+    "label": "1 slice at Rosa's",
+    "value": "$3.50",
+    "at": 0.4
+  },
+  "sources": [
+    {
+      "outlet": "Federal Reserve / FRED",
+      "finding": "M2 money stock, roughly $23.5T (script figure)"
+    },
+    {
+      "outlet": "al-Umari, Masalik al-absar (c. 1340)",
+      "finding": "Mansa Musa's 1324 gold depressed its value in Cairo"
+    },
+    {
+      "outlet": "Richard Cantillon, Essai sur la nature du commerce en general (1755)",
+      "finding": "Cantillon effect"
+    },
+    {
+      "outlet": "St. Louis Fed",
+      "finding": "M2 grew 26.9% year over year in February 2021"
+    },
+    {
+      "outlet": "US Bureau of Labor Statistics",
+      "finding": "CPI up 9.1% year over year in June 2022, largest since 1981"
+    },
+    {
+      "outlet": "Steve Hanke, Cato Institute",
+      "finding": "Zimbabwe monthly inflation peaked at 79.6 billion percent (Nov 2008)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s001",
+      "strip_x": 0,
+      "vo": "What if everyone in America woke up with a million dollars?",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 560,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.65,
+          "face": 1,
+          "holding": "phone"
+        },
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 1180,
+          "y": 900,
+          "at": 0.6,
+          "scale": 1,
+          "h": 150,
+          "w": 240
+        },
+        {
+          "type": "note",
+          "text": "?",
+          "x": 1120,
+          "y": 560,
+          "at": 1.4,
+          "size": 140,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 1,
+          "pose": "think",
+          "look": 1
+        },
+        {
+          "who": "leo",
+          "at": 3.12,
+          "look": 1
+        }
+      ],
+      "transition_in": "none",
+      "t_start": 0,
+      "t_end": 4.85
+    },
+    {
+      "id": "s002",
+      "strip_x": 0,
+      "vo": "It's six forty-two on a Tuesday morning.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "6:42 AM",
+          "x": 980,
+          "y": 330,
+          "at": 0.3,
+          "size": 84,
+          "life": 2
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.1,
+          "pose": "phone"
+        },
+        {
+          "who": "leo",
+          "at": 1.78,
+          "look": 1
+        }
+      ],
+      "camera": {
+        "zoom": 1.1,
+        "focus": [
+          860,
+          560
+        ]
+      },
+      "t_start": 4.85,
+      "t_end": 8.1
+    },
+    {
+      "id": "s003",
+      "strip_x": 0,
+      "vo": "Leo is twenty-four.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "calendar",
+          "x": 1050,
+          "y": 380,
+          "at": 0.2,
+          "scale": 1.1,
+          "text": "24",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "wave",
+          "mood": "happy",
+          "look": 1
+        }
+      ],
+      "t_start": 8.1,
+      "t_end": 9.75
+    },
+    {
+      "id": "s004",
+      "strip_x": 0,
+      "vo": "He drives deliveries,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "box",
+          "x": 1100,
+          "y": 900,
+          "at": 0.1,
+          "scale": 0.9
+        },
+        {
+          "type": "prop",
+          "kind": "box",
+          "x": 1130,
+          "y": 747,
+          "at": 0.5,
+          "scale": 0.7
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.2,
+          "pose": "point",
+          "mood": "neutral"
+        }
+      ],
+      "t_start": 9.75,
+      "t_end": 11.4
+    },
+    {
+      "id": "s005",
+      "strip_x": 0,
+      "vo": "and his checking account says two hundred twelve dollars and eight cents.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$212.08",
+          "x": 980,
+          "y": 330,
+          "at": 0.6,
+          "size": 96,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "phone",
+          "mood": "worried"
+        },
+        {
+          "who": "leo",
+          "at": 2.6,
+          "look": 1
+        },
+        {
+          "who": "leo",
+          "at": 1.6,
+          "look": 1
+        },
+        {
+          "who": "leo",
+          "at": 3.92,
+          "look": -1
+        }
+      ],
+      "camera": {
+        "zoom": 1.2,
+        "focus": [
+          760,
+          560
+        ]
+      },
+      "t_start": 11.4,
+      "t_end": 16.65
+    },
+    {
+      "id": "s006",
+      "strip_x": 0,
+      "vo": "He's already done the math on this week.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "gas $40",
+          "x": 1000,
+          "y": 300,
+          "at": 0.4,
+          "size": 64,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "lunch $12",
+          "x": 1000,
+          "y": 390,
+          "at": 1.3,
+          "size": 64,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "think"
+        }
+      ],
+      "t_start": 16.65,
+      "t_end": 20.3
+    },
+    {
+      "id": "s007",
+      "strip_x": 0,
+      "vo": "He can afford gas, or he can afford lunch.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "pump",
+          "x": 1420,
+          "y": 900,
+          "at": 0.1,
+          "scale": 0.8
+        },
+        {
+          "type": "prop",
+          "kind": "pizza",
+          "x": 1650,
+          "y": 560,
+          "at": 1.6,
+          "scale": 0.6
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.2,
+          "pose": "open_hands",
+          "mood": "worried"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "focus": [
+          960,
+          540
+        ]
+      },
+      "t_start": 20.3,
+      "t_end": 24.35
+    },
+    {
+      "id": "s008",
+      "strip_x": 0,
+      "vo": "Not both.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "pick one",
+          "x": 1000,
+          "y": 480,
+          "at": 0.2,
+          "size": 70,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        }
+      ],
+      "t_start": 24.35,
+      "t_end": 25.95
+    },
+    {
+      "id": "s009",
+      "strip_x": 1,
+      "vo": "His phone buzzes.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 560,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "phone",
+          "mood": "sad",
+          "at": 0,
+          "scale": 1.65,
+          "face": 1,
+          "holding": "phone"
+        },
+        {
+          "type": "prop",
+          "kind": "phone",
+          "x": 1080,
+          "y": 520,
+          "at": 0.2,
+          "scale": 1.5
+        },
+        {
+          "type": "note",
+          "text": "bzz bzz",
+          "x": 1180,
+          "y": 330,
+          "at": 0.5,
+          "size": 60,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.6,
+          "pose": "phone",
+          "mood": "neutral",
+          "look": 1
+        }
+      ],
+      "t_start": 25.95,
+      "t_end": 27.6
+    },
+    {
+      "id": "s010",
+      "strip_x": 1,
+      "vo": "Deposit received: one million dollars.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "+$1,000,000.00",
+          "x": 830,
+          "y": 260,
+          "at": 0.3,
+          "size": 84,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.2,
+          "pose": "phone_shock",
+          "mood": "surprised"
+        }
+      ],
+      "camera": {
+        "zoom": 1.2,
+        "focus": [
+          820,
+          520
+        ]
+      },
+      "t_start": 27.6,
+      "t_end": 30.05
+    },
+    {
+      "id": "s011",
+      "strip_x": 1,
+      "vo": "He refreshes the app.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "refresh...",
+          "x": 820,
+          "y": 360,
+          "at": 0.2,
+          "size": 56,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "phone",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 30.05,
+      "t_end": 32.1
+    },
+    {
+      "id": "s012",
+      "strip_x": 1,
+      "vo": "Still there.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "open_hands",
+          "mood": "surprised"
+        },
+        {
+          "who": "leo",
+          "at": 0.8,
+          "mood": "happy"
+        }
+      ],
+      "t_start": 32.1,
+      "t_end": 33.7
+    },
+    {
+      "id": "s013",
+      "strip_x": 1,
+      "vo": "He calls his mom.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "mom",
+          "x": 1480,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#8A8A8A",
+            "hairStyle": "bun",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "phone",
+          "mood": "neutral",
+          "at": 0.5,
+          "scale": 1.55,
+          "face": -1,
+          "holding": "phone"
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "phone",
+          "mood": "happy"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "focus": [
+          960,
+          540
+        ]
+      },
+      "t_start": 33.7,
+      "t_end": 35.75
+    },
+    {
+      "id": "s014",
+      "strip_x": 1,
+      "vo": "Hers says the same thing.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "+$1,000,000",
+          "x": 1180,
+          "y": 270,
+          "at": 0.6,
+          "size": 60,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "mom",
+          "at": 0.2,
+          "pose": "phone_shock",
+          "mood": "surprised"
+        }
+      ],
+      "t_start": 35.75,
+      "t_end": 38.2
+    },
+    {
+      "id": "s015",
+      "strip_x": 2,
+      "vo": "So does his landlord's, his boss's,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "landlord",
+          "x": 360,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#3A2A1E",
+            "hairStyle": "bald",
+            "shirt": "#34495E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "phone_shock",
+          "mood": "surprised",
+          "at": 0,
+          "scale": 1.4,
+          "face": 1,
+          "holding": "phone"
+        },
+        {
+          "type": "actor",
+          "who": "boss",
+          "x": 720,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5F6B3A",
+            "pants": "#2F3B52"
+          },
+          "pose": "phone_shock",
+          "mood": "surprised",
+          "at": 0.9,
+          "scale": 1.4,
+          "face": -1,
+          "holding": "phone"
+        }
+      ],
+      "cues": [],
+      "t_start": 38.2,
+      "t_end": 41.05
+    },
+    {
+      "id": "s016",
+      "strip_x": 2,
+      "vo": "and the account of every single person in the United States.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c0",
+          "x": 1060,
+          "y": 900,
+          "look": {
+            "skin": "#F0C8A0",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#E3B341",
+            "pants": "#34495E"
+          },
+          "pose": "celebrate",
+          "mood": "happy",
+          "at": 0.2,
+          "scale": 1.2,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "c1",
+          "x": 1290,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#A44A3F",
+            "pants": "#2B2B2B"
+          },
+          "pose": "phone_shock",
+          "mood": "surprised",
+          "at": 0.6,
+          "scale": 1.2,
+          "face": -1,
+          "holding": "phone"
+        },
+        {
+          "type": "actor",
+          "who": "c2",
+          "x": 1520,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9A24B",
+            "hairStyle": "long",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "celebrate",
+          "mood": "happy",
+          "at": 1,
+          "scale": 1.2,
+          "face": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "landlord",
+          "at": 1.4,
+          "pose": "celebrate",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 41.05,
+      "t_end": 45.9
+    },
+    {
+      "id": "s017",
+      "strip_x": 2,
+      "vo": "Babies, grandparents, everyone.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "ages 0 to 100",
+          "x": 760,
+          "y": 300,
+          "at": 0.3,
+          "size": 70,
+          "side": "a"
+        }
+      ],
+      "cues": [
+        {
+          "who": "boss",
+          "at": 0,
+          "pose": "celebrate",
+          "mood": "happy"
+        },
+        {
+          "who": "c1",
+          "at": 0.6,
+          "pose": "celebrate",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 45.9,
+      "t_end": 47.55
+    },
+    {
+      "id": "s018",
+      "strip_x": 3,
+      "vo": "About three hundred forty-two million people,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "checkgrid",
+          "total": 40,
+          "filled": 40,
+          "cols": 10,
+          "x": 260,
+          "y": 260,
+          "at": 0.2,
+          "side": "a",
+          "scale": 1
+        },
+        {
+          "type": "note",
+          "text": "each box: 8.5 million",
+          "x": 1060,
+          "y": 420,
+          "at": 1.6,
+          "size": 60
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 47.55,
+      "t_end": 50.4
+    },
+    {
+      "id": "s019",
+      "strip_x": 3,
+      "vo": "all waking up as millionaires at exactly the same moment.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "7:00:00 AM",
+          "x": 1060,
+          "y": 560,
+          "at": 0.3,
+          "size": 80,
+          "side": "b"
+        },
+        {
+          "type": "note",
+          "text": "same second",
+          "x": 1060,
+          "y": 680,
+          "at": 1.6,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 50.4,
+      "t_end": 54.85
+    },
+    {
+      "id": "s020",
+      "strip_x": 4,
+      "vo": "Don't ask who sent it.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 620,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "shrug",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.65,
+          "face": 1
+        },
+        {
+          "type": "note",
+          "text": "sender: ???",
+          "x": 1050,
+          "y": 330,
+          "at": 0.3,
+          "size": 72,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 54.85,
+      "t_end": 57.3
+    },
+    {
+      "id": "s021",
+      "strip_x": 4,
+      "vo": "This is a what-if.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "PRETEND",
+          "x": 1150,
+          "y": 470,
+          "at": 0.3,
+          "side": "a",
+          "rotate": -8
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "open_hands",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 57.3,
+      "t_end": 59.35
+    },
+    {
+      "id": "s022",
+      "strip_x": 4,
+      "vo": "The money is real, it's spendable,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 1180,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1,
+          "h": 180,
+          "w": 240
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1480,
+          "y": 650,
+          "at": 1,
+          "scale": 1.1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "point",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 59.35,
+      "t_end": 62.2
+    },
+    {
+      "id": "s023",
+      "strip_x": 4,
+      "vo": "and there's nothing hidden in the fine print.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "no catch",
+          "x": 1010,
+          "y": 300,
+          "at": 0.4,
+          "size": 74,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "arms_crossed",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 62.2,
+      "t_end": 65.85
+    },
+    {
+      "id": "s024",
+      "strip_x": 4,
+      "vo": "The problem is everything that happens next.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "think",
+          "mood": "worried"
+        },
+        {
+          "who": "leo",
+          "at": 1.6,
+          "look": 1
+        }
+      ],
+      "camera": {
+        "zoom": 1.35,
+        "focus": [
+          660,
+          500
+        ]
+      },
+      "t_start": 65.85,
+      "t_end": 69.1
+    },
+    {
+      "id": "s025",
+      "strip_x": 5,
+      "vo": "Keep an eye on that pizza slice in the corner of the screen.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "pizza",
+          "x": 720,
+          "y": 470,
+          "at": 0.2,
+          "scale": 1.9
+        },
+        {
+          "type": "note",
+          "text": "look up there",
+          "x": 1060,
+          "y": 300,
+          "at": 1.4,
+          "size": 70,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "ink_flood",
+      "t_start": 69.1,
+      "t_end": 74.75
+    },
+    {
+      "id": "s026",
+      "strip_x": 5,
+      "vo": "Right now it costs three dollars and fifty cents at Rosa's,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "oven",
+          "x": 1440,
+          "y": 900,
+          "at": 0.1,
+          "scale": 0.85
+        },
+        {
+          "type": "actor",
+          "who": "rosa",
+          "x": 1080,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#2B1D16",
+            "hairStyle": "long",
+            "shirt": "#9C3D2E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "wave",
+          "mood": "happy",
+          "at": 0.4,
+          "scale": 1.55,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 74.75,
+      "t_end": 79.6
+    },
+    {
+      "id": "s027",
+      "strip_x": 5,
+      "vo": "the pizza place on Leo's corner.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "est. 1998",
+          "x": 1240,
+          "y": 360,
+          "at": 0.3,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "hands_hips",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 79.6,
+      "t_end": 82.45
+    },
+    {
+      "id": "s028",
+      "strip_x": 5,
+      "vo": "By the end of this video, that price is going to tell you whether everybody really got rich.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "watch it",
+          "x": 1450,
+          "y": 400,
+          "at": 3,
+          "size": 64,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "point_up",
+          "mood": "neutral"
+        },
+        {
+          "who": "rosa",
+          "at": 3.6,
+          "pose": "arms_crossed",
+          "look": 1
+        }
+      ],
+      "t_start": 82.45,
+      "t_end": 90.1
+    },
+    {
+      "id": "s029",
+      "strip_x": 6,
+      "vo": "Seven fifteen A M.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 520,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "phone",
+          "mood": "happy",
+          "at": 0,
+          "scale": 1.65,
+          "face": 1,
+          "holding": "phone"
+        },
+        {
+          "type": "note",
+          "text": "7:15 AM",
+          "x": 1000,
+          "y": 320,
+          "at": 0.2,
+          "size": 84,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 90.1,
+      "t_end": 92.15
+    },
+    {
+      "id": "s030",
+      "strip_x": 6,
+      "vo": "Leo does what a lot of people would do first.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "think"
+        },
+        {
+          "who": "leo",
+          "at": 1.5,
+          "look": 1
+        }
+      ],
+      "t_start": 92.15,
+      "t_end": 96.6
+    },
+    {
+      "id": "s031",
+      "strip_x": 6,
+      "vo": "He pays off his student loan.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "phone",
+          "x": 1080,
+          "y": 520,
+          "at": 0.2,
+          "scale": 1.4,
+          "text": "$0"
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "phone",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 96.6,
+      "t_end": 99.45
+    },
+    {
+      "id": "s032",
+      "strip_x": 6,
+      "vo": "Eighteen thousand dollars, gone in one tap.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "-$18,000",
+          "x": 1250,
+          "y": 330,
+          "at": 0.3,
+          "size": 76,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 1,
+          "pose": "celebrate",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 99.45,
+      "t_end": 102.7
+    },
+    {
+      "id": "s033",
+      "strip_x": 6,
+      "vo": "Then his credit card.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "paid",
+          "x": 1300,
+          "y": 440,
+          "at": 0.3,
+          "size": 70,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "phone",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 102.7,
+      "t_end": 104.75
+    },
+    {
+      "id": "s034",
+      "strip_x": 6,
+      "vo": "Then he sits on his kitchen floor and laughs for a while.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "ha ha ha",
+          "x": 860,
+          "y": 380,
+          "at": 0.8,
+          "size": 70,
+          "side": "a",
+          "life": 1
+        },
+        {
+          "type": "stamp",
+          "text": "FREE",
+          "x": 1350,
+          "y": 620,
+          "at": 1.8,
+          "side": "a",
+          "rotate": -6
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "sit",
+          "mood": "happy"
+        }
+      ],
+      "camera": {
+        "zoom": 1.15,
+        "focus": [
+          800,
+          600
+        ]
+      },
+      "t_start": 104.75,
+      "t_end": 110
+    },
+    {
+      "id": "s035",
+      "strip_x": 7,
+      "vo": "And in this first hour, Leo really is richer.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 460,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "hands_hips",
+          "mood": "happy",
+          "at": 0,
+          "scale": 1.65,
+          "face": 1
+        },
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 820,
+          "y": 900,
+          "at": 0.4,
+          "scale": 1,
+          "h": 200,
+          "w": 220
+        }
+      ],
+      "cues": [],
+      "t_start": 110,
+      "t_end": 114.05
+    },
+    {
+      "id": "s036",
+      "strip_x": 7,
+      "vo": "Prices haven't moved.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "pizza",
+          "x": 1220,
+          "y": 440,
+          "at": 0.2,
+          "scale": 1.1,
+          "life": 2
+        },
+        {
+          "type": "note",
+          "text": "$3.50",
+          "x": 1140,
+          "y": 700,
+          "at": 0.8,
+          "size": 80,
+          "side": "a",
+          "life": 2
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "point"
+        }
+      ],
+      "t_start": 114.05,
+      "t_end": 115.95
+    },
+    {
+      "id": "s037",
+      "strip_x": 7,
+      "vo": "Rosa's slice is still three fifty.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "open_hands",
+          "look": 1
+        }
+      ],
+      "t_start": 115.95,
+      "t_end": 118.8
+    },
+    {
+      "id": "s038",
+      "strip_x": 7,
+      "vo": "His dream car costs exactly what it cost yesterday.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "car",
+          "x": 1300,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1.25
+        },
+        {
+          "type": "note",
+          "text": "$32,000",
+          "x": 1150,
+          "y": 470,
+          "at": 1,
+          "size": 76,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.3,
+          "pose": "point",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 118.8,
+      "t_end": 122.85
+    },
+    {
+      "id": "s039",
+      "strip_x": 7,
+      "vo": "Every dollar he spends this morning buys what a dollar bought last week.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 820,
+          "y": 420,
+          "at": 0.3,
+          "scale": 1.3
+        },
+        {
+          "type": "note",
+          "text": "$1 = $1",
+          "x": 940,
+          "y": 300,
+          "at": 1.4,
+          "size": 74,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "explain"
+        },
+        {
+          "who": "leo",
+          "at": 2.8,
+          "pose": "celebrate"
+        }
+      ],
+      "t_start": 122.85,
+      "t_end": 128.5
+    },
+    {
+      "id": "s040",
+      "strip_x": 8,
+      "vo": "Nine A M.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 520,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "happy",
+          "at": 0,
+          "scale": 1.65,
+          "face": 1
+        },
+        {
+          "type": "prop",
+          "kind": "box",
+          "x": 1040,
+          "y": 900,
+          "at": 0.2,
+          "scale": 0.9
+        },
+        {
+          "type": "prop",
+          "kind": "box",
+          "x": 1060,
+          "y": 747,
+          "at": 0.4,
+          "scale": 0.7
+        },
+        {
+          "type": "note",
+          "text": "9:00 AM",
+          "x": 900,
+          "y": 330,
+          "at": 0.3,
+          "size": 84,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 128.5,
+      "t_end": 130.15
+    },
+    {
+      "id": "s041",
+      "strip_x": 8,
+      "vo": "Leo doesn't go to work.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.1,
+          "face": -1,
+          "walkTo": 320,
+          "walkDur": 1.4
+        },
+        {
+          "who": "leo",
+          "at": 1.6,
+          "pose": "arms_crossed"
+        }
+      ],
+      "t_start": 130.15,
+      "t_end": 132.6
+    },
+    {
+      "id": "s042",
+      "strip_x": 8,
+      "vo": "Neither does his boss.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "chair",
+          "x": 1420,
+          "y": 900,
+          "at": 0.1,
+          "scale": 1.1
+        },
+        {
+          "type": "actor",
+          "who": "boss",
+          "x": 1450,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5F6B3A",
+            "pants": "#2F3B52"
+          },
+          "pose": "sit",
+          "mood": "happy",
+          "at": 0.3,
+          "scale": 1.45,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "t_start": 132.6,
+      "t_end": 134.65
+    },
+    {
+      "id": "s043",
+      "strip_x": 8,
+      "vo": "Neither do a lot of people.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "CLOSED",
+          "x": 1100,
+          "y": 380,
+          "at": 0.2,
+          "size": 84,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "shrug",
+          "face": 1
+        }
+      ],
+      "t_start": 134.65,
+      "t_end": 137.5
+    },
+    {
+      "id": "s044",
+      "strip_x": 8,
+      "vo": "Why would you deliver burritos with a million dollars in the bank?",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "open_hands",
+          "mood": "happy"
+        },
+        {
+          "who": "leo",
+          "at": 2.4,
+          "pose": "shrug"
+        },
+        {
+          "who": "boss",
+          "at": 1,
+          "pose": "sit",
+          "look": 1
+        }
+      ],
+      "t_start": 137.5,
+      "t_end": 142.75
+    },
+    {
+      "id": "s045",
+      "strip_x": 8,
+      "vo": "Hold on to that,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "remember 9 AM",
+          "x": 820,
+          "y": 320,
+          "at": 0.2,
+          "size": 70,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "point_up",
+          "mood": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": 1.25,
+        "focus": [
+          700,
+          520
+        ]
+      },
+      "t_start": 142.75,
+      "t_end": 144.8
+    },
+    {
+      "id": "s046",
+      "strip_x": 8,
+      "vo": "because it ends up mattering more than anything else in this story.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "think",
+          "mood": "worried"
+        },
+        {
+          "who": "leo",
+          "at": 2.5,
+          "look": 1
+        }
+      ],
+      "t_start": 144.8,
+      "t_end": 150.05
+    },
+    {
+      "id": "s047",
+      "strip_x": 9,
+      "vo": "Noon.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1340,
+          "y": 900,
+          "at": 0,
+          "scale": 0.9
+        },
+        {
+          "type": "prop",
+          "kind": "car",
+          "x": 1340,
+          "y": 900,
+          "at": 0.3,
+          "scale": 1
+        },
+        {
+          "type": "note",
+          "text": "12:00",
+          "x": 760,
+          "y": 300,
+          "at": 0.2,
+          "size": 84,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 150.05,
+      "t_end": 151.65
+    },
+    {
+      "id": "s048",
+      "strip_x": 9,
+      "vo": "The car dealership by the highway is packed.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c0",
+          "x": 260,
+          "y": 900,
+          "look": {
+            "skin": "#F0C8A0",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#E3B341",
+            "pants": "#34495E"
+          },
+          "pose": "point",
+          "mood": "happy",
+          "at": 0.1,
+          "scale": 1.1,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "c1",
+          "x": 470,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#A44A3F",
+            "pants": "#2B2B2B"
+          },
+          "pose": "celebrate",
+          "mood": "happy",
+          "at": 0.4,
+          "scale": 1.1,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "c2",
+          "x": 680,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9A24B",
+            "hairStyle": "long",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "point",
+          "mood": "happy",
+          "at": 0.7,
+          "scale": 1.1,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "dee",
+          "x": 890,
+          "y": 900,
+          "look": {
+            "skin": "#B9805A",
+            "hair": "#2B1D16",
+            "hairStyle": "bun",
+            "shirt": "#3E7C7B",
+            "pants": "#2F3B52"
+          },
+          "pose": "phone",
+          "mood": "happy",
+          "at": 1,
+          "scale": 1.1,
+          "face": 1,
+          "holding": "phone"
+        }
+      ],
+      "cues": [],
+      "t_start": 151.65,
+      "t_end": 155.3
+    },
+    {
+      "id": "s049",
+      "strip_x": 9,
+      "vo": "So is every phone store, every airline website, every real estate app.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "SOLD OUT",
+          "x": 1080,
+          "y": 430,
+          "at": 1.6,
+          "size": 74,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0,
+          "pose": "phone"
+        },
+        {
+          "who": "c2",
+          "at": 0.8,
+          "pose": "phone"
+        },
+        {
+          "who": "c1",
+          "at": 2.4,
+          "pose": "point"
+        }
+      ],
+      "t_start": 155.3,
+      "t_end": 160.55
+    },
+    {
+      "id": "s050",
+      "strip_x": 9,
+      "vo": "Hundreds of millions of people with brand-new money are all trying to buy things on the same afternoon.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "wait: 4 hours",
+          "x": 720,
+          "y": 300,
+          "at": 3.2,
+          "size": 64,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0,
+          "pose": "celebrate"
+        },
+        {
+          "who": "dee",
+          "at": 1.2,
+          "pose": "point"
+        },
+        {
+          "who": "c1",
+          "at": 2.6,
+          "mood": "worried",
+          "pose": "arms_crossed"
+        }
+      ],
+      "t_start": 160.55,
+      "t_end": 168.2
+    },
+    {
+      "id": "s051",
+      "strip_x": 10,
+      "vo": "And the number of cars in the country didn't change overnight.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "car",
+          "x": 520,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1.1
+        },
+        {
+          "type": "note",
+          "text": "cars: same",
+          "x": 420,
+          "y": 430,
+          "at": 1.4,
+          "size": 66
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 168.2,
+      "t_end": 173.05
+    },
+    {
+      "id": "s052",
+      "strip_x": 10,
+      "vo": "Neither did the number of houses, or plane seats, or pizza ovens.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "house",
+          "x": 1010,
+          "y": 900,
+          "at": 0.1,
+          "scale": 0.85
+        },
+        {
+          "type": "prop",
+          "kind": "oven",
+          "x": 1460,
+          "y": 900,
+          "at": 1.6,
+          "scale": 0.65
+        }
+      ],
+      "cues": [],
+      "t_start": 173.05,
+      "t_end": 178.3
+    },
+    {
+      "id": "s053",
+      "strip_x": 11,
+      "vo": "The money multiplied.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 420,
+          "y": 900,
+          "at": 0.1,
+          "scale": 1,
+          "h": 60,
+          "w": 200
+        },
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 760,
+          "y": 900,
+          "at": 0.7,
+          "scale": 1,
+          "h": 560,
+          "w": 220
+        },
+        {
+          "type": "note",
+          "text": "dollars",
+          "x": 300,
+          "y": 520,
+          "at": 0.4,
+          "size": 66,
+          "side": "a"
+        }
+      ],
+      "cues": [],
+      "t_start": 178.3,
+      "t_end": 180.1
+    },
+    {
+      "id": "s054",
+      "strip_x": 11,
+      "vo": "The stuff stayed exactly the same.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "house",
+          "x": 1250,
+          "y": 900,
+          "at": 0.1,
+          "scale": 0.6
+        },
+        {
+          "type": "prop",
+          "kind": "car",
+          "x": 1560,
+          "y": 900,
+          "at": 0.6,
+          "scale": 0.75
+        },
+        {
+          "type": "note",
+          "text": "cars, homes, pizza",
+          "x": 1150,
+          "y": 420,
+          "at": 1,
+          "size": 60
+        }
+      ],
+      "cues": [],
+      "t_start": 180.1,
+      "t_end": 182.95
+    },
+    {
+      "id": "s055",
+      "strip_x": 12,
+      "vo": "Let's put a size on it.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "note",
+          "text": "how big?",
+          "x": 300,
+          "y": 280,
+          "at": 0.2,
+          "size": 74
+        }
+      ],
+      "cues": [],
+      "t_start": 182.95,
+      "t_end": 185.8
+    },
+    {
+      "id": "s056",
+      "strip_x": 12,
+      "vo": "Before this morning, all the money Americans had in cash, checking accounts and savings accounts",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 560,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1,
+          "h": 44,
+          "w": 230
+        },
+        {
+          "type": "note",
+          "text": "cash + bank",
+          "x": 300,
+          "y": 400,
+          "at": 1.8,
+          "size": 62
+        }
+      ],
+      "cues": [],
+      "t_start": 185.8,
+      "t_end": 192.25
+    },
+    {
+      "id": "s057",
+      "strip_x": 12,
+      "vo": "added up to roughly twenty-three and a half trillion dollars.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$23.5T",
+          "x": 470,
+          "y": 780,
+          "at": 0.3,
+          "size": 84,
+          "side": "a"
+        }
+      ],
+      "cues": [],
+      "t_start": 192.25,
+      "t_end": 196.7
+    },
+    {
+      "id": "s058",
+      "strip_x": 12,
+      "vo": "Economists call that number M two.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "the everyday money",
+          "x": 300,
+          "y": 520,
+          "at": 0.3,
+          "size": 58
+        }
+      ],
+      "cues": [],
+      "t_start": 196.7,
+      "t_end": 199.55
+    },
+    {
+      "id": "s059",
+      "strip_x": 12,
+      "vo": "Overnight, we just added about three hundred forty-two trillion more.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 1060,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1,
+          "h": 660,
+          "w": 230
+        },
+        {
+          "type": "note",
+          "text": "+$342T",
+          "x": 1230,
+          "y": 300,
+          "at": 1.8,
+          "size": 96,
+          "side": "b"
+        }
+      ],
+      "cues": [],
+      "camera": {
+        "zoom": 0.95,
+        "focus": [
+          900,
+          540
+        ]
+      },
+      "t_start": 199.55,
+      "t_end": 204
+    },
+    {
+      "id": "s060",
+      "strip_x": 12,
+      "vo": "That's close to fifteen times all the everyday money that existed yesterday.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "x15",
+          "x": 1300,
+          "y": 520,
+          "at": 0.4,
+          "size": 120,
+          "side": "b"
+        }
+      ],
+      "cues": [],
+      "t_start": 204,
+      "t_end": 209.25
+    },
+    {
+      "id": "s061",
+      "strip_x": 13,
+      "vo": "Day two.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "calendar",
+          "x": 300,
+          "y": 320,
+          "at": 0.1,
+          "scale": 1,
+          "text": "2"
+        },
+        {
+          "type": "prop",
+          "kind": "oven",
+          "x": 1450,
+          "y": 900,
+          "at": 0.1,
+          "scale": 0.8
+        },
+        {
+          "type": "actor",
+          "who": "rosa",
+          "x": 1120,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#2B1D16",
+            "hairStyle": "long",
+            "shirt": "#9C3D2E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "hands_hips",
+          "mood": "neutral",
+          "at": 0.2,
+          "scale": 1.55,
+          "face": -1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 380,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "happy",
+          "at": 0.3,
+          "scale": 1.55,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "ink_flood",
+      "t_start": 209.25,
+      "t_end": 210.85
+    },
+    {
+      "id": "s062",
+      "strip_x": 13,
+      "vo": "Leo goes to Rosa's for breakfast.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.1,
+          "walkTo": 700,
+          "walkDur": 1.6
+        },
+        {
+          "who": "leo",
+          "at": 1.8,
+          "pose": "wave"
+        }
+      ],
+      "t_start": 210.85,
+      "t_end": 213.7
+    },
+    {
+      "id": "s063",
+      "strip_x": 13,
+      "vo": "The slice is six dollars.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "pizza",
+          "x": 900,
+          "y": 400,
+          "at": 0.2,
+          "scale": 0.8
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.3,
+          "pose": "open_hands",
+          "mood": "surprised"
+        }
+      ],
+      "counter": "$6.00",
+      "t_start": 213.7,
+      "t_end": 216.15
+    },
+    {
+      "id": "s064",
+      "strip_x": 13,
+      "vo": "Rosa isn't being greedy.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "open_hands",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 216.15,
+      "t_end": 218.2
+    },
+    {
+      "id": "s065",
+      "strip_x": 13,
+      "vo": "Half her staff didn't show up,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "2 of 4 cooks",
+          "x": 1220,
+          "y": 330,
+          "at": 0.3,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "shrug"
+        }
+      ],
+      "t_start": 218.2,
+      "t_end": 221.05
+    },
+    {
+      "id": "s066",
+      "strip_x": 13,
+      "vo": "the line goes around the block,",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c1",
+          "x": 140,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#A44A3F",
+            "pants": "#2B2B2B"
+          },
+          "pose": "arms_crossed",
+          "mood": "angry",
+          "at": 0.1,
+          "scale": 1.2,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "c2",
+          "x": 300,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9A24B",
+            "hairStyle": "long",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "phone",
+          "mood": "worried",
+          "at": 0.4,
+          "scale": 1.2,
+          "face": 1,
+          "holding": "phone"
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "look": -1
+        }
+      ],
+      "t_start": 221.05,
+      "t_end": 223.9
+    },
+    {
+      "id": "s067",
+      "strip_x": 13,
+      "vo": "and her cheese supplier just doubled his price because his drivers quit too.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "mozzarella x2",
+          "x": 1220,
+          "y": 330,
+          "at": 0.5,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "head_hands",
+          "mood": "worried"
+        },
+        {
+          "who": "rosa",
+          "at": 2.8,
+          "pose": "think"
+        }
+      ],
+      "t_start": 223.9,
+      "t_end": 229.55
+    },
+    {
+      "id": "s068",
+      "strip_x": 13,
+      "vo": "When way more money is chasing the same amount of stuff, sellers raise prices.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "explain",
+          "mood": "neutral"
+        },
+        {
+          "who": "leo",
+          "at": 1.4,
+          "pose": "think"
+        },
+        {
+          "who": "rosa",
+          "at": 2.8,
+          "pose": "point_up"
+        }
+      ],
+      "t_start": 229.55,
+      "t_end": 235.6
+    },
+    {
+      "id": "s069",
+      "strip_x": 13,
+      "vo": "They can, and their own costs are going up at the same time.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "shrug"
+        },
+        {
+          "who": "leo",
+          "at": 1.8,
+          "pose": "slump",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 235.6,
+      "t_end": 241.25
+    },
+    {
+      "id": "s070",
+      "strip_x": 14,
+      "vo": "Economists have a dry phrase for this:",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 520,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1,
+          "h": 360,
+          "w": 230
+        },
+        {
+          "type": "prop",
+          "kind": "pizza",
+          "x": 1200,
+          "y": 640,
+          "at": 0.6,
+          "scale": 0.7
+        }
+      ],
+      "cues": [],
+      "t_start": 241.25,
+      "t_end": 244.5
+    },
+    {
+      "id": "s071",
+      "strip_x": 14,
+      "vo": "too much money chasing too few goods.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "lots of $",
+          "x": 380,
+          "y": 440,
+          "at": 0.3,
+          "size": 66,
+          "side": "a"
+        },
+        {
+          "type": "note",
+          "text": "few things",
+          "x": 1080,
+          "y": 440,
+          "at": 1.2,
+          "size": 66,
+          "side": "b"
+        }
+      ],
+      "cues": [],
+      "t_start": 244.5,
+      "t_end": 247.75
+    },
+    {
+      "id": "s072",
+      "strip_x": 14,
+      "vo": "That's inflation.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "UP",
+          "x": 860,
+          "y": 640,
+          "at": 0.3,
+          "side": "b",
+          "rotate": -6
+        }
+      ],
+      "cues": [],
+      "t_start": 247.75,
+      "t_end": 249.35
+    },
+    {
+      "id": "s073",
+      "strip_x": 15,
+      "vo": "And it's happened before, on a smaller scale.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "note",
+          "text": "1324",
+          "x": 260,
+          "y": 300,
+          "at": 0.3,
+          "size": 110,
+          "side": "b"
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 249.35,
+      "t_end": 253
+    },
+    {
+      "id": "s074",
+      "strip_x": 15,
+      "vo": "In thirteen twenty-four, Mansa Musa, the ruler of the Mali Empire, passed through Cairo on his way to Mecca.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "mansa",
+          "x": 260,
+          "y": 900,
+          "look": {
+            "skin": "#5A3A26",
+            "hair": "#E3B341",
+            "hairStyle": "cap",
+            "shirt": "#E3B341",
+            "pants": "#7A4A2E"
+          },
+          "pose": "wave",
+          "mood": "happy",
+          "at": 0.2,
+          "scale": 1.65,
+          "face": 1
+        },
+        {
+          "type": "note",
+          "text": "west Africa",
+          "x": 640,
+          "y": 250,
+          "at": 1.2,
+          "size": 60,
+          "life": 1
+        },
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1400,
+          "y": 900,
+          "at": 3.2,
+          "scale": 0.8
+        }
+      ],
+      "cues": [
+        {
+          "who": "mansa",
+          "at": 2.4,
+          "walkTo": 640,
+          "walkDur": 2.6
+        }
+      ],
+      "t_start": 253,
+      "t_end": 261.05
+    },
+    {
+      "id": "s075",
+      "strip_x": 15,
+      "vo": "His caravan reportedly carried around a hundred camel loads of gold,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "gold",
+          "x": 950,
+          "y": 860,
+          "at": 0.2,
+          "scale": 0.7,
+          "life": 2
+        },
+        {
+          "type": "prop",
+          "kind": "gold",
+          "x": 1110,
+          "y": 860,
+          "at": 0.6,
+          "scale": 0.7,
+          "life": 2
+        },
+        {
+          "type": "prop",
+          "kind": "gold",
+          "x": 1030,
+          "y": 800,
+          "at": 1,
+          "scale": 0.7,
+          "life": 2
+        },
+        {
+          "type": "note",
+          "text": "100 camels",
+          "x": 980,
+          "y": 360,
+          "at": 1.6,
+          "size": 66,
+          "life": 2
+        }
+      ],
+      "cues": [
+        {
+          "who": "mansa",
+          "at": 0,
+          "pose": "point"
+        }
+      ],
+      "t_start": 261.05,
+      "t_end": 265.9
+    },
+    {
+      "id": "s076",
+      "strip_x": 15,
+      "vo": "and he handed it out to officials all over the city.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c3",
+          "x": 1600,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "celebrate",
+          "mood": "happy",
+          "at": 0.2,
+          "scale": 1.15,
+          "face": -1
+        },
+        {
+          "type": "actor",
+          "who": "c0",
+          "x": 1200,
+          "y": 900,
+          "look": {
+            "skin": "#F0C8A0",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#E3B341",
+            "pants": "#34495E"
+          },
+          "pose": "open_hands",
+          "mood": "happy",
+          "at": 0.8,
+          "scale": 1.15,
+          "face": -1
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 960,
+          "y": 520,
+          "at": 1.2,
+          "scale": 0.9
+        }
+      ],
+      "cues": [
+        {
+          "who": "mansa",
+          "at": 0,
+          "pose": "open_hands"
+        }
+      ],
+      "t_start": 265.9,
+      "t_end": 270.75
+    },
+    {
+      "id": "s077",
+      "strip_x": 16,
+      "vo": "The fourteenth-century historian al-Umari wrote",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "clipping",
+          "source": "al-Umari",
+          "date": "Cairo, c. 1340",
+          "lines": [
+            "They spent gold until they",
+            "depressed its value in Egypt"
+          ],
+          "hl": [
+            1
+          ],
+          "x": 960,
+          "y": 520,
+          "at": 0.2,
+          "size": 62,
+          "w": 1100,
+          "rotate": -2
+        }
+      ],
+      "cues": [],
+      "t_start": 270.75,
+      "t_end": 273.2
+    },
+    {
+      "id": "s078",
+      "strip_x": 16,
+      "vo": "that they spent gold until they depressed its value in Egypt and caused its price to fall.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "and its price fell",
+          "x": 1060,
+          "y": 900,
+          "at": 2.4,
+          "size": 60,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "camera": {
+        "zoom": 1.12,
+        "focus": [
+          960,
+          580
+        ]
+      },
+      "t_start": 273.2,
+      "t_end": 280.45
+    },
+    {
+      "id": "s079",
+      "strip_x": 17,
+      "vo": "Gold, the thing everybody wanted, got cheaper,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "linechart",
+          "points": [
+            {
+              "v": 100,
+              "label": "before"
+            },
+            {
+              "v": 96
+            },
+            {
+              "v": 82
+            },
+            {
+              "v": 74,
+              "label": "after",
+              "tag": "cheaper"
+            }
+          ],
+          "x": 360,
+          "y": 300,
+          "w": 900,
+          "h": 400,
+          "at": 0.2,
+          "side": "b",
+          "draw": 45,
+          "title": "gold in Cairo",
+          "min": 60,
+          "max": 105
+        }
+      ],
+      "cues": [],
+      "t_start": 280.45,
+      "t_end": 283.7
+    },
+    {
+      "id": "s080",
+      "strip_x": 17,
+      "vo": "just because one city suddenly had a lot more of it.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "gold",
+          "x": 1480,
+          "y": 780,
+          "at": 0.2,
+          "scale": 0.7
+        },
+        {
+          "type": "prop",
+          "kind": "gold",
+          "x": 1560,
+          "y": 720,
+          "at": 0.7,
+          "scale": 0.7
+        }
+      ],
+      "cues": [],
+      "t_start": 283.7,
+      "t_end": 288.55
+    },
+    {
+      "id": "s081",
+      "strip_x": 17,
+      "vo": "One man did that.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "one caravan",
+          "x": 1380,
+          "y": 920,
+          "at": 0.2,
+          "size": 60,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 288.55,
+      "t_end": 290.6
+    },
+    {
+      "id": "s082",
+      "strip_x": 18,
+      "vo": "Now picture three hundred forty-two million people doing it at once.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "checkgrid",
+          "total": 40,
+          "filled": 40,
+          "cols": 10,
+          "x": 260,
+          "y": 260,
+          "at": 0.2,
+          "side": "b",
+          "scale": 1
+        },
+        {
+          "type": "note",
+          "text": "x 342,000,000",
+          "x": 1080,
+          "y": 470,
+          "at": 2,
+          "size": 76,
+          "side": "b"
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 290.6,
+      "t_end": 295.45
+    },
+    {
+      "id": "s083",
+      "strip_x": 19,
+      "vo": "Day five.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "calendar",
+          "x": 300,
+          "y": 320,
+          "at": 0.1,
+          "scale": 1,
+          "text": "5"
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 560,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.2,
+          "scale": 1.55,
+          "face": 1,
+          "holding": "phone"
+        },
+        {
+          "type": "actor",
+          "who": "landlord",
+          "x": 1180,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#3A2A1E",
+            "hairStyle": "bald",
+            "shirt": "#34495E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "relaxed",
+          "mood": "happy",
+          "at": 0.4,
+          "scale": 1.5,
+          "face": -1,
+          "holding": "phone"
+        }
+      ],
+      "cues": [],
+      "t_start": 295.45,
+      "t_end": 297.05
+    },
+    {
+      "id": "s084",
+      "strip_x": 19,
+      "vo": "Leo's landlord calls.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "phone"
+        },
+        {
+          "who": "landlord",
+          "at": 0.4,
+          "pose": "phone"
+        }
+      ],
+      "t_start": 297.05,
+      "t_end": 298.7
+    },
+    {
+      "id": "s085",
+      "strip_x": 19,
+      "vo": "Not about the rent.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$1,800 due",
+          "x": 820,
+          "y": 330,
+          "at": 0.2,
+          "size": 62,
+          "life": 2
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "phone",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 298.7,
+      "t_end": 300.75
+    },
+    {
+      "id": "s086",
+      "strip_x": 19,
+      "vo": "He doesn't need Leo's eighteen hundred dollars anymore.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "landlord",
+          "at": 0,
+          "pose": "shrug",
+          "mood": "happy"
+        },
+        {
+          "who": "leo",
+          "at": 1.6,
+          "mood": "surprised"
+        }
+      ],
+      "t_start": 300.75,
+      "t_end": 304.4
+    },
+    {
+      "id": "s087",
+      "strip_x": 19,
+      "vo": "He's selling the building,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1600,
+          "y": 900,
+          "at": 0.1,
+          "scale": 0.75
+        },
+        {
+          "type": "note",
+          "text": "FOR SALE",
+          "x": 1460,
+          "y": 520,
+          "at": 0.8,
+          "size": 60,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "landlord",
+          "at": 0.2,
+          "pose": "point",
+          "face": 1
+        }
+      ],
+      "t_start": 304.4,
+      "t_end": 306.45
+    },
+    {
+      "id": "s088",
+      "strip_x": 19,
+      "vo": "because everyone wants to buy a home this week and the offers are way above what it was worth on Monday.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "offer: $2.4M",
+          "x": 820,
+          "y": 230,
+          "at": 3,
+          "size": 60,
+          "side": "a"
+        },
+        {
+          "type": "note",
+          "text": "last week: $900K",
+          "x": 820,
+          "y": 300,
+          "at": 5.2,
+          "size": 56,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "landlord",
+          "at": 0,
+          "pose": "celebrate",
+          "mood": "happy"
+        },
+        {
+          "who": "leo",
+          "at": 2,
+          "pose": "open_hands",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 306.45,
+      "t_end": 315.3
+    },
+    {
+      "id": "s089",
+      "strip_x": 20,
+      "vo": "So Leo figures he'll just buy a house too.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 460,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "think",
+          "mood": "happy",
+          "at": 0,
+          "scale": 1.55,
+          "face": 1
+        },
+        {
+          "type": "prop",
+          "kind": "house",
+          "x": 1150,
+          "y": 900,
+          "at": 0.6,
+          "scale": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 315.3,
+      "t_end": 319.35
+    },
+    {
+      "id": "s090",
+      "strip_x": 20,
+      "vo": "He opens the app.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "phone"
+        }
+      ],
+      "camera": {
+        "zoom": 1.1,
+        "focus": [
+          860,
+          560
+        ]
+      },
+      "t_start": 319.35,
+      "t_end": 321.4
+    },
+    {
+      "id": "s091",
+      "strip_x": 20,
+      "vo": "The two-bedroom that was listed at four hundred thousand dollars last week",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$400,000",
+          "x": 860,
+          "y": 300,
+          "at": 0.6,
+          "size": 70,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "phone",
+          "mood": "happy"
+        },
+        {
+          "who": "leo",
+          "at": 2.92,
+          "look": 1
+        }
+      ],
+      "t_start": 321.4,
+      "t_end": 326.65
+    },
+    {
+      "id": "s092",
+      "strip_x": 20,
+      "vo": "is now listed at one point three million.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$1,300,000",
+          "x": 860,
+          "y": 400,
+          "at": 0.3,
+          "size": 84,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.3,
+          "pose": "phone_shock",
+          "mood": "surprised"
+        }
+      ],
+      "t_start": 326.65,
+      "t_end": 330.3
+    },
+    {
+      "id": "s093",
+      "strip_x": 20,
+      "vo": "And there's a bidding war.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c1",
+          "x": 1480,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#A44A3F",
+            "pants": "#2B2B2B"
+          },
+          "pose": "point",
+          "mood": "angry",
+          "at": 0.1,
+          "scale": 1.15,
+          "face": -1
+        },
+        {
+          "type": "actor",
+          "who": "c2",
+          "x": 1680,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9A24B",
+            "hairStyle": "long",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "point",
+          "mood": "angry",
+          "at": 0.4,
+          "scale": 1.15,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "camera": {
+        "zoom": 1,
+        "focus": [
+          960,
+          540
+        ]
+      },
+      "t_start": 330.3,
+      "t_end": 332.75
+    },
+    {
+      "id": "s094",
+      "strip_x": 20,
+      "vo": "Rosa's slice: eleven dollars.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "slump",
+          "mood": "worried"
+        }
+      ],
+      "counter": "$11.00",
+      "t_start": 332.75,
+      "t_end": 334.8
+    },
+    {
+      "id": "s095",
+      "strip_x": 21,
+      "vo": "Week two.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "calendar",
+          "x": 300,
+          "y": 320,
+          "at": 0.1,
+          "scale": 1,
+          "text": "14"
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 760,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "arms_crossed",
+          "mood": "worried",
+          "at": 0.2,
+          "scale": 1.65,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "ink_flood",
+      "t_start": 334.8,
+      "t_end": 336.4
+    },
+    {
+      "id": "s096",
+      "strip_x": 21,
+      "vo": "This is where it gets uncomfortable.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "think",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 336.4,
+      "t_end": 339.25
+    },
+    {
+      "id": "s097",
+      "strip_x": 21,
+      "vo": "Remember nine A M on day one, when everybody stopped going to work?",
+      "elements": [
+        {
+          "type": "note",
+          "text": "9:00 AM, Tuesday",
+          "x": 1150,
+          "y": 360,
+          "at": 0.6,
+          "size": 70,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.2,
+          "pose": "point_up"
+        },
+        {
+          "who": "leo",
+          "at": 2.6,
+          "look": 1
+        }
+      ],
+      "t_start": 339.25,
+      "t_end": 344.9
+    },
+    {
+      "id": "s098",
+      "strip_x": 22,
+      "vo": "Grocery shelves are thin.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "desk",
+          "x": 400,
+          "y": 830,
+          "at": 0.1,
+          "scale": 1.6
+        },
+        {
+          "type": "note",
+          "text": "sold out",
+          "x": 300,
+          "y": 520,
+          "at": 0.6,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 344.9,
+      "t_end": 346.95
+    },
+    {
+      "id": "s099",
+      "strip_x": 22,
+      "vo": "Gas stations have handwritten signs on the pumps.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "pump",
+          "x": 900,
+          "y": 900,
+          "at": 0.1,
+          "scale": 1
+        },
+        {
+          "type": "note",
+          "text": "EMPTY",
+          "x": 860,
+          "y": 520,
+          "at": 1,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 346.95,
+      "t_end": 350.6
+    },
+    {
+      "id": "s100",
+      "strip_x": 22,
+      "vo": "Packages aren't arriving,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "box",
+          "x": 1480,
+          "y": 900,
+          "at": 0.1,
+          "scale": 0.8
+        },
+        {
+          "type": "prop",
+          "kind": "box",
+          "x": 1500,
+          "y": 764,
+          "at": 0.4,
+          "scale": 0.6
+        }
+      ],
+      "cues": [],
+      "t_start": 350.6,
+      "t_end": 352.25
+    },
+    {
+      "id": "s101",
+      "strip_x": 22,
+      "vo": "because Leo was one of the people who delivered them.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 1230,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "shrug",
+          "mood": "sad",
+          "at": 0.1,
+          "scale": 1.45,
+          "face": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 1.8,
+          "look": -1
+        }
+      ],
+      "t_start": 352.25,
+      "t_end": 356.7
+    },
+    {
+      "id": "s102",
+      "strip_x": 23,
+      "vo": "A million dollars only buys what other people are willing to make, move and sell.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 360,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1,
+          "h": 320,
+          "w": 220
+        },
+        {
+          "type": "actor",
+          "who": "c0",
+          "x": 780,
+          "y": 900,
+          "look": {
+            "skin": "#F0C8A0",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#E3B341",
+            "pants": "#34495E"
+          },
+          "pose": "explain",
+          "mood": "neutral",
+          "at": 0.8,
+          "scale": 1.3,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "c1",
+          "x": 1080,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#A44A3F",
+            "pants": "#2B2B2B"
+          },
+          "pose": "arms_crossed",
+          "mood": "neutral",
+          "at": 1.6,
+          "scale": 1.3,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "rosa",
+          "x": 1380,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#2B1D16",
+            "hairStyle": "long",
+            "shirt": "#9C3D2E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "hands_hips",
+          "mood": "neutral",
+          "at": 2.4,
+          "scale": 1.3,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 356.7,
+      "t_end": 363.15
+    },
+    {
+      "id": "s103",
+      "strip_x": 23,
+      "vo": "When fewer people are making, moving and selling, your million buys less.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "same $, less stuff",
+          "x": 300,
+          "y": 360,
+          "at": 2.4,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0.2,
+          "pose": "sit",
+          "mood": "happy"
+        },
+        {
+          "who": "c1",
+          "at": 0.9,
+          "pose": "slump"
+        },
+        {
+          "who": "rosa",
+          "at": 1.6,
+          "pose": "head_hands",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 363.15,
+      "t_end": 368.4
+    },
+    {
+      "id": "s104",
+      "strip_x": 24,
+      "vo": "So who's ahead?",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 420,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "think",
+          "mood": "neutral",
+          "at": 0.1,
+          "scale": 1.45,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "rosa",
+          "x": 900,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#2B1D16",
+            "hairStyle": "long",
+            "shirt": "#9C3D2E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "hands_hips",
+          "mood": "neutral",
+          "at": 0.4,
+          "scale": 1.45,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "nbr",
+          "x": 1380,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9C4BA",
+            "hairStyle": "bun",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "arms_crossed",
+          "mood": "neutral",
+          "at": 0.7,
+          "scale": 1.45,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 368.4,
+      "t_end": 370.2
+    },
+    {
+      "id": "s105",
+      "strip_x": 24,
+      "vo": "This is the interesting part, because the answer isn't nobody.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "some win",
+          "x": 600,
+          "y": 300,
+          "at": 1.6,
+          "size": 64,
+          "side": "a"
+        },
+        {
+          "type": "note",
+          "text": "some lose",
+          "x": 1180,
+          "y": 300,
+          "at": 2.6,
+          "size": 64,
+          "side": "b"
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "point_up"
+        },
+        {
+          "who": "rosa",
+          "at": 1,
+          "pose": "celebrate",
+          "mood": "happy"
+        },
+        {
+          "who": "nbr",
+          "at": 2.2,
+          "pose": "slump",
+          "mood": "sad"
+        }
+      ],
+      "t_start": 370.2,
+      "t_end": 374.65
+    },
+    {
+      "id": "s106",
+      "strip_x": 25,
+      "vo": "Winner number one: people who owed money.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 520,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "celebrate",
+          "mood": "happy",
+          "at": 0,
+          "scale": 1.65,
+          "face": 1
+        },
+        {
+          "type": "note",
+          "text": "#1",
+          "x": 260,
+          "y": 300,
+          "at": 0.3,
+          "size": 110,
+          "side": "a"
+        }
+      ],
+      "cues": [],
+      "t_start": 374.65,
+      "t_end": 377.9
+    },
+    {
+      "id": "s107",
+      "strip_x": 25,
+      "vo": "Leo had eighteen thousand dollars in student loans,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$18,000",
+          "x": 960,
+          "y": 330,
+          "at": 0.3,
+          "size": 76,
+          "side": "b",
+          "life": 2
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "explain"
+        }
+      ],
+      "t_start": 377.9,
+      "t_end": 381.55
+    },
+    {
+      "id": "s108",
+      "strip_x": 25,
+      "vo": "and he paid them off on day one with dollars that were still worth a full dollar.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1100,
+          "y": 560,
+          "at": 0.6,
+          "scale": 1.4
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "point"
+        },
+        {
+          "who": "leo",
+          "at": 2.6,
+          "pose": "hands_hips",
+          "mood": "happy"
+        },
+        {
+          "who": "leo",
+          "at": 4.92,
+          "look": -1
+        }
+      ],
+      "t_start": 381.55,
+      "t_end": 388.8
+    },
+    {
+      "id": "s109",
+      "strip_x": 25,
+      "vo": "If he'd waited a month,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "calendar",
+          "x": 1350,
+          "y": 350,
+          "at": 0.2,
+          "scale": 1,
+          "text": "30"
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "think"
+        }
+      ],
+      "t_start": 388.8,
+      "t_end": 391.25
+    },
+    {
+      "id": "s110",
+      "strip_x": 25,
+      "vo": "he'd have paid back the same eighteen thousand, in dollars that bought far less.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1300,
+          "y": 680,
+          "at": 0.4,
+          "scale": 0.55
+        },
+        {
+          "type": "note",
+          "text": "worth less",
+          "x": 1180,
+          "y": 820,
+          "at": 1.8,
+          "size": 56,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "open_hands"
+        },
+        {
+          "who": "leo",
+          "at": 2.6,
+          "look": 1
+        }
+      ],
+      "t_start": 391.25,
+      "t_end": 397.3
+    },
+    {
+      "id": "s111",
+      "strip_x": 26,
+      "vo": "That's one of the quiet things inflation does:",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 420,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "happy",
+          "at": 0,
+          "scale": 1.5,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "banker",
+          "x": 1380,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "arms_crossed",
+          "mood": "neutral",
+          "at": 0.3,
+          "scale": 1.5,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "t_start": 397.3,
+      "t_end": 400.95
+    },
+    {
+      "id": "s112",
+      "strip_x": 26,
+      "vo": "it moves wealth from lenders to borrowers.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1100,
+          "y": 560,
+          "at": 0.3,
+          "scale": 1
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 820,
+          "y": 560,
+          "at": 1.2,
+          "scale": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.8,
+          "pose": "celebrate",
+          "mood": "happy"
+        },
+        {
+          "who": "banker",
+          "at": 1.4,
+          "pose": "slump",
+          "mood": "sad"
+        }
+      ],
+      "t_start": 400.95,
+      "t_end": 404.2
+    },
+    {
+      "id": "s113",
+      "strip_x": 26,
+      "vo": "The lender got paid back in full on paper.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$18,000 returned",
+          "x": 1180,
+          "y": 330,
+          "at": 0.3,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "banker",
+          "at": 0,
+          "pose": "hands_hips",
+          "mood": "neutral"
+        }
+      ],
+      "t_start": 404.2,
+      "t_end": 408.25
+    },
+    {
+      "id": "s114",
+      "strip_x": 26,
+      "vo": "In what that money could buy, it got paid back in shrinking dollars.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1100,
+          "y": 760,
+          "at": 1,
+          "scale": 0.5
+        },
+        {
+          "type": "note",
+          "text": "buys less",
+          "x": 880,
+          "y": 330,
+          "at": 2.2,
+          "size": 60,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "banker",
+          "at": 0,
+          "pose": "think",
+          "mood": "worried"
+        },
+        {
+          "who": "banker",
+          "at": 2.8,
+          "pose": "head_hands"
+        }
+      ],
+      "t_start": 408.25,
+      "t_end": 413.9
+    },
+    {
+      "id": "s115",
+      "strip_x": 27,
+      "vo": "Winner number two: people who moved fast.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 520,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "point",
+          "mood": "happy",
+          "at": 0,
+          "scale": 1.65,
+          "face": 1
+        },
+        {
+          "type": "note",
+          "text": "#2",
+          "x": 260,
+          "y": 300,
+          "at": 0.3,
+          "size": 110,
+          "side": "a"
+        }
+      ],
+      "cues": [],
+      "t_start": 413.9,
+      "t_end": 417.15
+    },
+    {
+      "id": "s116",
+      "strip_x": 27,
+      "vo": "On the first morning, Leo spent at yesterday's prices.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "7:15 AM: $3.50",
+          "x": 860,
+          "y": 330,
+          "at": 0.6,
+          "size": 66,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "celebrate"
+        }
+      ],
+      "t_start": 417.15,
+      "t_end": 421.2
+    },
+    {
+      "id": "s117",
+      "strip_x": 27,
+      "vo": "Someone who waited until week two spent the same money at much higher prices.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c2",
+          "x": 1380,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9A24B",
+            "hairStyle": "long",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "slump",
+          "mood": "sad",
+          "at": 0.3,
+          "scale": 1.5,
+          "face": -1
+        },
+        {
+          "type": "note",
+          "text": "day 14: $19",
+          "x": 1000,
+          "y": 440,
+          "at": 2.4,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 1,
+          "pose": "relaxed"
+        }
+      ],
+      "t_start": 421.2,
+      "t_end": 427.25
+    },
+    {
+      "id": "s118",
+      "strip_x": 27,
+      "vo": "Economists have a name for the idea that whoever gets new money first gets the most out of it.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "think"
+        },
+        {
+          "who": "c2",
+          "at": 2,
+          "pose": "arms_crossed",
+          "mood": "angry"
+        },
+        {
+          "who": "leo",
+          "at": 3.6,
+          "pose": "point_up"
+        },
+        {
+          "who": "leo",
+          "at": 5.83,
+          "look": -1
+        }
+      ],
+      "t_start": 427.25,
+      "t_end": 435.3
+    },
+    {
+      "id": "s119",
+      "strip_x": 27,
+      "vo": "It's called the Cantillon effect,",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "FIRST",
+          "x": 1000,
+          "y": 620,
+          "at": 0.4,
+          "side": "a",
+          "rotate": 5
+        }
+      ],
+      "cues": [],
+      "t_start": 435.3,
+      "t_end": 437.75
+    },
+    {
+      "id": "s120",
+      "strip_x": 27,
+      "vo": "after the eighteenth-century writer Richard Cantillon.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "Essai, 1755",
+          "x": 820,
+          "y": 320,
+          "at": 0.3,
+          "size": 66,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "explain"
+        }
+      ],
+      "t_start": 437.75,
+      "t_end": 440.6
+    },
+    {
+      "id": "s121",
+      "strip_x": 28,
+      "vo": "Winner number three: Rosa.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "oven",
+          "x": 1380,
+          "y": 900,
+          "at": 0.1,
+          "scale": 0.9
+        },
+        {
+          "type": "actor",
+          "who": "rosa",
+          "x": 820,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#2B1D16",
+            "hairStyle": "long",
+            "shirt": "#9C3D2E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "celebrate",
+          "mood": "happy",
+          "at": 0,
+          "scale": 1.65,
+          "face": 1
+        },
+        {
+          "type": "note",
+          "text": "#3",
+          "x": 260,
+          "y": 300,
+          "at": 0.3,
+          "size": 110,
+          "side": "a"
+        }
+      ],
+      "cues": [],
+      "t_start": 440.6,
+      "t_end": 442.65
+    },
+    {
+      "id": "s122",
+      "strip_x": 28,
+      "vo": "Her million didn't do much for her.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 420,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1,
+          "h": 90,
+          "w": 200
+        }
+      ],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "shrug",
+          "mood": "neutral"
+        }
+      ],
+      "t_start": 442.65,
+      "t_end": 445.9
+    },
+    {
+      "id": "s123",
+      "strip_x": 28,
+      "vo": "What protects her is that she owns the oven, the recipe and the business,",
+      "elements": [],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "rosa",
+          "at": 2.8,
+          "pose": "hands_hips",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 445.9,
+      "t_end": 451.95
+    },
+    {
+      "id": "s124",
+      "strip_x": 28,
+      "vo": "something that makes things people want.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "pizza",
+          "x": 1380,
+          "y": 380,
+          "at": 0.3,
+          "scale": 0.75
+        }
+      ],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "explain"
+        }
+      ],
+      "t_start": 451.95,
+      "t_end": 454.8
+    },
+    {
+      "id": "s125",
+      "strip_x": 28,
+      "vo": "Everybody's pile of dollars got diluted,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "watered down",
+          "x": 330,
+          "y": 600,
+          "at": 0.4,
+          "size": 58,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "open_hands"
+        }
+      ],
+      "t_start": 454.8,
+      "t_end": 457.65
+    },
+    {
+      "id": "s126",
+      "strip_x": 28,
+      "vo": "and her oven still turns out the same number of pizzas,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "100 a day",
+          "x": 1300,
+          "y": 220,
+          "at": 0.6,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        }
+      ],
+      "t_start": 457.65,
+      "t_end": 462.5
+    },
+    {
+      "id": "s127",
+      "strip_x": 28,
+      "vo": "which she can now sell for a lot more dollars.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "celebrate",
+          "mood": "happy"
+        },
+        {
+          "who": "rosa",
+          "at": 1.8,
+          "look": 1
+        }
+      ],
+      "t_start": 462.5,
+      "t_end": 466.95
+    },
+    {
+      "id": "s128",
+      "strip_x": 29,
+      "vo": "And the losers?",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "nbr",
+          "x": 1480,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9C4BA",
+            "hairStyle": "bun",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "arms_crossed",
+          "mood": "sad",
+          "at": 0,
+          "scale": 1.6,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 466.95,
+      "t_end": 468.6
+    },
+    {
+      "id": "s129",
+      "strip_x": 29,
+      "vo": "Anyone whose wealth was mostly sitting in dollars.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 1180,
+          "y": 900,
+          "at": 0.3,
+          "scale": 1,
+          "h": 260,
+          "w": 220
+        }
+      ],
+      "cues": [
+        {
+          "who": "nbr",
+          "at": 0,
+          "pose": "point",
+          "face": -1
+        }
+      ],
+      "t_start": 468.6,
+      "t_end": 472.25
+    },
+    {
+      "id": "s130",
+      "strip_x": 29,
+      "vo": "Picture Leo's neighbor, who spent thirty years saving six hundred thousand dollars.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "30 yrs",
+          "x": 900,
+          "y": 300,
+          "at": 0.6,
+          "size": 62,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "$600,000",
+          "x": 900,
+          "y": 400,
+          "at": 2.6,
+          "size": 76,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "nbr",
+          "at": 0,
+          "pose": "hands_hips",
+          "mood": "neutral",
+          "face": -1
+        }
+      ],
+      "t_start": 472.25,
+      "t_end": 477.5
+    },
+    {
+      "id": "s131",
+      "strip_x": 29,
+      "vo": "Yesterday she had far more than Leo.",
+      "elements": [
+        {
+          "type": "bars",
+          "rows": [
+            {
+              "label": "her",
+              "value": 600,
+              "display": "$600,000",
+              "side": "b"
+            },
+            {
+              "label": "Leo",
+              "value": 3,
+              "display": "$212",
+              "side": null
+            }
+          ],
+          "x": 330,
+          "y": 500,
+          "at": 0.2,
+          "width": 520,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 477.5,
+      "t_end": 480.75
+    },
+    {
+      "id": "s132",
+      "strip_x": 29,
+      "vo": "Today they each have about the same,",
+      "elements": [
+        {
+          "type": "bars",
+          "rows": [
+            {
+              "label": "her",
+              "value": 1600,
+              "display": "$1.6M",
+              "side": "b"
+            },
+            {
+              "label": "Leo",
+              "value": 1000,
+              "display": "$1.0M",
+              "side": null
+            }
+          ],
+          "x": 330,
+          "y": 500,
+          "at": 0.2,
+          "width": 520,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "nbr",
+          "at": 0.4,
+          "pose": "think",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 480.75,
+      "t_end": 484
+    },
+    {
+      "id": "s133",
+      "strip_x": 29,
+      "vo": "and both piles buy much less than they did a week ago.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "half as much, or worse",
+          "x": 300,
+          "y": 560,
+          "at": 1,
+          "size": 58,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "nbr",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        }
+      ],
+      "t_start": 484,
+      "t_end": 489.25
+    },
+    {
+      "id": "s134",
+      "strip_x": 29,
+      "vo": "Her lifetime of saving got diluted along with everyone else's.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "nbr",
+          "at": 0,
+          "pose": "head_hands",
+          "mood": "sad"
+        },
+        {
+          "who": "nbr",
+          "at": 2.6,
+          "pose": "slump"
+        }
+      ],
+      "hold": true,
+      "camera": {
+        "zoom": 1.3,
+        "focus": [
+          1300,
+          540
+        ]
+      },
+      "t_start": 489.25,
+      "t_end": 493.7
+    },
+    {
+      "id": "s135",
+      "strip_x": 29,
+      "vo": "Rosa's slice: nineteen dollars.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "nbr",
+          "at": 0,
+          "look": 1
+        }
+      ],
+      "counter": "$19.00",
+      "t_start": 493.7,
+      "t_end": 495.75
+    },
+    {
+      "id": "s136",
+      "strip_x": 30,
+      "vo": "Month three.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "calendar",
+          "x": 300,
+          "y": 320,
+          "at": 0.1,
+          "scale": 1,
+          "text": "3"
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 640,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "think",
+          "mood": "worried",
+          "at": 0.2,
+          "scale": 1.65,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 495.75,
+      "t_end": 497.35
+    },
+    {
+      "id": "s137",
+      "strip_x": 30,
+      "vo": "You might be wondering why somebody doesn't just stop this.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "open_hands"
+        },
+        {
+          "who": "leo",
+          "at": 2,
+          "pose": "think"
+        }
+      ],
+      "t_start": 497.35,
+      "t_end": 501.8
+    },
+    {
+      "id": "s138",
+      "strip_x": 30,
+      "vo": "In our scenario, the money's already out the door.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 1100,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1,
+          "h": 200,
+          "w": 220
+        },
+        {
+          "type": "note",
+          "text": "already spent",
+          "x": 1000,
+          "y": 480,
+          "at": 1.4,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "shrug"
+        }
+      ],
+      "t_start": 501.8,
+      "t_end": 505.85
+    },
+    {
+      "id": "s139",
+      "strip_x": 30,
+      "vo": "In the real world, central banks like the Federal Reserve fight inflation by raising interest rates.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1380,
+          "y": 900,
+          "at": 0.2,
+          "scale": 0.85,
+          "side": "a"
+        },
+        {
+          "type": "note",
+          "text": "the Fed",
+          "x": 1300,
+          "y": 470,
+          "at": 1.4,
+          "size": 66,
+          "side": "a",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "borrowing costs",
+          "x": 760,
+          "y": 300,
+          "at": 3.4,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0.6,
+          "pose": "point"
+        }
+      ],
+      "t_start": 505.85,
+      "t_end": 512.7
+    },
+    {
+      "id": "s140",
+      "strip_x": 30,
+      "vo": "That makes borrowing more expensive and slows spending down.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "explain"
+        },
+        {
+          "who": "leo",
+          "at": 2,
+          "pose": "arms_crossed"
+        }
+      ],
+      "t_start": 512.7,
+      "t_end": 516.75
+    },
+    {
+      "id": "s141",
+      "strip_x": 30,
+      "vo": "It's exactly what the Fed did in twenty twenty-two.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "2022",
+          "x": 960,
+          "y": 330,
+          "at": 0.3,
+          "size": 96,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "point_up"
+        }
+      ],
+      "t_start": 516.75,
+      "t_end": 520.8
+    },
+    {
+      "id": "s142",
+      "strip_x": 31,
+      "vo": "Because America has actually run a tiny version of this experiment.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "dee",
+          "x": 480,
+          "y": 900,
+          "look": {
+            "skin": "#B9805A",
+            "hair": "#2B1D16",
+            "hairStyle": "bun",
+            "shirt": "#3E7C7B",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.1,
+          "scale": 1.5,
+          "face": 1,
+          "holding": "phone"
+        },
+        {
+          "type": "note",
+          "text": "2020",
+          "x": 900,
+          "y": 320,
+          "at": 0.5,
+          "size": 96,
+          "side": "a"
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 520.8,
+      "t_end": 525.65
+    },
+    {
+      "id": "s143",
+      "strip_x": 31,
+      "vo": "During the pandemic, the government sent out stimulus checks and expanded unemployment benefits,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$1,200",
+          "x": 1000,
+          "y": 470,
+          "at": 0.8,
+          "size": 66
+        },
+        {
+          "type": "note",
+          "text": "$600",
+          "x": 1240,
+          "y": 540,
+          "at": 2,
+          "size": 66
+        },
+        {
+          "type": "note",
+          "text": "$1,400",
+          "x": 1000,
+          "y": 620,
+          "at": 3.2,
+          "size": 66
+        }
+      ],
+      "cues": [
+        {
+          "who": "dee",
+          "at": 0,
+          "pose": "phone",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 525.65,
+      "t_end": 531.3
+    },
+    {
+      "id": "s144",
+      "strip_x": 31,
+      "vo": "and the Fed pushed money into the financial system.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1500,
+          "y": 900,
+          "at": 0.2,
+          "scale": 0.75,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1300,
+          "y": 760,
+          "at": 1.2,
+          "scale": 0.8
+        }
+      ],
+      "cues": [
+        {
+          "who": "dee",
+          "at": 0,
+          "pose": "point"
+        }
+      ],
+      "t_start": 531.3,
+      "t_end": 535.35
+    },
+    {
+      "id": "s145",
+      "strip_x": 32,
+      "vo": "By February twenty twenty-one, the money supply was growing twenty-six point nine percent compared with a year earlier,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "linechart",
+          "points": [
+            {
+              "v": 6.7,
+              "t": 0,
+              "label": "2019"
+            },
+            {
+              "v": 7,
+              "t": 12
+            },
+            {
+              "v": 23,
+              "t": 17
+            },
+            {
+              "v": 24.5,
+              "t": 22
+            },
+            {
+              "v": 26.9,
+              "t": 25,
+              "label": "Feb 2021",
+              "tag": "26.9%"
+            },
+            {
+              "v": 12,
+              "t": 36
+            },
+            {
+              "v": 1,
+              "t": 44,
+              "label": "2022"
+            }
+          ],
+          "x": 360,
+          "y": 330,
+          "w": 1150,
+          "h": 420,
+          "at": 0.2,
+          "side": "a",
+          "draw": 80,
+          "title": "US money supply (M2), growth vs. a year earlier",
+          "min": 0,
+          "max": 30
+        },
+        {
+          "type": "note",
+          "text": "pandemic",
+          "x": 600,
+          "y": 470,
+          "at": 4.6,
+          "size": 56,
+          "side": "a"
+        }
+      ],
+      "cues": [],
+      "t_start": 535.35,
+      "t_end": 543
+    },
+    {
+      "id": "s146",
+      "strip_x": 32,
+      "vo": "according to the Saint Louis Fed.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "FRED data",
+          "x": 1250,
+          "y": 900,
+          "at": 0.3,
+          "size": 54,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 543,
+      "t_end": 545.85
+    },
+    {
+      "id": "s147",
+      "strip_x": 32,
+      "vo": "That was faster than during any of the Fed's earlier quantitative easing programs.",
+      "elements": [],
+      "cues": [],
+      "camera": {
+        "zoom": 1.12,
+        "focus": [
+          1000,
+          520
+        ]
+      },
+      "hold": true,
+      "t_start": 545.85,
+      "t_end": 551.5
+    },
+    {
+      "id": "s148",
+      "strip_x": 33,
+      "vo": "Then prices took off.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "linechart",
+          "points": [
+            {
+              "v": 1.4,
+              "label": "Jan 2021"
+            },
+            {
+              "v": 5.4
+            },
+            {
+              "v": 7
+            },
+            {
+              "v": 9.1,
+              "label": "Jun 2022",
+              "tag": "9.1%"
+            },
+            {
+              "v": 6.5
+            },
+            {
+              "v": 3,
+              "label": "2023"
+            }
+          ],
+          "x": 360,
+          "y": 330,
+          "w": 1150,
+          "h": 420,
+          "at": 0.2,
+          "side": "b",
+          "draw": 60,
+          "title": "consumer prices vs. a year earlier",
+          "min": 0,
+          "max": 10
+        }
+      ],
+      "cues": [],
+      "transition_in": "ink_flood",
+      "camera": {
+        "zoom": 1,
+        "focus": [
+          960,
+          540
+        ]
+      },
+      "t_start": 551.5,
+      "t_end": 553.55
+    },
+    {
+      "id": "s149",
+      "strip_x": 33,
+      "vo": "In June twenty twenty-two, consumer prices were up nine point one percent from a year before,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "groceries, gas, rent",
+          "x": 420,
+          "y": 900,
+          "at": 2.8,
+          "size": 56,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "camera": {
+        "zoom": 1.12,
+        "focus": [
+          1000,
+          520
+        ]
+      },
+      "t_start": 553.55,
+      "t_end": 560.4
+    },
+    {
+      "id": "s150",
+      "strip_x": 33,
+      "vo": "the biggest jump since nineteen eighty-one.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "highest in 41 yrs",
+          "x": 1120,
+          "y": 900,
+          "at": 0.3,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "camera": {
+        "zoom": 1,
+        "focus": [
+          960,
+          560
+        ]
+      },
+      "t_start": 560.4,
+      "t_end": 563.25
+    },
+    {
+      "id": "s151",
+      "strip_x": 34,
+      "vo": "To be fair, extra money wasn't the only cause.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 360,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "think",
+          "mood": "neutral",
+          "at": 0.1,
+          "scale": 1.45,
+          "face": 1
+        },
+        {
+          "type": "note",
+          "text": "other causes",
+          "x": 760,
+          "y": 320,
+          "at": 0.9,
+          "size": 64,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 563.25,
+      "t_end": 567.3
+    },
+    {
+      "id": "s152",
+      "strip_x": 34,
+      "vo": "Factories had shut down, shipping was jammed, and energy prices spiked after Russia invaded Ukraine.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 900,
+          "y": 900,
+          "at": 0.2,
+          "scale": 0.7
+        },
+        {
+          "type": "prop",
+          "kind": "box",
+          "x": 1220,
+          "y": 900,
+          "at": 1.8,
+          "scale": 0.8
+        },
+        {
+          "type": "prop",
+          "kind": "box",
+          "x": 1240,
+          "y": 764,
+          "at": 2.1,
+          "scale": 0.6
+        },
+        {
+          "type": "prop",
+          "kind": "pump",
+          "x": 1520,
+          "y": 900,
+          "at": 3.6,
+          "scale": 0.85
+        }
+      ],
+      "cues": [],
+      "t_start": 567.3,
+      "t_end": 573.75
+    },
+    {
+      "id": "s153",
+      "strip_x": 35,
+      "vo": "Economists still argue about how much of that inflation came from the money and how much came from broken supply chains.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "c3",
+          "x": 560,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "point",
+          "mood": "angry",
+          "at": 0.1,
+          "scale": 1.55,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "c2",
+          "x": 1260,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9A24B",
+            "hairStyle": "long",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "point",
+          "mood": "angry",
+          "at": 0.6,
+          "scale": 1.55,
+          "face": -1
+        },
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 260,
+          "y": 900,
+          "at": 1.6,
+          "scale": 1,
+          "h": 160,
+          "w": 180
+        },
+        {
+          "type": "prop",
+          "kind": "box",
+          "x": 1620,
+          "y": 900,
+          "at": 2.8,
+          "scale": 0.8
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 3.6,
+          "pose": "explain"
+        },
+        {
+          "who": "c2",
+          "at": 4.8,
+          "pose": "arms_crossed"
+        }
+      ],
+      "t_start": 573.75,
+      "t_end": 582.6
+    },
+    {
+      "id": "s154",
+      "strip_x": 35,
+      "vo": "But look at what both explanations have in common:",
+      "elements": [],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "think",
+          "mood": "neutral"
+        },
+        {
+          "who": "c2",
+          "at": 0.6,
+          "pose": "think",
+          "mood": "neutral"
+        }
+      ],
+      "t_start": 582.6,
+      "t_end": 586.65
+    },
+    {
+      "id": "s155",
+      "strip_x": 35,
+      "vo": "more money, and less stuff to spend it on.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "SAME",
+          "x": 910,
+          "y": 420,
+          "at": 0.6,
+          "side": "b",
+          "rotate": -4
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "point"
+        },
+        {
+          "who": "c2",
+          "at": 0.4,
+          "pose": "point"
+        }
+      ],
+      "t_start": 586.65,
+      "t_end": 590.7
+    },
+    {
+      "id": "s156",
+      "strip_x": 36,
+      "vo": "Our what-if is that, cranked way up.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "note",
+          "text": "x 1,000",
+          "x": 760,
+          "y": 420,
+          "at": 0.3,
+          "size": 100,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "ink_flood",
+      "t_start": 590.7,
+      "t_end": 593.95
+    },
+    {
+      "id": "s157",
+      "strip_x": 36,
+      "vo": "For the real-world extreme, look at Zimbabwe in two thousand eight.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "2008",
+          "x": 300,
+          "y": 300,
+          "at": 0.3,
+          "size": 110
+        },
+        {
+          "type": "note",
+          "text": "southern Africa",
+          "x": 1100,
+          "y": 640,
+          "at": 1.8,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 593.95,
+      "t_end": 598.8
+    },
+    {
+      "id": "s158",
+      "strip_x": 36,
+      "vo": "At the peak, economist Steve Hanke estimated prices were rising at seventy-nine point six billion percent per month.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "79,600,000,000%",
+          "x": 360,
+          "y": 820,
+          "at": 2,
+          "size": 90,
+          "side": "b",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "every month",
+          "x": 960,
+          "y": 920,
+          "at": 4.4,
+          "size": 56,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 598.8,
+      "t_end": 606.45
+    },
+    {
+      "id": "s159",
+      "strip_x": 37,
+      "vo": "The country printed a hundred-trillion-dollar bank note,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 960,
+          "y": 640,
+          "at": 0.2,
+          "scale": 1,
+          "h": 140,
+          "w": 760
+        },
+        {
+          "type": "note",
+          "text": "100,000,000,000,000",
+          "x": 640,
+          "y": 380,
+          "at": 1.2,
+          "size": 72,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 606.45,
+      "t_end": 609.7
+    },
+    {
+      "id": "s160",
+      "strip_x": 37,
+      "vo": "and people largely gave up on the currency and switched to U S dollars.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 600,
+          "y": 820,
+          "at": 0.4,
+          "scale": 0.9
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 760,
+          "y": 860,
+          "at": 0.9,
+          "scale": 0.9
+        },
+        {
+          "type": "note",
+          "text": "US $ only",
+          "x": 1100,
+          "y": 880,
+          "at": 1.6,
+          "size": 66,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 609.7,
+      "t_end": 615.75
+    },
+    {
+      "id": "s161",
+      "strip_x": 38,
+      "vo": "Our scenario probably wouldn't go that far,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 460,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "think",
+          "mood": "neutral",
+          "at": 0.1,
+          "scale": 1.5,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 615.75,
+      "t_end": 619
+    },
+    {
+      "id": "s162",
+      "strip_x": 38,
+      "vo": "because the money lands once instead of being printed again and again.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 960,
+          "y": 900,
+          "at": 0.4,
+          "scale": 1,
+          "h": 200,
+          "w": 220
+        },
+        {
+          "type": "note",
+          "text": "one drop",
+          "x": 800,
+          "y": 640,
+          "at": 1.6,
+          "size": 64,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "point"
+        }
+      ],
+      "t_start": 619,
+      "t_end": 624.25
+    },
+    {
+      "id": "s163",
+      "strip_x": 38,
+      "vo": "Prices would climb, and eventually settle somewhere much higher.",
+      "elements": [
+        {
+          "type": "linechart",
+          "points": [
+            {
+              "v": 1,
+              "label": "day 1"
+            },
+            {
+              "v": 3
+            },
+            {
+              "v": 7
+            },
+            {
+              "v": 10
+            },
+            {
+              "v": 11.2
+            },
+            {
+              "v": 11.7,
+              "label": "later",
+              "tag": "new normal"
+            }
+          ],
+          "x": 1060,
+          "y": 330,
+          "w": 560,
+          "h": 300,
+          "at": 0.2,
+          "side": "b",
+          "draw": 50,
+          "min": 0,
+          "max": 13
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "explain"
+        }
+      ],
+      "t_start": 624.25,
+      "t_end": 628.3
+    },
+    {
+      "id": "s164",
+      "strip_x": 38,
+      "vo": "And people would go back to work,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "box",
+          "x": 900,
+          "y": 760,
+          "at": 0.2,
+          "scale": 0.6
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "relaxed",
+          "mood": "neutral"
+        }
+      ],
+      "t_start": 628.3,
+      "t_end": 631.55
+    },
+    {
+      "id": "s165",
+      "strip_x": 38,
+      "vo": "because a million dollars no longer covers a life of doing nothing.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "shrug"
+        },
+        {
+          "who": "leo",
+          "at": 2.2,
+          "pose": "hands_hips"
+        }
+      ],
+      "t_start": 631.55,
+      "t_end": 636.8
+    },
+    {
+      "id": "s166",
+      "strip_x": 39,
+      "vo": "Month six.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "calendar",
+          "x": 300,
+          "y": 320,
+          "at": 0.1,
+          "scale": 1,
+          "text": "6"
+        },
+        {
+          "type": "prop",
+          "kind": "car",
+          "x": 1250,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1.2
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 760,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.3,
+          "scale": 1.65,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 636.8,
+      "t_end": 638.4
+    },
+    {
+      "id": "s167",
+      "strip_x": 39,
+      "vo": "Leo is back in his car, delivering.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "box",
+          "x": 1000,
+          "y": 900,
+          "at": 0.4,
+          "scale": 0.6
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        }
+      ],
+      "t_start": 638.4,
+      "t_end": 641.65
+    },
+    {
+      "id": "s168",
+      "strip_x": 39,
+      "vo": "His balance still has more digits than it ever had before,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$964,210",
+          "x": 980,
+          "y": 330,
+          "at": 0.6,
+          "size": 80,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "phone",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 641.65,
+      "t_end": 646.5
+    },
+    {
+      "id": "s169",
+      "strip_x": 39,
+      "vo": "but his rent is now nine thousand dollars a month.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$9,000/mo",
+          "x": 980,
+          "y": 440,
+          "at": 0.8,
+          "size": 80,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "phone_shock",
+          "mood": "surprised"
+        }
+      ],
+      "t_start": 646.5,
+      "t_end": 650.95
+    },
+    {
+      "id": "s170",
+      "strip_x": 39,
+      "vo": "Rosa's slice: forty-one dollars.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        }
+      ],
+      "counter": "$41.00",
+      "t_start": 650.95,
+      "t_end": 653
+    },
+    {
+      "id": "s171",
+      "strip_x": 40,
+      "vo": "So did Leo get rich?",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 860,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "think",
+          "mood": "neutral",
+          "at": 0.1,
+          "scale": 1.65,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 653,
+      "t_end": 655.45
+    },
+    {
+      "id": "s172",
+      "strip_x": 40,
+      "vo": "Kind of.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "shrug",
+          "mood": "neutral"
+        }
+      ],
+      "t_start": 655.45,
+      "t_end": 657.05
+    },
+    {
+      "id": "s173",
+      "strip_x": 40,
+      "vo": "He started with two hundred dollars and a student loan.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$212.08",
+          "x": 360,
+          "y": 320,
+          "at": 0.3,
+          "size": 70
+        },
+        {
+          "type": "note",
+          "text": "-$18,000",
+          "x": 360,
+          "y": 420,
+          "at": 1.3,
+          "size": 70,
+          "side": "b"
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "open_hands"
+        }
+      ],
+      "t_start": 657.05,
+      "t_end": 661.5
+    },
+    {
+      "id": "s174",
+      "strip_x": 40,
+      "vo": "Now he's debt-free, with a real cushion, even at these prices.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 1360,
+          "y": 900,
+          "at": 0.4,
+          "scale": 1,
+          "h": 180,
+          "w": 220
+        },
+        {
+          "type": "note",
+          "text": "$0 owed",
+          "x": 1300,
+          "y": 470,
+          "at": 1.6,
+          "size": 66,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "hands_hips",
+          "mood": "happy"
+        },
+        {
+          "who": "leo",
+          "at": 2.4,
+          "look": 1
+        }
+      ],
+      "t_start": 661.5,
+      "t_end": 666.35
+    },
+    {
+      "id": "s175",
+      "strip_x": 40,
+      "vo": "He came out ahead.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "WINNER",
+          "x": 1250,
+          "y": 300,
+          "at": 0.3,
+          "side": "a",
+          "rotate": -5
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "celebrate",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 666.35,
+      "t_end": 668.4
+    },
+    {
+      "id": "s176",
+      "strip_x": 40,
+      "vo": "But that gain didn't come from nowhere.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "think",
+          "mood": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": 1.3,
+        "focus": [
+          860,
+          480
+        ]
+      },
+      "t_start": 668.4,
+      "t_end": 671.65
+    },
+    {
+      "id": "s177",
+      "strip_x": 41,
+      "vo": "It came from his neighbor's savings,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "leo",
+          "x": 460,
+          "y": 900,
+          "look": {
+            "skin": "#C68E63",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#D9672B",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.5,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "nbr",
+          "x": 1180,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9C4BA",
+            "hairStyle": "bun",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "slump",
+          "mood": "sad",
+          "at": 0.3,
+          "scale": 1.5,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "t_start": 671.65,
+      "t_end": 674.5
+    },
+    {
+      "id": "s178",
+      "strip_x": 41,
+      "vo": "and from the lender who got paid back in shrinking dollars.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "banker",
+          "x": 1560,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "arms_crossed",
+          "mood": "worried",
+          "at": 0.3,
+          "scale": 1.5,
+          "face": -1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 2.58,
+          "look": -1
+        }
+      ],
+      "t_start": 674.5,
+      "t_end": 679.35
+    },
+    {
+      "id": "s179",
+      "strip_x": 41,
+      "vo": "The million didn't create wealth.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "created: $0",
+          "x": 700,
+          "y": 320,
+          "at": 0.4,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "open_hands"
+        }
+      ],
+      "t_start": 679.35,
+      "t_end": 681.8
+    },
+    {
+      "id": "s180",
+      "strip_x": 41,
+      "vo": "It moved it around.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1000,
+          "y": 560,
+          "at": 0.2,
+          "scale": 0.9
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 760,
+          "y": 560,
+          "at": 0.8,
+          "scale": 0.9
+        }
+      ],
+      "cues": [
+        {
+          "who": "leo",
+          "at": 0,
+          "pose": "explain"
+        },
+        {
+          "who": "nbr",
+          "at": 0.6,
+          "pose": "head_hands"
+        }
+      ],
+      "t_start": 681.8,
+      "t_end": 683.85
+    },
+    {
+      "id": "s181",
+      "strip_x": 42,
+      "vo": "Because the country as a whole has the same number of cars, the same number of houses,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "car",
+          "x": 420,
+          "y": 900,
+          "at": 0.2,
+          "scale": 0.9
+        },
+        {
+          "type": "prop",
+          "kind": "house",
+          "x": 960,
+          "y": 900,
+          "at": 2.4,
+          "scale": 0.75
+        }
+      ],
+      "cues": [],
+      "t_start": 683.85,
+      "t_end": 691.1
+    },
+    {
+      "id": "s182",
+      "strip_x": 42,
+      "vo": "and the same number of people willing to get up and work.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c0",
+          "x": 1280,
+          "y": 900,
+          "look": {
+            "skin": "#F0C8A0",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#E3B341",
+            "pants": "#34495E"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.2,
+          "scale": 1.1,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "c1",
+          "x": 1460,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#A44A3F",
+            "pants": "#2B2B2B"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.5,
+          "scale": 1.1,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "rosa",
+          "x": 1640,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#2B1D16",
+            "hairStyle": "long",
+            "shirt": "#9C3D2E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.8,
+          "scale": 1.1,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "t_start": 691.1,
+      "t_end": 696.35
+    },
+    {
+      "id": "s183",
+      "strip_x": 42,
+      "vo": "Money is a claim on all of that,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "a ticket for stuff",
+          "x": 700,
+          "y": 320,
+          "at": 0.4,
+          "size": 66,
+          "side": "a"
+        }
+      ],
+      "cues": [],
+      "t_start": 696.35,
+      "t_end": 700
+    },
+    {
+      "id": "s184",
+      "strip_x": 42,
+      "vo": "and printing more claims doesn't make more of the stuff.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "more tickets, same stuff",
+          "x": 700,
+          "y": 430,
+          "at": 1,
+          "size": 62,
+          "side": "b"
+        }
+      ],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0.6,
+          "pose": "shrug"
+        },
+        {
+          "who": "c1",
+          "at": 1.2,
+          "pose": "shrug"
+        }
+      ],
+      "t_start": 700,
+      "t_end": 704.45
+    },
+    {
+      "id": "s185",
+      "strip_x": 43,
+      "vo": "Three hundred forty-two million people became millionaires overnight,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "oven",
+          "x": 1240,
+          "y": 900,
+          "at": 0.1,
+          "scale": 0.95
+        },
+        {
+          "type": "actor",
+          "who": "rosa",
+          "x": 760,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#2B1D16",
+            "hairStyle": "long",
+            "shirt": "#9C3D2E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.3,
+          "scale": 1.65,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 704.45,
+      "t_end": 708.1
+    },
+    {
+      "id": "s186",
+      "strip_x": 43,
+      "vo": "and Rosa's oven still makes the same number of pizzas.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "pizza",
+          "x": 1600,
+          "y": 560,
+          "at": 0.6,
+          "scale": 0.6
+        }
+      ],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        }
+      ],
+      "t_start": 708.1,
+      "t_end": 712.55
+    },
+    {
+      "id": "s187",
+      "strip_x": 43,
+      "vo": "The only thing that changed is the number on the slice.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "pizza",
+          "x": 1200,
+          "y": 300,
+          "at": 0.4,
+          "scale": 1
+        },
+        {
+          "type": "note",
+          "text": "$41.00",
+          "x": 1080,
+          "y": 120,
+          "at": 1.4,
+          "size": 88,
+          "side": "b"
+        }
+      ],
+      "cues": [
+        {
+          "who": "rosa",
+          "at": 0,
+          "pose": "point_up",
+          "mood": "neutral"
+        }
+      ],
+      "hold": true,
+      "camera": {
+        "zoom": 1.35,
+        "focus": [
+          1150,
+          400
+        ]
+      },
+      "t_start": 712.55,
+      "t_end": 717.4
+    }
+  ]
+}

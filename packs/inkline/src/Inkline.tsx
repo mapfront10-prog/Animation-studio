@@ -6,7 +6,7 @@ import '@fontsource/fraunces/900.css';
 import '@fontsource/caveat/700.css';
 import {clamp, InkDefs, prog} from './ink';
 import {Character} from './elements/Character';
-import {Bars, CheckGrid, Note, Prop, Stamp, Tally} from './elements/Parts';
+import {Bars, CheckGrid, Note, PizzaShape, Prop, Stamp, Tally} from './elements/Parts';
 import {Clipping, LineChart} from './elements/News';
 import type {ActorEl, El, Film, Scene} from './types';
 
@@ -172,6 +172,54 @@ const Ledger: React.FC<{film: Film; frame: number; fps: number}> = ({film, frame
   );
 };
 
+/** Price tag pinned in the top-right corner for the whole film. A scene's `counter` stamps in a new value. */
+const PriceTag: React.FC<{film: Film; frame: number; fps: number}> = ({film, frame, fps}) => {
+  const c = film.counter!;
+  const show = (c.at ?? 0.4) * fps;
+  if (frame < show) return null;
+  const changes = film.scenes.filter((s) => s.counter).map((s) => ({f: s.t_start * fps + 6, v: s.counter!}));
+  let value = c.value;
+  let prev = c.value;
+  let since = 1e9;
+  for (const ch of changes) {
+    if (frame >= ch.f) {
+      prev = value;
+      value = ch.v;
+      since = frame - ch.f;
+    }
+  }
+  const inP = interpolate(frame, [show, show + 16], [0, 1], {...clamp, easing: Easing.out(Easing.back(1.4))});
+  const slam = since < 1e9 ? interpolate(since, [0, 5], [1.8, 1], {...clamp, easing: Easing.in(Easing.cubic)}) : 1;
+  const wob = since < 1e9 && since > 5 ? Math.sin((since - 5) * 1.3) * Math.exp(-(since - 5) / 3) * 0.05 : 0;
+  const oldOut = since < 10 ? interpolate(since, [0, 10], [1, 0], clamp) : 0;
+  const pal = film.palette;
+  return (
+    <div style={{position: 'absolute', right: 40, top: 66, transform: `translateY(${(1 - inP) * -260}px) rotate(2.5deg)`, filter: 'drop-shadow(5px 8px 0 rgba(70,50,25,.2))'}}>
+      <svg width={420} height={176} style={{overflow: 'visible'}}>
+        {/* string hole tag */}
+        <path d="M30,8 H404 Q414,8 414,18 V158 Q414,168 404,168 H30 L4,88 Z" fill="#FBF8F1" stroke={pal.ink} strokeWidth={4} />
+        <circle cx={34} cy={88} r={9} fill="none" stroke={pal.ink} strokeWidth={3} />
+        <g transform="translate(100,92) scale(0.62) rotate(-12)">
+          <PizzaShape p={1} fill={1} f={60} ink={pal.ink} />
+        </g>
+        <text x={168} y={52} fontFamily="Caveat" fontWeight={700} fontSize={34} fill={pal.ink}>
+          {c.label}
+        </text>
+        {oldOut > 0 && (
+          <text x={162} y={134} fontFamily="Fraunces" fontWeight={900} fontSize={60} fill={pal.ink} opacity={oldOut * 0.5} transform={`translate(0,${(1 - oldOut) * 30})`}>
+            {prev}
+          </text>
+        )}
+        <g transform={`translate(270,112) scale(${slam + wob}) translate(-270,-112)`} opacity={since < 1e9 ? Math.min(1, (since + 1) / 3) : 1}>
+          <text x={162} y={134} fontFamily="Fraunces" fontWeight={900} fontSize={60} fill={since < 1e9 ? pal.b : pal.ink}>
+            {value}
+          </text>
+        </g>
+      </svg>
+    </div>
+  );
+};
+
 /** Route spine: dotted ink line along the bottom with a pin that advances each scene. */
 const Route: React.FC<{film: Film; frame: number; fps: number; index: number; local: number}> = ({film, index, local}) => {
   const n = film.scenes.length;
@@ -322,6 +370,7 @@ const InklineFilm: React.FC<{film: Film; amp: number}> = ({film, amp: voiceAmp})
         {film.spine === 'ledger' && <Ledger film={film} frame={frame} fps={fps} />}
         {film.spine === 'route' && <Route film={film} frame={frame} fps={fps} index={cam.index} local={cam.local} />}
         <StripEdges film={film} tx={tx} z={cam.z} />
+        {film.counter && <PriceTag film={film} frame={frame} fps={fps} />}
         <Transition film={film} frame={frame} fps={fps} />
         {/* soft paper vignette, no glow */}
         <AbsoluteFill style={{boxShadow: 'inset 0 0 220px rgba(90,65,30,.22)'}} />
@@ -338,6 +387,13 @@ const InklineFilm: React.FC<{film: Film; amp: number}> = ({film, amp: voiceAmp})
             out.push(
               <Sequence key={`${s.id}-tr`} from={Math.max(0, start - (s.transition_in === 'travel' || !s.transition_in ? 0 : 12))} durationInFrames={40}>
                 <Audio src={staticFile(s.transition_in === 'fold' ? 'sfx/fold.wav' : 'sfx/slide.wav')} volume={0.16} />
+              </Sequence>,
+            );
+          }
+          if (s.counter && film.counter) {
+            out.push(
+              <Sequence key={`${s.id}-ctr`} from={start + 6} durationInFrames={45}>
+                <Audio src={staticFile('sfx/stamp.wav')} volume={0.35} />
               </Sequence>,
             );
           }

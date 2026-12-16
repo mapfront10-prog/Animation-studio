@@ -29,7 +29,7 @@ export type BarsEl = ElementBase & {
   width?: number;
 };
 export type CheckGridEl = ElementBase & {type: 'checkgrid'; total: number; filled: number; cols?: number};
-export type PropEl = ElementBase & {type: 'prop'; kind: 'building' | 'desk' | 'coin' | 'phone' | 'calendar' | 'sheet' | 'ground' | 'bus' | 'server' | 'chair'; text?: string; w?: number; h?: number; rotate?: number};
+export type PropEl = ElementBase & {type: 'prop'; kind: 'building' | 'desk' | 'coin' | 'phone' | 'calendar' | 'sheet' | 'ground' | 'bus' | 'server' | 'chair' | 'pizza' | 'car' | 'house' | 'oven' | 'cash' | 'gold' | 'box' | 'pump'; text?: string; w?: number; h?: number; rotate?: number};
 
 export type ClippingEl = ElementBase & {
   type: 'clipping';
@@ -81,6 +81,7 @@ export type Scene = {
   speaker?: string; // voice to use for this line (narrator by default)
   cues?: Cue[]; // direct actors already on screen
   hold?: boolean;
+  counter?: string; // new value for the film's corner price tag, shown from this scene on
 };
 
 export type Cue = {who: string; at?: number; pose?: string; mood?: string; look?: number; face?: 1 | -1; walkTo?: number; walkDur?: number};
@@ -96,5 +97,6 @@ export type Film = {
   vo_file?: string | null; // file in public/
   music_file?: string | null;
   sfx?: boolean;
+  counter?: {label: string; value: string; at?: number}; // price tag fixed in the top-right corner for the whole film
   scenes: Scene[];
 };
