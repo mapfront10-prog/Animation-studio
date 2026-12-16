@@ -24,13 +24,22 @@ fs.mkdirSync(dir, {recursive: true}); fs.mkdirSync('public/vo', {recursive: true
 const seconds = (f) => Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString());
 
 async function speak(text, mp3, voice) {
-  for (let attempt = 1; attempt <= 4; attempt++) {
-    const res = await fetch(`https://api.deepgram.com/v1/speak?model=${voice}&encoding=mp3`, {
-      method: 'POST',
-      headers: {Authorization: `Token ${key}`, 'content-type': 'application/json'},
-      body: JSON.stringify({text}),
-    });
-    if (res.ok) { fs.writeFileSync(mp3, Buffer.from(await res.arrayBuffer())); return; }
+  for (let attempt = 1; attempt <= 6; attempt++) {
+    let res;
+    try {
+      res = await fetch(`https://api.deepgram.com/v1/speak?model=${voice}&encoding=mp3`, {
+        method: 'POST',
+        headers: {Authorization: `Token ${key}`, 'content-type': 'application/json'},
+        body: JSON.stringify({text}),
+        signal: AbortSignal.timeout(60000),
+      });
+      if (res.ok) { fs.writeFileSync(mp3, Buffer.from(await res.arrayBuffer())); return; }
+    } catch (err) {
+      // dropped connection or timeout: wait and try again instead of failing the whole render
+      console.warn(`retry ${attempt}: ${err.cause?.code ?? err.name ?? err.message}`);
+      await new Promise((r) => setTimeout(r, 3000 * attempt));
+      continue;
+    }
     const body = await res.text();
     if (res.status === 429 || res.status >= 500) { console.warn(`retry ${attempt}: ${res.status}`); await new Promise((r) => setTimeout(r, 2000 * attempt)); continue; }
     console.error(res.status, body); process.exit(1);
