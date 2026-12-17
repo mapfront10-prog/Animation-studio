@@ -172,17 +172,21 @@ const Ledger: React.FC<{film: Film; frame: number; fps: number}> = ({film, frame
   );
 };
 
-/** Price tag pinned in the top-right corner for the whole film. A scene's `counter` stamps in a new value. */
-const PriceTag: React.FC<{film: Film; frame: number; fps: number}> = ({film, frame, fps}) => {
-  const c = film.counter!;
-  const show = (c.at ?? 0.4) * fps;
+/** Tags pinned in the top-right corner. film.counter (and film.counter2 below it) show a value;
+ * a scene's `counter` / `counter2` stamps in a new one. counter2 "CRASH" cracks the tag and drops it off screen. */
+const CornerTag: React.FC<{film: Film; frame: number; fps: number; which: 'counter' | 'counter2'}> = ({film, frame, fps, which}) => {
+  const c = film[which]!;
+  const changes = film.scenes.filter((s) => s[which]).map((s) => ({f: s.t_start * fps + 6, v: s[which]!}));
+  // counter2 appears with its first scene value; counter appears at c.at seconds
+  const show = which === 'counter2' ? (changes[0]?.f ?? 1e9) - 6 : (c.at ?? 0.4) * fps;
   if (frame < show) return null;
-  const changes = film.scenes.filter((s) => s.counter).map((s) => ({f: s.t_start * fps + 6, v: s.counter!}));
   let value = c.value;
   let prev = c.value;
   let since = 1e9;
+  let crashAt = -1;
   for (const ch of changes) {
     if (frame >= ch.f) {
+      if (ch.v === 'CRASH') { crashAt = ch.f; continue; }
       prev = value;
       value = ch.v;
       since = frame - ch.f;
@@ -191,30 +195,58 @@ const PriceTag: React.FC<{film: Film; frame: number; fps: number}> = ({film, fra
   const inP = interpolate(frame, [show, show + 16], [0, 1], {...clamp, easing: Easing.out(Easing.back(1.4))});
   const slam = since < 1e9 ? interpolate(since, [0, 5], [1.8, 1], {...clamp, easing: Easing.in(Easing.cubic)}) : 1;
   const wob = since < 1e9 && since > 5 ? Math.sin((since - 5) * 1.3) * Math.exp(-(since - 5) / 3) * 0.05 : 0;
-  const oldOut = since < 10 ? interpolate(since, [0, 10], [1, 0], clamp) : 0;
+  const oldOut = since < 10 && prev !== value ? interpolate(since, [0, 10], [1, 0], clamp) : 0;
+  // crash: crack lines draw in, hold, then the tag tips and falls
+  const cr = crashAt >= 0 ? frame - crashAt : -1;
+  const crack = cr >= 0 ? interpolate(cr, [0, 8], [0, 1], clamp) : 0;
+  const fall = cr >= 0 ? interpolate(cr, [18, 50], [0, 1], {...clamp, easing: Easing.in(Easing.quad)}) : 0;
+  if (fall >= 1) return null;
   const pal = film.palette;
+  const top = which === 'counter2' ? 262 : 66;
+  const w = which === 'counter2' ? 470 : 420;
+  const icon = c.icon ?? 'pizza';
+  const valueSize = which === 'counter2' ? 66 : 60;
   return (
-    <div style={{position: 'absolute', right: 40, top: 66, transform: `translateY(${(1 - inP) * -260}px) rotate(2.5deg)`, filter: 'drop-shadow(5px 8px 0 rgba(70,50,25,.2))'}}>
-      <svg width={420} height={176} style={{overflow: 'visible'}}>
-        {/* string hole tag */}
-        <path d="M30,8 H404 Q414,8 414,18 V158 Q414,168 404,168 H30 L4,88 Z" fill="#FBF8F1" stroke={pal.ink} strokeWidth={4} />
+    <div style={{position: 'absolute', right: 40, top, transform: `translateY(${(1 - inP) * -260 + fall * 1100}px) rotate(${2.5 + fall * 70}deg)`, transformOrigin: '80% 20%', filter: 'drop-shadow(5px 8px 0 rgba(70,50,25,.2))'}}>
+      <svg width={w} height={176} style={{overflow: 'visible'}}>
+        <path d={`M30,8 H${w - 16} Q${w - 6},8 ${w - 6},18 V158 Q${w - 6},168 ${w - 16},168 H30 L4,88 Z`} fill="#FBF8F1" stroke={pal.ink} strokeWidth={4} />
         <circle cx={34} cy={88} r={9} fill="none" stroke={pal.ink} strokeWidth={3} />
-        <g transform="translate(100,92) scale(0.62) rotate(-12)">
-          <PizzaShape p={1} fill={1} f={60} ink={pal.ink} />
-        </g>
-        <text x={168} y={52} fontFamily="Caveat" fontWeight={700} fontSize={34} fill={pal.ink}>
+        {icon === 'pizza' && (
+          <g transform="translate(100,92) scale(0.62) rotate(-12)">
+            <PizzaShape p={1} fill={1} f={60} ink={pal.ink} />
+          </g>
+        )}
+        {icon === 'calendar' && (
+          <g transform="translate(100,96) rotate(-6)">
+            <rect x={-44} y={-46} width={88} height={92} rx={8} fill="#FBF8F1" stroke={pal.ink} strokeWidth={4} />
+            <rect x={-44} y={-46} width={88} height={26} rx={6} fill={pal.b} stroke={pal.ink} strokeWidth={4} />
+            <path d="M-22,-58 V-36 M22,-58 V-36" stroke={pal.ink} strokeWidth={5} strokeLinecap="round" />
+            <path d="M-26,0 H26 M-26,20 H14" stroke={pal.ink} strokeWidth={3} strokeLinecap="round" opacity={0.5} />
+          </g>
+        )}
+        {icon === 'note' && (
+          <g transform="translate(100,92) rotate(-8)">
+            <rect x={-56} y={-30} width={112} height={60} rx={4} fill="#9FB68A" stroke={pal.ink} strokeWidth={4} />
+            <circle cx={0} cy={0} r={16} fill="none" stroke={pal.ink} strokeWidth={3} />
+          </g>
+        )}
+        <text x={168} y={52} fontFamily="Caveat" fontWeight={700} fontSize={c.labelSize ?? 34} fill={pal.ink}>
           {c.label}
         </text>
         {oldOut > 0 && (
-          <text x={162} y={134} fontFamily="Fraunces" fontWeight={900} fontSize={60} fill={pal.ink} opacity={oldOut * 0.5} transform={`translate(0,${(1 - oldOut) * 30})`}>
+          <text x={162} y={134} fontFamily="Fraunces" fontWeight={900} fontSize={valueSize} fill={pal.ink} opacity={oldOut * 0.5} transform={`translate(0,${(1 - oldOut) * 30})`}>
             {prev}
           </text>
         )}
         <g transform={`translate(270,112) scale(${slam + wob}) translate(-270,-112)`} opacity={since < 1e9 ? Math.min(1, (since + 1) / 3) : 1}>
-          <text x={162} y={134} fontFamily="Fraunces" fontWeight={900} fontSize={60} fill={since < 1e9 ? pal.b : pal.ink}>
+          <text x={162} y={134} fontFamily="Fraunces" fontWeight={900} fontSize={valueSize} fill={since < 1e9 ? pal.b : pal.ink}>
             {value}
           </text>
         </g>
+        {crack > 0 && (
+          <path d={`M${w * 0.55},8 L${w * 0.5},60 L${w * 0.6},92 L${w * 0.48},128 L${w * 0.56},168 M${w * 0.5},60 L${w * 0.38},80 M${w * 0.6},92 L${w * 0.74},104`}
+            fill="none" stroke={pal.ink} strokeWidth={5} strokeLinecap="round" strokeDasharray={600} strokeDashoffset={600 * (1 - crack)} />
+        )}
       </svg>
     </div>
   );
@@ -370,7 +402,8 @@ const InklineFilm: React.FC<{film: Film; amp: number}> = ({film, amp: voiceAmp})
         {film.spine === 'ledger' && <Ledger film={film} frame={frame} fps={fps} />}
         {film.spine === 'route' && <Route film={film} frame={frame} fps={fps} index={cam.index} local={cam.local} />}
         <StripEdges film={film} tx={tx} z={cam.z} />
-        {film.counter && <PriceTag film={film} frame={frame} fps={fps} />}
+        {film.counter && <CornerTag film={film} frame={frame} fps={fps} which="counter" />}
+        {film.counter2 && <CornerTag film={film} frame={frame} fps={fps} which="counter2" />}
         <Transition film={film} frame={frame} fps={fps} />
         {/* soft paper vignette, no glow */}
         <AbsoluteFill style={{boxShadow: 'inset 0 0 220px rgba(90,65,30,.22)'}} />
@@ -387,6 +420,13 @@ const InklineFilm: React.FC<{film: Film; amp: number}> = ({film, amp: voiceAmp})
             out.push(
               <Sequence key={`${s.id}-tr`} from={Math.max(0, start - (s.transition_in === 'travel' || !s.transition_in ? 0 : 12))} durationInFrames={40}>
                 <Audio src={staticFile(s.transition_in === 'fold' ? 'sfx/fold.wav' : 'sfx/slide.wav')} volume={0.16} />
+              </Sequence>,
+            );
+          }
+          if (s.counter2 && film.counter2) {
+            out.push(
+              <Sequence key={`${s.id}-ctr2`} from={start + 6} durationInFrames={45}>
+                <Audio src={staticFile(s.counter2 === 'CRASH' ? 'sfx/fold.wav' : 'sfx/stamp.wav')} volume={0.35} />
               </Sequence>,
             );
           }

@@ -1,0 +1,5833 @@
+{
+  "format": "inkline",
+  "title": "How Americans Paid for Things Before National Paper Money",
+  "fps": 30,
+  "palette": {
+    "paper": "#F3EEE3",
+    "ink": "#1E1B18",
+    "a": "#2E6B3F",
+    "b": "#9C3D2E"
+  },
+  "spine": "none",
+  "voices": {
+    "narrator": "aura-2-zeus-en"
+  },
+  "vo_file": null,
+  "music_file": null,
+  "sfx": true,
+  "counter": {
+    "label": "the year",
+    "value": "1855",
+    "at": 0.4,
+    "icon": "calendar"
+  },
+  "counter2": {
+    "label": "Continentals per $1 silver",
+    "value": "1.25",
+    "icon": "note",
+    "labelSize": 27
+  },
+  "sources": [
+    {
+      "outlet": "Van Court's Bank Note Reporter and Counterfeit Detector",
+      "finding": "Merchants checked notes against printed reporters"
+    },
+    {
+      "outlet": "Stephen Mihm, A Nation of Counterfeiters (2007)",
+      "finding": "Thousands of kinds of paper money circulated by the 1850s"
+    },
+    {
+      "outlet": "E. James Ferguson, The Power of the Purse (1961)",
+      "finding": "Continental currency financed the early Revolution"
+    },
+    {
+      "outlet": "Federal Reserve Bank of San Francisco",
+      "finding": "Wildcat banks \"more accessible to wildcats than people\""
+    },
+    {
+      "outlet": "U.S. Currency Education Program",
+      "finding": "All U.S. currency issued since 1861 remains valid at face value"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s001",
+      "strip_x": 0,
+      "vo": "How did Americans pay for things before there was national paper money?",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "keeper",
+          "x": 1240,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#6B4A32",
+            "hairStyle": "bun",
+            "shirt": "#3E5C76",
+            "pants": "#3E5C76"
+          },
+          "pose": "hands_hips",
+          "mood": "neutral",
+          "at": 0.1,
+          "scale": 1.55,
+          "face": -1
+        },
+        {
+          "type": "prop",
+          "kind": "counter",
+          "x": 1200,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1
+        },
+        {
+          "type": "actor",
+          "who": "farmer",
+          "x": 520,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#C9A24B",
+            "hairStyle": "cap",
+            "shirt": "#B5643C",
+            "pants": "#4A3B2F"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.3,
+          "scale": 1.6,
+          "face": 1
+        },
+        {
+          "type": "prop",
+          "kind": "sack",
+          "x": 900,
+          "y": 900,
+          "at": 0.5,
+          "scale": 0.7
+        },
+        {
+          "type": "note",
+          "text": "?",
+          "x": 760,
+          "y": 330,
+          "at": 1.4,
+          "size": 140,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "farmer",
+          "at": 1.8,
+          "pose": "think",
+          "look": 1
+        },
+        {
+          "who": "keeper",
+          "at": 3.52,
+          "look": 1
+        }
+      ],
+      "transition_in": "none",
+      "t_start": 0,
+      "t_end": 5.25
+    },
+    {
+      "id": "s002",
+      "strip_x": 0,
+      "vo": "It's eighteen fifty-five, in a general store in Ohio.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "Main St.",
+          "x": 760,
+          "y": 300,
+          "at": 0.4,
+          "size": 72,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0.2,
+          "pose": "wave",
+          "mood": "happy"
+        },
+        {
+          "who": "keeper",
+          "at": 2.23,
+          "look": 1
+        }
+      ],
+      "t_start": 5.25,
+      "t_end": 9.3
+    },
+    {
+      "id": "s003",
+      "strip_x": 0,
+      "vo": "A farmer sets a sack of flour on the counter",
+      "elements": [],
+      "cues": [
+        {
+          "who": "farmer",
+          "at": 0,
+          "pose": "point",
+          "mood": "happy",
+          "face": 1
+        },
+        {
+          "who": "keeper",
+          "at": 1.1,
+          "pose": "relaxed"
+        },
+        {
+          "who": "keeper",
+          "at": 2.78,
+          "look": 1
+        }
+      ],
+      "t_start": 9.3,
+      "t_end": 13.75
+    },
+    {
+      "id": "s004",
+      "strip_x": 0,
+      "vo": "and hands the shopkeeper a five-dollar bill.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 860,
+          "y": 470,
+          "at": 0.4,
+          "scale": 0.75,
+          "text": "$5"
+        }
+      ],
+      "cues": [
+        {
+          "who": "farmer",
+          "at": 0,
+          "pose": "open_hands"
+        },
+        {
+          "who": "keeper",
+          "at": 1.83,
+          "look": 1
+        }
+      ],
+      "t_start": 13.75,
+      "t_end": 17
+    },
+    {
+      "id": "s005",
+      "strip_x": 0,
+      "vo": "She doesn't take it.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0,
+          "pose": "arms_crossed",
+          "mood": "neutral"
+        }
+      ],
+      "t_start": 17,
+      "t_end": 19.05
+    },
+    {
+      "id": "s006",
+      "strip_x": 0,
+      "vo": "Not yet.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "farmer",
+          "at": 0,
+          "pose": "shrug",
+          "mood": "worried"
+        },
+        {
+          "who": "keeper",
+          "at": 0.8,
+          "look": 1
+        }
+      ],
+      "t_start": 19.05,
+      "t_end": 20.65
+    },
+    {
+      "id": "s007",
+      "strip_x": 0,
+      "vo": "First she pulls a thick booklet out from under the counter",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "booklet",
+          "x": 1440,
+          "y": 570,
+          "at": 0.6,
+          "scale": 0.6,
+          "text": ""
+        }
+      ],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "keeper",
+          "at": 2.73,
+          "look": 1
+        }
+      ],
+      "t_start": 20.65,
+      "t_end": 25.5
+    },
+    {
+      "id": "s008",
+      "strip_x": 0,
+      "vo": "and flips through it, looking for the name of the bank printed on that bill.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "page 214...",
+          "x": 1500,
+          "y": 470,
+          "at": 1,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0,
+          "pose": "think"
+        },
+        {
+          "who": "keeper",
+          "at": 2.6,
+          "look": 1
+        },
+        {
+          "who": "keeper",
+          "at": 4.53,
+          "look": -1
+        }
+      ],
+      "camera": {
+        "zoom": 1.15,
+        "focus": [
+          1150,
+          560
+        ]
+      },
+      "t_start": 25.5,
+      "t_end": 31.95
+    },
+    {
+      "id": "s009",
+      "strip_x": 0,
+      "vo": "Is the bank real?",
+      "elements": [
+        {
+          "type": "note",
+          "text": "legit?",
+          "x": 940,
+          "y": 330,
+          "at": 0.2,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0,
+          "pose": "think"
+        }
+      ],
+      "t_start": 31.95,
+      "t_end": 34
+    },
+    {
+      "id": "s010",
+      "strip_x": 0,
+      "vo": "Is it still open?",
+      "elements": [
+        {
+          "type": "note",
+          "text": "in business?",
+          "x": 940,
+          "y": 400,
+          "at": 0.2,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 34,
+      "t_end": 36.05
+    },
+    {
+      "id": "s011",
+      "strip_x": 0,
+      "vo": "Is this note a known fake?",
+      "elements": [
+        {
+          "type": "note",
+          "text": "counterfeit?",
+          "x": 940,
+          "y": 470,
+          "at": 0.2,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "farmer",
+          "at": 0,
+          "mood": "worried"
+        }
+      ],
+      "t_start": 36.05,
+      "t_end": 38.9
+    },
+    {
+      "id": "s012",
+      "strip_x": 0,
+      "vo": "And if it's genuine, what's it worth here today?",
+      "elements": [],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0,
+          "pose": "point_up"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "focus": [
+          960,
+          540
+        ]
+      },
+      "t_start": 38.9,
+      "t_end": 42.95
+    },
+    {
+      "id": "s013",
+      "strip_x": 0,
+      "vo": "Because a five-dollar bill from a bank three states away",
+      "elements": [
+        {
+          "type": "note",
+          "text": "3 states east",
+          "x": 640,
+          "y": 300,
+          "at": 0.6,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "farmer",
+          "at": 0,
+          "pose": "open_hands"
+        }
+      ],
+      "t_start": 42.95,
+      "t_end": 47.4
+    },
+    {
+      "id": "s014",
+      "strip_x": 0,
+      "vo": "might only buy four dollars and change worth of flour in Ohio.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$5 note = $4.20 here",
+          "x": 600,
+          "y": 300,
+          "at": 0.4,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "farmer",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        },
+        {
+          "who": "keeper",
+          "at": 2,
+          "pose": "shrug"
+        }
+      ],
+      "t_start": 47.4,
+      "t_end": 52.65
+    },
+    {
+      "id": "s015",
+      "strip_x": 1,
+      "vo": "The farmer and the shopkeeper are made up.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "booklet",
+          "x": 960,
+          "y": 480,
+          "at": 0.2,
+          "scale": 1.7,
+          "text": "",
+          "side": "b"
+        },
+        {
+          "type": "note",
+          "text": "pretend people",
+          "x": 300,
+          "y": 250,
+          "at": 0.6,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 52.65,
+      "t_end": 56.3
+    },
+    {
+      "id": "s016",
+      "strip_x": 1,
+      "vo": "The booklet is real.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "GENUINE",
+          "x": 1450,
+          "y": 800,
+          "at": 0.3,
+          "side": "a",
+          "rotate": -6
+        }
+      ],
+      "cues": [],
+      "t_start": 56.3,
+      "t_end": 58.35
+    },
+    {
+      "id": "s017",
+      "strip_x": 1,
+      "vo": "Publications like Van Court's Bank Note Reporter and Counterfeit Detector were printed for exactly this job,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "Van Court, Philadelphia",
+          "x": 300,
+          "y": 870,
+          "at": 1.2,
+          "size": 58,
+          "side": "b",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "for merchants",
+          "x": 300,
+          "y": 360,
+          "at": 3.6,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 58.35,
+      "t_end": 65.2
+    },
+    {
+      "id": "s018",
+      "strip_x": 1,
+      "vo": "and merchants used them to keep track of which notes to accept, and at what discount.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "Bank of X: 5% off",
+          "x": 300,
+          "y": 860,
+          "at": 0.8,
+          "size": 56,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "Bank of Y: worthless",
+          "x": 300,
+          "y": 940,
+          "at": 2.4,
+          "size": 56,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 65.2,
+      "t_end": 72.05
+    },
+    {
+      "id": "s019",
+      "strip_x": 2,
+      "vo": "They needed them because in eighteen fifty-five, the United States government didn't print paper money.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 520,
+          "y": 900,
+          "at": 0.2,
+          "scale": 0.85
+        },
+        {
+          "type": "note",
+          "text": "US Treasury",
+          "x": 420,
+          "y": 480,
+          "at": 0.8,
+          "size": 62,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "coins only",
+          "x": 420,
+          "y": 300,
+          "at": 3,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 72.05,
+      "t_end": 78.5
+    },
+    {
+      "id": "s020",
+      "strip_x": 2,
+      "vo": "It made coins.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 900,
+          "y": 700,
+          "at": 0.2,
+          "scale": 1
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1040,
+          "y": 760,
+          "at": 0.5,
+          "scale": 0.8
+        }
+      ],
+      "cues": [],
+      "t_start": 78.5,
+      "t_end": 80.15
+    },
+    {
+      "id": "s021",
+      "strip_x": 2,
+      "vo": "Paper money came from private banks,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1350,
+          "y": 380,
+          "at": 0.2,
+          "scale": 0.8,
+          "text": "$1"
+        }
+      ],
+      "cues": [],
+      "t_start": 80.15,
+      "t_end": 83
+    },
+    {
+      "id": "s022",
+      "strip_x": 2,
+      "vo": "and also from railroads, stores, churches and cities.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1150,
+          "y": 560,
+          "at": 0.2,
+          "scale": 0.6,
+          "text": "$2",
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1500,
+          "y": 560,
+          "at": 0.8,
+          "scale": 0.6,
+          "text": "$3"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1300,
+          "y": 740,
+          "at": 1.4,
+          "scale": 0.6,
+          "text": "$1",
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1620,
+          "y": 740,
+          "at": 2,
+          "scale": 0.6,
+          "text": "50c"
+        }
+      ],
+      "cues": [],
+      "t_start": 83,
+      "t_end": 86.65
+    },
+    {
+      "id": "s023",
+      "strip_x": 2,
+      "vo": "By the eighteen fifties, in historian Stephen Mihm's account, thousands of different kinds of paper were passing as American money.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "thousands of designs",
+          "x": 900,
+          "y": 300,
+          "at": 2.6,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "Mihm, A Nation of Counterfeiters",
+          "x": 300,
+          "y": 960,
+          "at": 4.4,
+          "size": 50,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 86.65,
+      "t_end": 95.1
+    },
+    {
+      "id": "s024",
+      "strip_x": 3,
+      "vo": "So how did a whole country buy and sell anything?",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "c0",
+          "x": 420,
+          "y": 900,
+          "look": {
+            "skin": "#F0C8A0",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#E3B341",
+            "pants": "#34495E"
+          },
+          "pose": "think",
+          "mood": "neutral",
+          "at": 0.1,
+          "scale": 1.4,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "c2",
+          "x": 760,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9A24B",
+            "hairStyle": "long",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "shrug",
+          "mood": "neutral",
+          "at": 0.4,
+          "scale": 1.4,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "t_start": 95.1,
+      "t_end": 99.55
+    },
+    {
+      "id": "s025",
+      "strip_x": 3,
+      "vo": "With almost anything it could get its hands on,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "beads",
+          "x": 1150,
+          "y": 460,
+          "at": 0.2,
+          "scale": 0.6
+        },
+        {
+          "type": "prop",
+          "kind": "leaf",
+          "x": 1480,
+          "y": 520,
+          "at": 0.8,
+          "scale": 0.5
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1300,
+          "y": 720,
+          "at": 1.4,
+          "scale": 0.8
+        }
+      ],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        }
+      ],
+      "t_start": 99.55,
+      "t_end": 103.6
+    },
+    {
+      "id": "s026",
+      "strip_x": 3,
+      "vo": "and every option came with its own problem.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "catch",
+          "x": 1300,
+          "y": 300,
+          "at": 0.4,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "head_hands",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 103.6,
+      "t_end": 107.25
+    },
+    {
+      "id": "s027",
+      "strip_x": 3,
+      "vo": "To see how a shopkeeper ended up needing that booklet,",
+      "elements": [],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0,
+          "pose": "think"
+        },
+        {
+          "who": "c0",
+          "at": 2.23,
+          "look": -1
+        }
+      ],
+      "t_start": 107.25,
+      "t_end": 111.7
+    },
+    {
+      "id": "s028",
+      "strip_x": 3,
+      "vo": "we have to go back to before there was a United States.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "rewind",
+          "x": 900,
+          "y": 600,
+          "at": 0.4,
+          "size": 72,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0,
+          "pose": "point_up"
+        },
+        {
+          "who": "c0",
+          "at": 2.83,
+          "look": 1
+        }
+      ],
+      "t_start": 111.7,
+      "t_end": 116.95
+    },
+    {
+      "id": "s029",
+      "strip_x": 4,
+      "vo": "The English colonies were chronically short of official coins,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 600,
+          "y": 640,
+          "at": 0.3,
+          "scale": 0.7
+        },
+        {
+          "type": "note",
+          "text": "coins: few",
+          "x": 520,
+          "y": 400,
+          "at": 1.2,
+          "size": 66,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "ink_flood",
+      "counter": "1637",
+      "t_start": 116.95,
+      "t_end": 121
+    },
+    {
+      "id": "s030",
+      "strip_x": 4,
+      "vo": "so colonists used things people already valued.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c3",
+          "x": 1150,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "think",
+          "mood": "neutral",
+          "at": 0.2,
+          "scale": 1.5,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "t_start": 121,
+      "t_end": 124.25
+    },
+    {
+      "id": "s031",
+      "strip_x": 4,
+      "vo": "In Massachusetts, that meant wampum,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "beads",
+          "x": 760,
+          "y": 520,
+          "at": 0.2,
+          "scale": 1.1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "point",
+          "face": -1
+        }
+      ],
+      "t_start": 124.25,
+      "t_end": 126.7
+    },
+    {
+      "id": "s032",
+      "strip_x": 4,
+      "vo": "the shell beads Native peoples in the Northeast had long made and traded.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "white and purple shell",
+          "x": 520,
+          "y": 300,
+          "at": 1.2,
+          "size": 60,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 2.6,
+          "pose": "explain"
+        }
+      ],
+      "t_start": 126.7,
+      "t_end": 132.35
+    },
+    {
+      "id": "s033",
+      "strip_x": 4,
+      "vo": "In sixteen thirty-seven, the colony made wampum legal money, at six beads to the penny.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "6 per penny",
+          "x": 520,
+          "y": 820,
+          "at": 2.4,
+          "size": 68,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "hands_hips",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 132.35,
+      "t_end": 138.8
+    },
+    {
+      "id": "s034",
+      "strip_x": 5,
+      "vo": "In Virginia, the money was tobacco.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "leaf",
+          "x": 560,
+          "y": 560,
+          "at": 0.2,
+          "scale": 1.2
+        },
+        {
+          "type": "note",
+          "text": "Chesapeake",
+          "x": 900,
+          "y": 300,
+          "at": 0.4,
+          "size": 70,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 138.8,
+      "t_end": 141.65
+    },
+    {
+      "id": "s035",
+      "strip_x": 5,
+      "vo": "People paid taxes and church tithes in it and bought English goods with it.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c1",
+          "x": 1150,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#A44A3F",
+            "pants": "#2B2B2B"
+          },
+          "pose": "open_hands",
+          "mood": "neutral",
+          "at": 0.2,
+          "scale": 1.5,
+          "face": -1
+        },
+        {
+          "type": "prop",
+          "kind": "box",
+          "x": 1500,
+          "y": 900,
+          "at": 1.6,
+          "scale": 0.8
+        }
+      ],
+      "cues": [],
+      "t_start": 141.65,
+      "t_end": 147.7
+    },
+    {
+      "id": "s036",
+      "strip_x": 5,
+      "vo": "Prices for almost everything were given in pounds of tobacco,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "prices in lbs",
+          "x": 400,
+          "y": 860,
+          "at": 0.8,
+          "size": 60,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c1",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        }
+      ],
+      "t_start": 147.7,
+      "t_end": 152.15
+    },
+    {
+      "id": "s037",
+      "strip_x": 5,
+      "vo": "including indentured servants and enslaved people, who were bought to grow more of it.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "c1",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        }
+      ],
+      "hold": true,
+      "camera": {
+        "zoom": 1.08,
+        "focus": [
+          960,
+          560
+        ]
+      },
+      "t_start": 152.15,
+      "t_end": 158.2
+    },
+    {
+      "id": "s038",
+      "strip_x": 5,
+      "vo": "Later, Virginia set up inspection warehouses.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1520,
+          "y": 900,
+          "at": 0.2,
+          "scale": 0.75
+        }
+      ],
+      "cues": [
+        {
+          "who": "c1",
+          "at": 0,
+          "pose": "relaxed",
+          "mood": "neutral"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "focus": [
+          960,
+          540
+        ]
+      },
+      "t_start": 158.2,
+      "t_end": 161.05
+    },
+    {
+      "id": "s039",
+      "strip_x": 5,
+      "vo": "You brought in your tobacco, it passed inspection,",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "OK",
+          "x": 1460,
+          "y": 520,
+          "at": 1,
+          "side": "a",
+          "rotate": 8
+        }
+      ],
+      "cues": [
+        {
+          "who": "c1",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        }
+      ],
+      "t_start": 161.05,
+      "t_end": 164.7
+    },
+    {
+      "id": "s040",
+      "strip_x": 5,
+      "vo": "and you got a paper receipt called a tobacco note, which people used as currency.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 860,
+          "y": 380,
+          "at": 0.8,
+          "scale": 0.7,
+          "text": "500 lbs"
+        },
+        {
+          "type": "note",
+          "text": "spendable",
+          "x": 860,
+          "y": 540,
+          "at": 2.6,
+          "size": 60,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c1",
+          "at": 0.6,
+          "pose": "celebrate",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 164.7,
+      "t_end": 171.15
+    },
+    {
+      "id": "s041",
+      "strip_x": 6,
+      "vo": "The trouble is that tobacco money rose and fell with the crop.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "linechart",
+          "points": [
+            {
+              "v": 4,
+              "label": "good year"
+            },
+            {
+              "v": 7
+            },
+            {
+              "v": 2.5
+            },
+            {
+              "v": 6
+            },
+            {
+              "v": 1.5
+            },
+            {
+              "v": 5,
+              "label": "bad year"
+            }
+          ],
+          "x": 360,
+          "y": 320,
+          "w": 1000,
+          "h": 380,
+          "at": 0.3,
+          "side": "b",
+          "draw": 55,
+          "title": "tobacco value swings (illustration)",
+          "min": 0,
+          "max": 8
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 171.15,
+      "t_end": 176.4
+    },
+    {
+      "id": "s042",
+      "strip_x": 6,
+      "vo": "In the mid-sixteen hundreds, overproduction and wartime shipping problems sent tobacco prices swinging wildly.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "too much crop",
+          "x": 420,
+          "y": 860,
+          "at": 1.6,
+          "size": 58,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "ships at war",
+          "x": 900,
+          "y": 860,
+          "at": 3.4,
+          "size": 58,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 176.4,
+      "t_end": 182.45
+    },
+    {
+      "id": "s043",
+      "strip_x": 6,
+      "vo": "Imagine your paycheck being worth more or less depending on the harvest and a war across the ocean.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "your pay, in leaves",
+          "x": 1000,
+          "y": 960,
+          "at": 2.6,
+          "size": 58,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "camera": {
+        "zoom": 1.08,
+        "focus": [
+          900,
+          560
+        ]
+      },
+      "t_start": 182.45,
+      "t_end": 190.1
+    },
+    {
+      "id": "s044",
+      "strip_x": 7,
+      "vo": "Then came paper.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1400,
+          "y": 430,
+          "at": 0.2,
+          "scale": 0.8,
+          "text": "5s"
+        }
+      ],
+      "cues": [],
+      "counter": "1690",
+      "t_start": 190.1,
+      "t_end": 191.75
+    },
+    {
+      "id": "s045",
+      "strip_x": 7,
+      "vo": "In sixteen ninety, Massachusetts sent soldiers to attack Quebec, promising them a share of the loot.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "soldier1",
+          "x": 420,
+          "y": 900,
+          "look": {
+            "skin": "#F0C8A0",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#9C3D2E",
+            "pants": "#3B4A5A"
+          },
+          "pose": "point",
+          "mood": "happy",
+          "at": 0.1,
+          "scale": 1.45,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "soldier2",
+          "x": 640,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#9C3D2E",
+            "pants": "#3B4A5A"
+          },
+          "pose": "celebrate",
+          "mood": "happy",
+          "at": 0.4,
+          "scale": 1.45,
+          "face": 1
+        },
+        {
+          "type": "note",
+          "text": "New France",
+          "x": 1000,
+          "y": 300,
+          "at": 2,
+          "size": 70,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 191.75,
+      "t_end": 198.6
+    },
+    {
+      "id": "s046",
+      "strip_x": 7,
+      "vo": "The attack failed.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "RETREAT",
+          "x": 1250,
+          "y": 680,
+          "at": 0.2,
+          "side": "b",
+          "rotate": -8
+        }
+      ],
+      "cues": [
+        {
+          "who": "soldier1",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        },
+        {
+          "who": "soldier2",
+          "at": 0.3,
+          "pose": "head_hands",
+          "mood": "sad"
+        }
+      ],
+      "t_start": 198.6,
+      "t_end": 200.25
+    },
+    {
+      "id": "s047",
+      "strip_x": 7,
+      "vo": "They came home with nothing,",
+      "elements": [],
+      "cues": [
+        {
+          "who": "soldier2",
+          "at": 0,
+          "pose": "open_hands",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 200.25,
+      "t_end": 202.7
+    },
+    {
+      "id": "s048",
+      "strip_x": 7,
+      "vo": "the colony had no coins to pay them,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "treasury: empty",
+          "x": 1250,
+          "y": 300,
+          "at": 0.4,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "soldier1",
+          "at": 0,
+          "pose": "arms_crossed",
+          "mood": "angry"
+        }
+      ],
+      "t_start": 202.7,
+      "t_end": 206.35
+    },
+    {
+      "id": "s049",
+      "strip_x": 7,
+      "vo": "and it was facing a possible mutiny.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "soldier1",
+          "at": 0,
+          "pose": "point",
+          "mood": "angry"
+        },
+        {
+          "who": "soldier2",
+          "at": 0.6,
+          "pose": "arms_crossed",
+          "mood": "angry"
+        }
+      ],
+      "t_start": 206.35,
+      "t_end": 209.6
+    },
+    {
+      "id": "s050",
+      "strip_x": 8,
+      "vo": "So on December tenth, sixteen ninety, Massachusetts ordered paper money printed to pay its soldiers.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 760,
+          "y": 460,
+          "at": 0.4,
+          "scale": 1.4,
+          "text": "5 shillings",
+          "side": "a"
+        },
+        {
+          "type": "note",
+          "text": "Dec. 10, 1690",
+          "x": 300,
+          "y": 280,
+          "at": 1.6,
+          "size": 62,
+          "life": 1
+        },
+        {
+          "type": "actor",
+          "who": "soldier2",
+          "x": 1400,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#9C3D2E",
+            "pants": "#3B4A5A"
+          },
+          "pose": "celebrate",
+          "mood": "happy",
+          "at": 2.6,
+          "scale": 1.45,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "t_start": 209.6,
+      "t_end": 216.05
+    },
+    {
+      "id": "s051",
+      "strip_x": 8,
+      "vo": "It was the first government paper money in the colonies.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "1ST",
+          "x": 760,
+          "y": 760,
+          "at": 0.3,
+          "side": "a",
+          "rotate": -5
+        }
+      ],
+      "cues": [],
+      "t_start": 216.05,
+      "t_end": 220.5
+    },
+    {
+      "id": "s052",
+      "strip_x": 8,
+      "vo": "At first, people didn't want it for much besides paying taxes,",
+      "elements": [],
+      "cues": [
+        {
+          "who": "soldier2",
+          "at": 0,
+          "pose": "shrug",
+          "mood": "neutral"
+        },
+        {
+          "who": "soldier2",
+          "at": 2.43,
+          "look": -1
+        }
+      ],
+      "t_start": 220.5,
+      "t_end": 225.35
+    },
+    {
+      "id": "s053",
+      "strip_x": 8,
+      "vo": "but the idea spread, and other colonies started printing their own.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1100,
+          "y": 300,
+          "at": 0.6,
+          "scale": 0.5,
+          "text": "RI"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1350,
+          "y": 380,
+          "at": 1.2,
+          "scale": 0.5,
+          "text": "CT",
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1100,
+          "y": 460,
+          "at": 1.8,
+          "scale": 0.5,
+          "text": "NY"
+        }
+      ],
+      "cues": [
+        {
+          "who": "soldier2",
+          "at": 0,
+          "pose": "point",
+          "face": -1
+        }
+      ],
+      "t_start": 225.35,
+      "t_end": 230.2
+    },
+    {
+      "id": "s054",
+      "strip_x": 9,
+      "vo": "Then the colonies went to war with Britain, and paper money went national for the first time.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "delegate",
+          "x": 520,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9C4BA",
+            "hairStyle": "short",
+            "shirt": "#34495E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "explain",
+          "mood": "neutral",
+          "at": 0.2,
+          "scale": 1.55,
+          "face": 1
+        },
+        {
+          "type": "prop",
+          "kind": "counter",
+          "x": 1150,
+          "y": 900,
+          "at": 0.4,
+          "scale": 0.8
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 3.83,
+          "look": 1
+        }
+      ],
+      "transition_in": "ink_flood",
+      "counter": "1775",
+      "t_start": 230.2,
+      "t_end": 237.45
+    },
+    {
+      "id": "s055",
+      "strip_x": 9,
+      "vo": "In June seventeen seventy-five, the Continental Congress voted to issue two million dollars in paper bills to pay for the war.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1150,
+          "y": 420,
+          "at": 1.4,
+          "scale": 0.9,
+          "text": "$2,000,000"
+        },
+        {
+          "type": "note",
+          "text": "Philadelphia",
+          "x": 1080,
+          "y": 230,
+          "at": 0.6,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "point_up"
+        },
+        {
+          "who": "delegate",
+          "at": 3.4,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "delegate",
+          "at": 6.12,
+          "look": 1
+        }
+      ],
+      "t_start": 237.45,
+      "t_end": 246.3
+    },
+    {
+      "id": "s056",
+      "strip_x": 9,
+      "vo": "The war lasted far longer than anyone expected.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "calendar",
+          "x": 1500,
+          "y": 620,
+          "at": 0.3,
+          "scale": 1,
+          "text": "79"
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "think",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 246.3,
+      "t_end": 249.95
+    },
+    {
+      "id": "s057",
+      "strip_x": 9,
+      "vo": "By the end of seventeen seventy-nine, Congress had authorized more than two hundred forty-one million.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 1150,
+          "y": 900,
+          "at": 0.6,
+          "scale": 1,
+          "h": 360,
+          "w": 220
+        },
+        {
+          "type": "note",
+          "text": "$241,000,000+",
+          "x": 800,
+          "y": 300,
+          "at": 2,
+          "size": 78,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "head_hands",
+          "mood": "worried"
+        },
+        {
+          "who": "delegate",
+          "at": 4.22,
+          "look": -1
+        }
+      ],
+      "t_start": 249.95,
+      "t_end": 256.4
+    },
+    {
+      "id": "s058",
+      "strip_x": 10,
+      "vo": "And Congress had no power to tax.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "delegate",
+          "x": 760,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9C4BA",
+            "hairStyle": "short",
+            "shirt": "#34495E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "open_hands",
+          "mood": "worried",
+          "at": 0,
+          "scale": 1.55,
+          "face": 1
+        },
+        {
+          "type": "stamp",
+          "text": "BROKE",
+          "x": 1200,
+          "y": 270,
+          "at": 0.6,
+          "side": "b",
+          "rotate": -6
+        }
+      ],
+      "cues": [],
+      "t_start": 256.4,
+      "t_end": 259.65
+    },
+    {
+      "id": "s059",
+      "strip_x": 10,
+      "vo": "It could only ask the states to help redeem the money,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "please?",
+          "x": 1250,
+          "y": 640,
+          "at": 0.6,
+          "size": 64,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "open_hands"
+        }
+      ],
+      "t_start": 259.65,
+      "t_end": 264.5
+    },
+    {
+      "id": "s060",
+      "strip_x": 10,
+      "vo": "so these Continental dollars had very little behind them.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1300,
+          "y": 700,
+          "at": 0.3,
+          "scale": 0.8,
+          "text": "$1"
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "shrug"
+        }
+      ],
+      "t_start": 264.5,
+      "t_end": 268.55
+    },
+    {
+      "id": "s061",
+      "strip_x": 10,
+      "vo": "The states printed tens of millions of dollars of their own paper on top.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 380,
+          "y": 360,
+          "at": 0.4,
+          "scale": 0.5,
+          "text": "VA",
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 380,
+          "y": 500,
+          "at": 1,
+          "scale": 0.5,
+          "text": "PA"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 380,
+          "y": 640,
+          "at": 1.6,
+          "scale": 0.5,
+          "text": "MA",
+          "side": "b"
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "point",
+          "face": -1
+        },
+        {
+          "who": "delegate",
+          "at": 3.83,
+          "look": 1
+        }
+      ],
+      "t_start": 268.55,
+      "t_end": 274.6
+    },
+    {
+      "id": "s062",
+      "strip_x": 10,
+      "vo": "And the British ran a counterfeiting campaign against the Continental dollar.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c1",
+          "x": 1550,
+          "y": 900,
+          "look": {
+            "skin": "#F0C8A0",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#9C3D2E",
+            "pants": "#3B4A5A"
+          },
+          "pose": "arms_crossed",
+          "mood": "angry",
+          "at": 0.3,
+          "scale": 1.4,
+          "face": -1
+        },
+        {
+          "type": "note",
+          "text": "fakes",
+          "x": 1300,
+          "y": 300,
+          "at": 2,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 274.6,
+      "t_end": 279.45
+    },
+    {
+      "id": "s063",
+      "strip_x": 10,
+      "vo": "Nobody knows its full size.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "how many fakes?",
+          "x": 1060,
+          "y": 560,
+          "at": 0.3,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "think"
+        }
+      ],
+      "t_start": 279.45,
+      "t_end": 281.9
+    },
+    {
+      "id": "s064",
+      "strip_x": 11,
+      "vo": "Watch what that did.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "c2",
+          "x": 520,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9A24B",
+            "hairStyle": "long",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "point_up",
+          "mood": "neutral",
+          "at": 0.1,
+          "scale": 1.55,
+          "face": 1
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1150,
+          "y": 600,
+          "at": 0.6,
+          "scale": 1.3,
+          "text": "$1"
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "counter": "1777",
+      "counter2": "1.25",
+      "t_start": 281.9,
+      "t_end": 283.95
+    },
+    {
+      "id": "s065",
+      "strip_x": 11,
+      "vo": "In January seventeen seventy-seven, it took about one and a quarter paper Continentals to buy one silver dollar.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 900,
+          "y": 420,
+          "at": 1.2,
+          "scale": 0.55,
+          "text": "$1"
+        },
+        {
+          "type": "note",
+          "text": "= 1 coin",
+          "x": 1100,
+          "y": 820,
+          "at": 2.6,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "explain"
+        },
+        {
+          "who": "c2",
+          "at": 5.12,
+          "look": -1
+        }
+      ],
+      "t_start": 283.95,
+      "t_end": 291.6
+    },
+    {
+      "id": "s066",
+      "strip_x": 11,
+      "vo": "A year later, it took four.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 900,
+          "y": 520,
+          "at": 0.3,
+          "scale": 0.55,
+          "text": "$1"
+        }
+      ],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "open_hands"
+        }
+      ],
+      "counter": "1778",
+      "counter2": "4",
+      "t_start": 291.6,
+      "t_end": 294.45
+    },
+    {
+      "id": "s067",
+      "strip_x": 11,
+      "vo": "In January seventeen seventy-nine, eight.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 860,
+          "y": 620,
+          "at": 0.3,
+          "scale": 0.55,
+          "text": "$1",
+          "side": "b"
+        }
+      ],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "think",
+          "mood": "worried"
+        }
+      ],
+      "counter": "1779",
+      "counter2": "8",
+      "t_start": 294.45,
+      "t_end": 296.9
+    },
+    {
+      "id": "s068",
+      "strip_x": 11,
+      "vo": "By October, thirty.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 820,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1,
+          "h": 140,
+          "w": 200
+        }
+      ],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "head_hands",
+          "mood": "worried"
+        }
+      ],
+      "counter2": "30",
+      "t_start": 296.9,
+      "t_end": 298.55
+    },
+    {
+      "id": "s069",
+      "strip_x": 11,
+      "vo": "In January seventeen eighty-one, one hundred.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 820,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1,
+          "h": 300,
+          "w": 200
+        }
+      ],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        }
+      ],
+      "counter": "1781",
+      "counter2": "100",
+      "t_start": 298.55,
+      "t_end": 301.4
+    },
+    {
+      "id": "s070",
+      "strip_x": 11,
+      "vo": "That April, about a hundred and sixty-seven.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 820,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1,
+          "h": 440,
+          "w": 200
+        }
+      ],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "head_hands",
+          "mood": "sad"
+        }
+      ],
+      "counter2": "167.5",
+      "t_start": 301.4,
+      "t_end": 304.65
+    },
+    {
+      "id": "s071",
+      "strip_x": 11,
+      "vo": "In May seventeen eighty-one, the currency collapsed,",
+      "elements": [],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        }
+      ],
+      "counter2": "CRASH",
+      "t_start": 304.65,
+      "t_end": 307.9
+    },
+    {
+      "id": "s072",
+      "strip_x": 11,
+      "vo": "and not worth a Continental became a way of saying something was worthless.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "ZERO",
+          "x": 1150,
+          "y": 360,
+          "at": 0.8,
+          "side": "b",
+          "rotate": -7
+        }
+      ],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "shrug",
+          "mood": "neutral"
+        },
+        {
+          "who": "c2",
+          "at": 3.23,
+          "look": 1
+        }
+      ],
+      "t_start": 307.9,
+      "t_end": 313.55
+    },
+    {
+      "id": "s073",
+      "strip_x": 12,
+      "vo": "Under the Funding Act of seventeen ninety, the leftover Continentals were exchanged for government bonds at a hundred to one.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 460,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1,
+          "h": 420,
+          "w": 220
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1100,
+          "y": 820,
+          "at": 2.6,
+          "scale": 0.5
+        },
+        {
+          "type": "note",
+          "text": "100 : 1",
+          "x": 760,
+          "y": 320,
+          "at": 3.4,
+          "size": 110,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "counter": "1790",
+      "t_start": 313.55,
+      "t_end": 322
+    },
+    {
+      "id": "s074",
+      "strip_x": 12,
+      "vo": "A penny on the dollar.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "1 cent",
+          "x": 1100,
+          "y": 640,
+          "at": 0.3,
+          "size": 70,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 322,
+      "t_end": 324.45
+    },
+    {
+      "id": "s075",
+      "strip_x": 12,
+      "vo": "For the people holding those bills, that was a disaster.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c3",
+          "x": 1500,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "head_hands",
+          "mood": "sad",
+          "at": 0.2,
+          "scale": 1.45,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "t_start": 324.45,
+      "t_end": 328.9
+    },
+    {
+      "id": "s076",
+      "strip_x": 12,
+      "vo": "But the historian E. James Ferguson argued that this paper money paid for the first five years of the Revolution.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "war years 1775-1780",
+          "x": 300,
+          "y": 260,
+          "at": 1.8,
+          "size": 58,
+          "side": "a",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "Ferguson, The Power of the Purse",
+          "x": 300,
+          "y": 960,
+          "at": 3.6,
+          "size": 50,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "think",
+          "mood": "neutral"
+        }
+      ],
+      "t_start": 328.9,
+      "t_end": 337.35
+    },
+    {
+      "id": "s077",
+      "strip_x": 12,
+      "vo": "The cost fell on everyone whose money lost value in their hands, a bit like a tax.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "hidden tax",
+          "x": 1200,
+          "y": 320,
+          "at": 2,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        },
+        {
+          "who": "c3",
+          "at": 2.8,
+          "pose": "shrug"
+        }
+      ],
+      "t_start": 337.35,
+      "t_end": 344.6
+    },
+    {
+      "id": "s078",
+      "strip_x": 13,
+      "vo": "The people who wrote the Constitution remembered all of this.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "delegate",
+          "x": 420,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9C4BA",
+            "hairStyle": "short",
+            "shirt": "#34495E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "think",
+          "mood": "neutral",
+          "at": 0.1,
+          "scale": 1.5,
+          "face": 1
+        },
+        {
+          "type": "clipping",
+          "source": "US Constitution",
+          "date": "Art. I, Sec. 10",
+          "lines": [
+            "No State shall... emit Bills of Credit;",
+            "make any Thing but gold and silver Coin",
+            "a Tender in Payment of Debts"
+          ],
+          "hl": [
+            0
+          ],
+          "x": 1150,
+          "y": 480,
+          "at": 1,
+          "size": 46,
+          "w": 900,
+          "rotate": 1.5
+        }
+      ],
+      "cues": [],
+      "counter": "1787",
+      "t_start": 344.6,
+      "t_end": 349.05
+    },
+    {
+      "id": "s079",
+      "strip_x": 13,
+      "vo": "They banned the states from issuing their own paper bills of credit,",
+      "elements": [],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "delegate",
+          "at": 2.62,
+          "look": -1
+        }
+      ],
+      "camera": {
+        "zoom": 1.12,
+        "focus": [
+          1150,
+          520
+        ]
+      },
+      "t_start": 349.05,
+      "t_end": 354.3
+    },
+    {
+      "id": "s080",
+      "strip_x": 13,
+      "vo": "and from making anything but gold and silver coin legal tender for debts.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "explain"
+        },
+        {
+          "who": "delegate",
+          "at": 2.83,
+          "look": -1
+        }
+      ],
+      "t_start": 354.3,
+      "t_end": 359.95
+    },
+    {
+      "id": "s081",
+      "strip_x": 13,
+      "vo": "Congress got the power to coin money.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 230,
+          "y": 250,
+          "at": 0.3,
+          "scale": 0.7
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "point_up"
+        }
+      ],
+      "camera": {
+        "zoom": 1,
+        "focus": [
+          960,
+          540
+        ]
+      },
+      "t_start": 359.95,
+      "t_end": 363.2
+    },
+    {
+      "id": "s082",
+      "strip_x": 13,
+      "vo": "And for the next seven decades, the federal government mostly left paper money to others.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "1789 to 1861",
+          "x": 1100,
+          "y": 880,
+          "at": 1.6,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "shrug"
+        },
+        {
+          "who": "delegate",
+          "at": 2.8,
+          "pose": "arms_crossed"
+        }
+      ],
+      "t_start": 363.2,
+      "t_end": 369.65
+    },
+    {
+      "id": "s083",
+      "strip_x": 14,
+      "vo": "So what was in people's pockets?",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "c0",
+          "x": 520,
+          "y": 900,
+          "look": {
+            "skin": "#F0C8A0",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#E3B341",
+            "pants": "#34495E"
+          },
+          "pose": "think",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.55,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "counter": "1792",
+      "t_start": 369.65,
+      "t_end": 372.5
+    },
+    {
+      "id": "s084",
+      "strip_x": 14,
+      "vo": "Coins, for one, and many of them weren't American.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1000,
+          "y": 620,
+          "at": 0.2,
+          "scale": 1
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1160,
+          "y": 680,
+          "at": 0.6,
+          "scale": 0.8,
+          "side": "b"
+        }
+      ],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0,
+          "pose": "open_hands"
+        }
+      ],
+      "t_start": 372.5,
+      "t_end": 376.55
+    },
+    {
+      "id": "s085",
+      "strip_x": 14,
+      "vo": "The Mint Act of seventeen ninety-two set up a decimal dollar,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$1 = 100 cents",
+          "x": 1150,
+          "y": 320,
+          "at": 0.8,
+          "size": 66,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0,
+          "pose": "explain"
+        }
+      ],
+      "t_start": 376.55,
+      "t_end": 381.4
+    },
+    {
+      "id": "s086",
+      "strip_x": 14,
+      "vo": "but that dollar was modeled on a Spanish coin, the silver eight-real piece, better known as the Spanish dollar.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1250,
+          "y": 520,
+          "at": 0.6,
+          "scale": 2,
+          "text": "8R"
+        },
+        {
+          "type": "note",
+          "text": "pieces of eight",
+          "x": 1000,
+          "y": 820,
+          "at": 3.4,
+          "size": 60,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "c0",
+          "at": 5.73,
+          "look": -1
+        }
+      ],
+      "t_start": 381.4,
+      "t_end": 389.45
+    },
+    {
+      "id": "s087",
+      "strip_x": 14,
+      "vo": "Spanish dollars and their smaller pieces stayed legal tender in the United States until eighteen fifty-seven.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "spent here to 1857",
+          "x": 560,
+          "y": 280,
+          "at": 2.8,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0,
+          "pose": "hands_hips"
+        }
+      ],
+      "t_start": 389.45,
+      "t_end": 396.3
+    },
+    {
+      "id": "s088",
+      "strip_x": 15,
+      "vo": "You can still hear it today.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "dee",
+          "x": 460,
+          "y": 900,
+          "look": {
+            "skin": "#B9805A",
+            "hair": "#2B1D16",
+            "hairStyle": "bun",
+            "shirt": "#3E7C7B",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "happy",
+          "at": 0,
+          "scale": 1.5,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 396.3,
+      "t_end": 399.15
+    },
+    {
+      "id": "s089",
+      "strip_x": 15,
+      "vo": "A quarter was originally worth two Spanish reales, and a real was called a bit.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 960,
+          "y": 560,
+          "at": 0.6,
+          "scale": 1,
+          "text": "25c"
+        },
+        {
+          "type": "note",
+          "text": "2 x 12.5c",
+          "x": 1180,
+          "y": 560,
+          "at": 1.6,
+          "size": 62,
+          "side": "a",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "12.5 cents each",
+          "x": 1000,
+          "y": 300,
+          "at": 3.4,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "dee",
+          "at": 0,
+          "pose": "explain"
+        }
+      ],
+      "t_start": 399.15,
+      "t_end": 405.6
+    },
+    {
+      "id": "s090",
+      "strip_x": 15,
+      "vo": "That's why a quarter is still sometimes called two bits.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "25c",
+          "x": 1250,
+          "y": 780,
+          "at": 0.8,
+          "side": "a",
+          "rotate": -6
+        }
+      ],
+      "cues": [
+        {
+          "who": "dee",
+          "at": 0,
+          "pose": "point",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 405.6,
+      "t_end": 410.05
+    },
+    {
+      "id": "s091",
+      "strip_x": 15,
+      "vo": "Even the dollar sign evolved from a Spanish American symbol for pesos.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "ps  ->  $",
+          "x": 960,
+          "y": 380,
+          "at": 1.4,
+          "size": 120,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "dee",
+          "at": 0,
+          "pose": "point_up"
+        }
+      ],
+      "t_start": 410.05,
+      "t_end": 415.3
+    },
+    {
+      "id": "s092",
+      "strip_x": 16,
+      "vo": "Coins weren't enough on their own, so most paper money came from banks.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1250,
+          "y": 900,
+          "at": 0.2,
+          "scale": 0.85
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 500,
+          "y": 820,
+          "at": 0.4,
+          "scale": 0.6
+        },
+        {
+          "type": "note",
+          "text": "bank notes",
+          "x": 1150,
+          "y": 480,
+          "at": 2.6,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 415.3,
+      "t_end": 420.95
+    },
+    {
+      "id": "s093",
+      "strip_x": 16,
+      "vo": "Alexander Hamilton's Bank of the United States, set up in seventeen ninety-one, issued its own notes,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "Philadelphia, 1791",
+          "x": 500,
+          "y": 300,
+          "at": 1.6,
+          "size": 62,
+          "side": "a",
+          "life": 1
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 600,
+          "y": 520,
+          "at": 3,
+          "scale": 0.7,
+          "text": "$10",
+          "side": "a"
+        }
+      ],
+      "cues": [],
+      "t_start": 420.95,
+      "t_end": 427.8
+    },
+    {
+      "id": "s094",
+      "strip_x": 16,
+      "vo": "and so did banks chartered by the states.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 900,
+          "y": 360,
+          "at": 0.2,
+          "scale": 0.5,
+          "text": "$5"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 900,
+          "y": 500,
+          "at": 0.8,
+          "scale": 0.5,
+          "text": "$3",
+          "side": "b"
+        }
+      ],
+      "cues": [],
+      "t_start": 427.8,
+      "t_end": 431.45
+    },
+    {
+      "id": "s095",
+      "strip_x": 17,
+      "vo": "Then, from eighteen thirty-seven to eighteen sixty-three, came the free banking era.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "note",
+          "text": "1837 - 1863",
+          "x": 300,
+          "y": 280,
+          "at": 1.4,
+          "size": 72,
+          "side": "b",
+          "life": 1
+        },
+        {
+          "type": "actor",
+          "who": "banker",
+          "x": 560,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "celebrate",
+          "mood": "happy",
+          "at": 0.4,
+          "scale": 1.5,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "ink_flood",
+      "counter": "1837",
+      "t_start": 431.45,
+      "t_end": 436.7
+    },
+    {
+      "id": "s096",
+      "strip_x": 17,
+      "vo": "In many states, if you raised enough money and met the registration rules, you could open a bank.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1150,
+          "y": 900,
+          "at": 0.6,
+          "scale": 0.8
+        },
+        {
+          "type": "note",
+          "text": "open for business",
+          "x": 1050,
+          "y": 480,
+          "at": 2.8,
+          "size": 60,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "banker",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "banker",
+          "at": 5.22,
+          "look": -1
+        }
+      ],
+      "t_start": 436.7,
+      "t_end": 444.35
+    },
+    {
+      "id": "s097",
+      "strip_x": 17,
+      "vo": "And every one of those banks could print its own money.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1500,
+          "y": 420,
+          "at": 0.4,
+          "scale": 0.55,
+          "text": "$1"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1500,
+          "y": 560,
+          "at": 1,
+          "scale": 0.55,
+          "text": "$2",
+          "side": "b"
+        }
+      ],
+      "cues": [
+        {
+          "who": "banker",
+          "at": 0,
+          "pose": "celebrate",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 444.35,
+      "t_end": 449.2
+    },
+    {
+      "id": "s098",
+      "strip_x": 18,
+      "vo": "The rules sounded careful.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "banker",
+          "x": 460,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "explain",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.5,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 449.2,
+      "t_end": 451.25
+    },
+    {
+      "id": "s099",
+      "strip_x": 18,
+      "vo": "A bank had to deposit bonds or mortgages with the state,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "booklet",
+          "x": 900,
+          "y": 520,
+          "at": 0.4,
+          "scale": 0.7,
+          "text": "BOND",
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1450,
+          "y": 900,
+          "at": 1.6,
+          "scale": 0.7
+        }
+      ],
+      "cues": [
+        {
+          "who": "banker",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        }
+      ],
+      "t_start": 451.25,
+      "t_end": 456.1
+    },
+    {
+      "id": "s100",
+      "strip_x": 18,
+      "vo": "and it could only issue notes up to the value of those assets.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "notes <= bonds",
+          "x": 1050,
+          "y": 300,
+          "at": 0.8,
+          "size": 66,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "banker",
+          "at": 0,
+          "pose": "explain"
+        },
+        {
+          "who": "banker",
+          "at": 3.23,
+          "look": 1
+        }
+      ],
+      "t_start": 456.1,
+      "t_end": 461.75
+    },
+    {
+      "id": "s101",
+      "strip_x": 18,
+      "vo": "Every note was a promise:",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 960,
+          "y": 760,
+          "at": 0.3,
+          "scale": 0.8,
+          "text": "$5"
+        }
+      ],
+      "cues": [
+        {
+          "who": "banker",
+          "at": 0,
+          "pose": "point_up"
+        }
+      ],
+      "t_start": 461.75,
+      "t_end": 464.2
+    },
+    {
+      "id": "s102",
+      "strip_x": 18,
+      "vo": "bring this back to us, and we'll swap it for gold or silver coin.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1250,
+          "y": 760,
+          "at": 1.2,
+          "scale": 0.7
+        },
+        {
+          "type": "note",
+          "text": "promise",
+          "x": 1150,
+          "y": 620,
+          "at": 0.5,
+          "size": 58,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "banker",
+          "at": 0,
+          "pose": "open_hands",
+          "mood": "happy"
+        },
+        {
+          "who": "banker",
+          "at": 3.63,
+          "look": -1
+        }
+      ],
+      "t_start": 464.2,
+      "t_end": 470.25
+    },
+    {
+      "id": "s103",
+      "strip_x": 19,
+      "vo": "The weak spot was the words back to us.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "c1",
+          "x": 420,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#A44A3F",
+            "pants": "#2B2B2B"
+          },
+          "pose": "think",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.5,
+          "face": 1
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 840,
+          "y": 520,
+          "at": 0.4,
+          "scale": 0.8,
+          "text": "$5",
+          "side": "b"
+        }
+      ],
+      "cues": [],
+      "t_start": 470.25,
+      "t_end": 474.3
+    },
+    {
+      "id": "s104",
+      "strip_x": 19,
+      "vo": "You had to take the note to that bank, or to its agent in a big city.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1450,
+          "y": 900,
+          "at": 0.4,
+          "scale": 0.7
+        },
+        {
+          "type": "note",
+          "text": "city office",
+          "x": 1400,
+          "y": 500,
+          "at": 1.2,
+          "size": 60,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c1",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "c1",
+          "at": 4.22,
+          "look": -1
+        }
+      ],
+      "t_start": 474.3,
+      "t_end": 481.55
+    },
+    {
+      "id": "s105",
+      "strip_x": 19,
+      "vo": "If your note came from a bank three hundred miles away, getting your gold meant a long trip.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "c1",
+          "at": 0,
+          "pose": "open_hands",
+          "mood": "worried"
+        },
+        {
+          "who": "c1",
+          "at": 3.4,
+          "pose": "head_hands"
+        }
+      ],
+      "t_start": 481.55,
+      "t_end": 489.2
+    },
+    {
+      "id": "s106",
+      "strip_x": 20,
+      "vo": "So other banks and merchants would take it, but at a discount.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "note",
+          "text": "illustration: made-up values",
+          "x": 260,
+          "y": 250,
+          "at": 0.2,
+          "size": 50
+        },
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 300,
+          "y": 860,
+          "at": 0.3,
+          "scale": 0.45
+        },
+        {
+          "type": "note",
+          "text": "home bank",
+          "x": 220,
+          "y": 640,
+          "at": 0.5,
+          "size": 52
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 300,
+          "y": 470,
+          "at": 0.8,
+          "scale": 0.45,
+          "text": "$5.00",
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 760,
+          "y": 520,
+          "at": 1.6,
+          "scale": 0.45,
+          "text": "$4.85"
+        },
+        {
+          "type": "note",
+          "text": "100 mi",
+          "x": 700,
+          "y": 860,
+          "at": 1.9,
+          "size": 52
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 489.2,
+      "t_end": 494.45
+    },
+    {
+      "id": "s107",
+      "strip_x": 20,
+      "vo": "The less they trusted the bank, and the harder it was to collect, the bigger the discount.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1180,
+          "y": 580,
+          "at": 0.6,
+          "scale": 0.45,
+          "text": "$4.60"
+        },
+        {
+          "type": "note",
+          "text": "200 mi",
+          "x": 1120,
+          "y": 860,
+          "at": 0.9,
+          "size": 52
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1600,
+          "y": 640,
+          "at": 2.4,
+          "scale": 0.45,
+          "text": "$4.20",
+          "side": "b"
+        },
+        {
+          "type": "note",
+          "text": "300 mi",
+          "x": 1540,
+          "y": 860,
+          "at": 2.7,
+          "size": 52
+        }
+      ],
+      "cues": [],
+      "t_start": 494.45,
+      "t_end": 501.7
+    },
+    {
+      "id": "s108",
+      "strip_x": 20,
+      "vo": "Those discounts changed from place to place and over time, and got much wider during financial panics.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "same note",
+          "x": 900,
+          "y": 330,
+          "at": 0.6,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "panic: even less",
+          "x": 1300,
+          "y": 420,
+          "at": 3.4,
+          "size": 60,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "camera": {
+        "zoom": 1.05,
+        "focus": [
+          960,
+          560
+        ]
+      },
+      "t_start": 501.7,
+      "t_end": 508.95
+    },
+    {
+      "id": "s109",
+      "strip_x": 21,
+      "vo": "Some bankers used that distance on purpose.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1250,
+          "y": 900,
+          "at": 0.2,
+          "scale": 0.6
+        },
+        {
+          "type": "actor",
+          "who": "banker",
+          "x": 380,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "arms_crossed",
+          "mood": "happy",
+          "at": 0.4,
+          "scale": 1.45,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 508.95,
+      "t_end": 512.2
+    },
+    {
+      "id": "s110",
+      "strip_x": 21,
+      "vo": "The legend of the wildcat bank is about banks set up in places so remote",
+      "elements": [
+        {
+          "type": "note",
+          "text": "miles from anywhere",
+          "x": 1100,
+          "y": 420,
+          "at": 2,
+          "size": 60,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "banker",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "banker",
+          "at": 4.22,
+          "look": 1
+        }
+      ],
+      "t_start": 512.2,
+      "t_end": 518.65
+    },
+    {
+      "id": "s111",
+      "strip_x": 21,
+      "vo": "that, as the San Francisco Fed puts it, they were more accessible to wildcats than people.",
+      "elements": [
+        {
+          "type": "clipping",
+          "source": "Federal Reserve Bank of San Francisco",
+          "date": "",
+          "lines": [
+            "more accessible to wildcats",
+            "than people"
+          ],
+          "hl": [
+            0
+          ],
+          "x": 1150,
+          "y": 330,
+          "at": 1.6,
+          "size": 52,
+          "w": 760,
+          "rotate": -1.5
+        }
+      ],
+      "cues": [
+        {
+          "who": "banker",
+          "at": 0,
+          "pose": "shrug",
+          "mood": "happy"
+        },
+        {
+          "who": "banker",
+          "at": 4.23,
+          "look": 1
+        }
+      ],
+      "t_start": 518.65,
+      "t_end": 525.5
+    },
+    {
+      "id": "s112",
+      "strip_x": 21,
+      "vo": "Hard to reach meant hard to redeem.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "banker",
+          "at": 0,
+          "pose": "hands_hips",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 525.5,
+      "t_end": 528.75
+    },
+    {
+      "id": "s113",
+      "strip_x": 21,
+      "vo": "And when a bank went broke, its notes became worthless.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "bank closed",
+          "x": 1250,
+          "y": 600,
+          "at": 0.8,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "banker",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        }
+      ],
+      "t_start": 528.75,
+      "t_end": 533.2
+    },
+    {
+      "id": "s114",
+      "strip_x": 22,
+      "vo": "Add counterfeiters, and thousands of designs nobody could memorize,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 400,
+          "y": 330,
+          "at": 0.1,
+          "scale": 0.45,
+          "text": "$1"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 700,
+          "y": 380,
+          "at": 0.3,
+          "scale": 0.45,
+          "text": "$2",
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1000,
+          "y": 330,
+          "at": 0.5,
+          "scale": 0.45,
+          "text": "$3",
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1300,
+          "y": 400,
+          "at": 0.7,
+          "scale": 0.45,
+          "text": "$5"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 520,
+          "y": 560,
+          "at": 0.9,
+          "scale": 0.45,
+          "text": "$10",
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 820,
+          "y": 600,
+          "at": 1.1,
+          "scale": 0.45,
+          "text": "$1",
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1120,
+          "y": 580,
+          "at": 1.3,
+          "scale": 0.45,
+          "text": "$20"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1420,
+          "y": 620,
+          "at": 1.5,
+          "scale": 0.45,
+          "text": "$5",
+          "side": "b"
+        },
+        {
+          "type": "note",
+          "text": "which are fake?",
+          "x": 700,
+          "y": 860,
+          "at": 2.4,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "too many to learn",
+          "x": 1250,
+          "y": 860,
+          "at": 3.2,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 533.2,
+      "t_end": 537.5
+    },
+    {
+      "id": "s115",
+      "strip_x": 23,
+      "vo": "and you get our shopkeeper with her booklet, checking every bill before she takes it.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "keeper",
+          "x": 1240,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#6B4A32",
+            "hairStyle": "bun",
+            "shirt": "#3E5C76",
+            "pants": "#3E5C76"
+          },
+          "pose": "hands_hips",
+          "mood": "neutral",
+          "at": 0.1,
+          "scale": 1.55,
+          "face": -1
+        },
+        {
+          "type": "prop",
+          "kind": "counter",
+          "x": 1200,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1
+        },
+        {
+          "type": "prop",
+          "kind": "booklet",
+          "x": 1440,
+          "y": 570,
+          "at": 0.6,
+          "scale": 0.6,
+          "text": "",
+          "side": "b"
+        },
+        {
+          "type": "stamp",
+          "text": "THUMP",
+          "x": 820,
+          "y": 340,
+          "at": 0.9,
+          "side": "b",
+          "rotate": 8
+        }
+      ],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0.6,
+          "pose": "point",
+          "face": -1
+        },
+        {
+          "who": "keeper",
+          "at": 2.6,
+          "pose": "think"
+        }
+      ],
+      "transition_in": "fold",
+      "counter": "1855",
+      "t_start": 537.5,
+      "t_end": 543.95
+    },
+    {
+      "id": "s116",
+      "strip_x": 24,
+      "vo": "Was it as chaotic as the legend says?",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "c3",
+          "x": 460,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "think",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.5,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "c2",
+          "x": 1460,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9A24B",
+            "hairStyle": "long",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "arms_crossed",
+          "mood": "neutral",
+          "at": 0.3,
+          "scale": 1.5,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "t_start": 543.95,
+      "t_end": 547.6
+    },
+    {
+      "id": "s117",
+      "strip_x": 24,
+      "vo": "Economists still argue about that.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "yes!",
+          "x": 560,
+          "y": 300,
+          "at": 0.3,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "not really!",
+          "x": 1260,
+          "y": 300,
+          "at": 0.9,
+          "size": 66,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "c2",
+          "at": 0.6,
+          "pose": "point",
+          "face": -1
+        }
+      ],
+      "t_start": 547.6,
+      "t_end": 550.05
+    },
+    {
+      "id": "s118",
+      "strip_x": 24,
+      "vo": "During bad times, notes from states with stronger rules, like New York, held their value much better",
+      "elements": [
+        {
+          "type": "note",
+          "text": "Albany: held up",
+          "x": 760,
+          "y": 440,
+          "at": 1.2,
+          "size": 62,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "explain"
+        },
+        {
+          "who": "c3",
+          "at": 4.22,
+          "look": 1
+        }
+      ],
+      "t_start": 550.05,
+      "t_end": 557.3
+    },
+    {
+      "id": "s119",
+      "strip_x": 24,
+      "vo": "than notes from places with weaker rules, like Michigan.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "Detroit: sank",
+          "x": 760,
+          "y": 560,
+          "at": 0.4,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "shrug"
+        }
+      ],
+      "t_start": 557.3,
+      "t_end": 561.35
+    },
+    {
+      "id": "s120",
+      "strip_x": 24,
+      "vo": "So parts of the system worked.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "hands_hips",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 561.35,
+      "t_end": 564.2
+    },
+    {
+      "id": "s121",
+      "strip_x": 24,
+      "vo": "But every merchant had to keep doing the homework,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "booklet",
+          "x": 960,
+          "y": 620,
+          "at": 0.3,
+          "scale": 0.8,
+          "text": "",
+          "side": "b"
+        }
+      ],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "head_hands",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 564.2,
+      "t_end": 568.25
+    },
+    {
+      "id": "s122",
+      "strip_x": 24,
+      "vo": "and a twenty twenty-six Federal Reserve research note says that tracking all those notes added notably to the cost of doing business.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "time = money",
+          "x": 960,
+          "y": 360,
+          "at": 3,
+          "size": 64,
+          "side": "b",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "Fed, 2026",
+          "x": 960,
+          "y": 960,
+          "at": 4.4,
+          "size": 50,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "think"
+        },
+        {
+          "who": "c2",
+          "at": 2,
+          "pose": "arms_crossed"
+        },
+        {
+          "who": "c3",
+          "at": 6.83,
+          "look": 1
+        }
+      ],
+      "t_start": 568.25,
+      "t_end": 577.5
+    },
+    {
+      "id": "s123",
+      "strip_x": 25,
+      "vo": "What finally ended it was a war.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "soldier1",
+          "x": 520,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#5F6B3A",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.2,
+          "scale": 1.5,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "ink_flood",
+      "counter": "1861",
+      "t_start": 577.5,
+      "t_end": 580.75
+    },
+    {
+      "id": "s124",
+      "strip_x": 25,
+      "vo": "When the Civil War began, the federal budget went from a surplus of five point six million dollars before the war",
+      "elements": [
+        {
+          "type": "bars",
+          "rows": [
+            {
+              "label": "before",
+              "value": 5.6,
+              "display": "+$5.6M",
+              "side": "a"
+            },
+            {
+              "label": "1862",
+              "value": 423,
+              "display": "-$423M",
+              "side": "b"
+            }
+          ],
+          "x": 900,
+          "y": 380,
+          "at": 1.6,
+          "width": 520
+        }
+      ],
+      "cues": [
+        {
+          "who": "soldier1",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "soldier1",
+          "at": 5.22,
+          "look": 1
+        }
+      ],
+      "t_start": 580.75,
+      "t_end": 589.6
+    },
+    {
+      "id": "s125",
+      "strip_x": 25,
+      "vo": "to a deficit of four hundred twenty-three million by eighteen sixty-two.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "soldier1",
+          "at": 0,
+          "pose": "head_hands",
+          "mood": "worried"
+        },
+        {
+          "who": "soldier1",
+          "at": 2.43,
+          "look": -1
+        }
+      ],
+      "t_start": 589.6,
+      "t_end": 594.45
+    },
+    {
+      "id": "s126",
+      "strip_x": 25,
+      "vo": "Washington needed money, fast.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "now!",
+          "x": 1200,
+          "y": 760,
+          "at": 0.3,
+          "size": 80,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "soldier1",
+          "at": 0,
+          "pose": "point_up"
+        }
+      ],
+      "t_start": 594.45,
+      "t_end": 596.5
+    },
+    {
+      "id": "s127",
+      "strip_x": 26,
+      "vo": "In eighteen sixty-one, the Treasury issued Demand Notes.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 760,
+          "y": 480,
+          "at": 0.3,
+          "scale": 1.4,
+          "text": "$5",
+          "side": "a"
+        }
+      ],
+      "cues": [],
+      "t_start": 596.5,
+      "t_end": 600.15
+    },
+    {
+      "id": "s128",
+      "strip_x": 26,
+      "vo": "Their backs were printed in green ink, so people called them greenbacks.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "green back",
+          "x": 760,
+          "y": 780,
+          "at": 1.6,
+          "size": 70,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 600.15,
+      "t_end": 605.4
+    },
+    {
+      "id": "s129",
+      "strip_x": 26,
+      "vo": "Then, in eighteen sixty-two, Congress passed the Legal Tender Act:",
+      "elements": [
+        {
+          "type": "note",
+          "text": "1862",
+          "x": 1350,
+          "y": 300,
+          "at": 0.3,
+          "size": 96,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "counter": "1862",
+      "t_start": 605.4,
+      "t_end": 609.85
+    },
+    {
+      "id": "s130",
+      "strip_x": 26,
+      "vo": "one hundred fifty million dollars in notes that couldn't be traded for gold or silver at all.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$150,000,000",
+          "x": 1250,
+          "y": 460,
+          "at": 0.6,
+          "size": 74,
+          "life": 1
+        },
+        {
+          "type": "stamp",
+          "text": "FIAT",
+          "x": 1200,
+          "y": 700,
+          "at": 2.6,
+          "side": "b",
+          "rotate": -6
+        }
+      ],
+      "cues": [],
+      "t_start": 609.85,
+      "t_end": 617.1
+    },
+    {
+      "id": "s131",
+      "strip_x": 26,
+      "vo": "You could pay taxes with them and buy government bonds with them.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1600,
+          "y": 900,
+          "at": 0.3,
+          "scale": 0.55
+        }
+      ],
+      "cues": [],
+      "t_start": 617.1,
+      "t_end": 622.35
+    },
+    {
+      "id": "s132",
+      "strip_x": 26,
+      "vo": "Two financial historians called them the first real paper money ever issued by the United States government.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "the first real one",
+          "x": 300,
+          "y": 280,
+          "at": 3,
+          "size": 62,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 622.35,
+      "t_end": 629.6
+    },
+    {
+      "id": "s133",
+      "strip_x": 26,
+      "vo": "But greenbacks were just one more kind of paper in an already crowded pile.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1620,
+          "y": 560,
+          "at": 0.4,
+          "scale": 0.45,
+          "text": "$3",
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1680,
+          "y": 640,
+          "at": 0.8,
+          "scale": 0.45,
+          "text": "$1"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1580,
+          "y": 720,
+          "at": 1.2,
+          "scale": 0.45,
+          "text": "$2",
+          "side": "b"
+        }
+      ],
+      "cues": [],
+      "t_start": 629.6,
+      "t_end": 635.65
+    },
+    {
+      "id": "s134",
+      "strip_x": 27,
+      "vo": "So on February twenty-fifth, eighteen sixty-three, Congress passed the National Currency Act.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "delegate",
+          "x": 460,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9C4BA",
+            "hairStyle": "short",
+            "shirt": "#34495E",
+            "pants": "#2B2B2B"
+          },
+          "pose": "point_up",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.5,
+          "face": 1
+        },
+        {
+          "type": "note",
+          "text": "Feb. 25, 1863",
+          "x": 900,
+          "y": 300,
+          "at": 2,
+          "size": 66,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "counter": "1863",
+      "t_start": 635.65,
+      "t_end": 640.9
+    },
+    {
+      "id": "s135",
+      "strip_x": 27,
+      "vo": "It created national banks, supervised by a new federal office, the Comptroller of the Currency.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1250,
+          "y": 900,
+          "at": 0.4,
+          "scale": 0.8,
+          "side": "a"
+        },
+        {
+          "type": "note",
+          "text": "watchdog",
+          "x": 1150,
+          "y": 460,
+          "at": 2.8,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        }
+      ],
+      "t_start": 640.9,
+      "t_end": 647.35
+    },
+    {
+      "id": "s136",
+      "strip_x": 27,
+      "vo": "Their notes had to be backed by U S Treasury bonds held at the Treasury,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "booklet",
+          "x": 1600,
+          "y": 760,
+          "at": 0.8,
+          "scale": 0.55,
+          "text": "BOND",
+          "side": "a"
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "explain"
+        },
+        {
+          "who": "delegate",
+          "at": 3.62,
+          "look": 1
+        }
+      ],
+      "t_start": 647.35,
+      "t_end": 653.8
+    },
+    {
+      "id": "s137",
+      "strip_x": 27,
+      "vo": "so a note from a small-town national bank had the same federal backing as one from New York.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 860,
+          "y": 420,
+          "at": 0.6,
+          "scale": 0.55,
+          "text": "$5",
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1200,
+          "y": 420,
+          "at": 1.4,
+          "scale": 0.55,
+          "text": "$5",
+          "side": "a"
+        },
+        {
+          "type": "note",
+          "text": "small town = big city",
+          "x": 860,
+          "y": 260,
+          "at": 3,
+          "size": 60,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "delegate",
+          "at": 0,
+          "pose": "open_hands",
+          "mood": "happy"
+        },
+        {
+          "who": "delegate",
+          "at": 5.32,
+          "look": 1
+        }
+      ],
+      "t_start": 653.8,
+      "t_end": 661.45
+    },
+    {
+      "id": "s138",
+      "strip_x": 28,
+      "vo": "The act also put a two percent yearly tax on state bank notes.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "bars",
+          "rows": [
+            {
+              "label": "before",
+              "value": 239,
+              "display": "$239M",
+              "side": "b"
+            },
+            {
+              "label": "after 2% tax",
+              "value": 179,
+              "display": "$179M",
+              "side": "b"
+            }
+          ],
+          "x": 520,
+          "y": 300,
+          "at": 0.6,
+          "width": 700
+        },
+        {
+          "type": "note",
+          "text": "state bank notes in use",
+          "x": 520,
+          "y": 240,
+          "at": 0.3,
+          "size": 56,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 661.45,
+      "t_end": 667.1
+    },
+    {
+      "id": "s139",
+      "strip_x": 28,
+      "vo": "That barely worked.",
+      "elements": [],
+      "cues": [],
+      "t_start": 667.1,
+      "t_end": 668.75
+    },
+    {
+      "id": "s140",
+      "strip_x": 28,
+      "vo": "State notes in circulation only fell from two hundred thirty-nine million dollars to one hundred seventy-nine million.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "-25%",
+          "x": 1350,
+          "y": 600,
+          "at": 2.6,
+          "size": 80,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 668.75,
+      "t_end": 676
+    },
+    {
+      "id": "s141",
+      "strip_x": 28,
+      "vo": "So in eighteen sixty-five, Congress raised the tax to ten percent.",
+      "elements": [
+        {
+          "type": "bars",
+          "rows": [
+            {
+              "label": "1865",
+              "value": 143,
+              "display": "$143M",
+              "side": "b"
+            },
+            {
+              "label": "1867",
+              "value": 4,
+              "display": "$4M",
+              "side": "a"
+            }
+          ],
+          "x": 520,
+          "y": 640,
+          "at": 1.4,
+          "width": 700
+        },
+        {
+          "type": "stamp",
+          "text": "10%",
+          "x": 1450,
+          "y": 420,
+          "at": 0.6,
+          "side": "b",
+          "rotate": -6
+        }
+      ],
+      "cues": [],
+      "counter": "1865",
+      "t_start": 676,
+      "t_end": 680.85
+    },
+    {
+      "id": "s142",
+      "strip_x": 28,
+      "vo": "Within two years, state bank notes in circulation dropped from one hundred forty-three million dollars to just four million.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "gone",
+          "x": 1400,
+          "y": 860,
+          "at": 3.4,
+          "size": 80,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "counter": "1867",
+      "t_start": 680.85,
+      "t_end": 688.9
+    },
+    {
+      "id": "s143",
+      "strip_x": 28,
+      "vo": "And in eighteen seventy-four, the Treasury made national bank notes redeemable at any sub-Treasury office in the country.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "any office, anywhere",
+          "x": 520,
+          "y": 960,
+          "at": 3,
+          "size": 58,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "counter": "1874",
+      "t_start": 688.9,
+      "t_end": 696.55
+    },
+    {
+      "id": "s144",
+      "strip_x": 29,
+      "vo": "Now picture our shopkeeper a few years after the war.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "keeper",
+          "x": 1240,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#6B4A32",
+            "hairStyle": "bun",
+            "shirt": "#3E5C76",
+            "pants": "#3E5C76"
+          },
+          "pose": "hands_hips",
+          "mood": "neutral",
+          "at": 0.1,
+          "scale": 1.55,
+          "face": -1
+        },
+        {
+          "type": "prop",
+          "kind": "counter",
+          "x": 1200,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1
+        },
+        {
+          "type": "actor",
+          "who": "farmer",
+          "x": 520,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#C9A24B",
+            "hairStyle": "cap",
+            "shirt": "#B5643C",
+            "pants": "#4A3B2F"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.3,
+          "scale": 1.6,
+          "face": 1
+        },
+        {
+          "type": "prop",
+          "kind": "sack",
+          "x": 900,
+          "y": 900,
+          "at": 0.5,
+          "scale": 0.7
+        },
+        {
+          "type": "note",
+          "text": "same counter",
+          "x": 1150,
+          "y": 330,
+          "at": 1,
+          "size": 60,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "ink_flood",
+      "counter": "1870s",
+      "t_start": 696.55,
+      "t_end": 701
+    },
+    {
+      "id": "s145",
+      "strip_x": 29,
+      "vo": "A customer hands her a five-dollar bill,",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 860,
+          "y": 470,
+          "at": 0.3,
+          "scale": 0.75,
+          "text": "$5",
+          "side": "a"
+        }
+      ],
+      "cues": [
+        {
+          "who": "farmer",
+          "at": 0,
+          "pose": "open_hands",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 701,
+      "t_end": 704.25
+    },
+    {
+      "id": "s146",
+      "strip_x": 29,
+      "vo": "and she takes it.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0,
+          "pose": "point",
+          "mood": "happy",
+          "face": -1
+        }
+      ],
+      "t_start": 704.25,
+      "t_end": 706.3
+    },
+    {
+      "id": "s147",
+      "strip_x": 29,
+      "vo": "No booklet.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "NO CHECK",
+          "x": 820,
+          "y": 300,
+          "at": 0.3,
+          "side": "a",
+          "rotate": 6
+        }
+      ],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0,
+          "pose": "celebrate",
+          "mood": "happy"
+        },
+        {
+          "who": "farmer",
+          "at": 0.4,
+          "pose": "celebrate",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 706.3,
+      "t_end": 707.9
+    },
+    {
+      "id": "s148",
+      "strip_x": 30,
+      "vo": "So how did Americans pay for things before national paper money?",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "beads",
+          "x": 400,
+          "y": 520,
+          "at": 0.4,
+          "scale": 0.6
+        },
+        {
+          "type": "prop",
+          "kind": "leaf",
+          "x": 760,
+          "y": 560,
+          "at": 1,
+          "scale": 0.55
+        },
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1100,
+          "y": 560,
+          "at": 1.6,
+          "scale": 0.9,
+          "text": "8R"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1450,
+          "y": 540,
+          "at": 2.2,
+          "scale": 0.6,
+          "text": "$5",
+          "side": "b"
+        }
+      ],
+      "cues": [],
+      "t_start": 707.9,
+      "t_end": 712.75
+    },
+    {
+      "id": "s149",
+      "strip_x": 30,
+      "vo": "With shell beads, tobacco, Spanish silver, and thousands of kinds of paper.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "1637",
+          "x": 360,
+          "y": 760,
+          "at": 0.2,
+          "size": 56,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "1700s",
+          "x": 740,
+          "y": 760,
+          "at": 0.8,
+          "size": 56,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "1792",
+          "x": 1100,
+          "y": 760,
+          "at": 1.6,
+          "size": 56,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "1850s",
+          "x": 1450,
+          "y": 760,
+          "at": 2.4,
+          "size": 56,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 712.75,
+      "t_end": 718
+    },
+    {
+      "id": "s150",
+      "strip_x": 30,
+      "vo": "They could make almost anything work as money.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "it worked",
+          "x": 960,
+          "y": 300,
+          "at": 0.4,
+          "size": 70,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 718,
+      "t_end": 721.65
+    },
+    {
+      "id": "s151",
+      "strip_x": 30,
+      "vo": "What they couldn't do was spend it without checking,",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "keeper",
+          "x": 1700,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#6B4A32",
+            "hairStyle": "bun",
+            "shirt": "#3E5C76",
+            "pants": "#3E5C76"
+          },
+          "pose": "think",
+          "mood": "neutral",
+          "at": 0.2,
+          "scale": 1.1,
+          "face": -1
+        }
+      ],
+      "cues": [],
+      "t_start": 721.65,
+      "t_end": 725.7
+    },
+    {
+      "id": "s152",
+      "strip_x": 30,
+      "vo": "because every bill came with the same question:",
+      "elements": [],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0,
+          "pose": "point_up"
+        }
+      ],
+      "t_start": 725.7,
+      "t_end": 729.35
+    },
+    {
+      "id": "s153",
+      "strip_x": 30,
+      "vo": "who made this, and will they pay up?",
+      "elements": [
+        {
+          "type": "note",
+          "text": "maker?  good for it?",
+          "x": 800,
+          "y": 300,
+          "at": 0.6,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0,
+          "pose": "open_hands",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 729.35,
+      "t_end": 733
+    },
+    {
+      "id": "s154",
+      "strip_x": 31,
+      "vo": "The answer that finally stuck was one issuer standing behind every bill the same way.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 960,
+          "y": 900,
+          "at": 0.2,
+          "scale": 0.9,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 520,
+          "y": 420,
+          "at": 1.2,
+          "scale": 0.5,
+          "text": "$1",
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1400,
+          "y": 420,
+          "at": 1.8,
+          "scale": 0.5,
+          "text": "$5",
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 520,
+          "y": 600,
+          "at": 2.4,
+          "scale": 0.5,
+          "text": "$10",
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1400,
+          "y": 600,
+          "at": 3,
+          "scale": 0.5,
+          "text": "$20",
+          "side": "a"
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 733,
+      "t_end": 739.45
+    },
+    {
+      "id": "s155",
+      "strip_x": 31,
+      "vo": "You can see the difference today.",
+      "elements": [],
+      "cues": [],
+      "counter": "2026",
+      "t_start": 739.45,
+      "t_end": 742.3
+    },
+    {
+      "id": "s156",
+      "strip_x": 31,
+      "vo": "According to the U S Currency Education Program, all U S currency issued since eighteen sixty-one is still valid at full face value.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "every dollar, 1861 on",
+          "x": 960,
+          "y": 260,
+          "at": 2.6,
+          "size": 68,
+          "side": "a",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "$1, $5, $10, $20...",
+          "x": 960,
+          "y": 340,
+          "at": 5,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 742.3,
+      "t_end": 751.95
+    },
+    {
+      "id": "s157",
+      "strip_x": 32,
+      "vo": "A greenback from eighteen sixty-one is still legally worth what it says.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 560,
+          "y": 480,
+          "at": 0.2,
+          "scale": 1.2,
+          "text": "$5",
+          "side": "a"
+        },
+        {
+          "type": "note",
+          "text": "1861",
+          "x": 560,
+          "y": 700,
+          "at": 0.6,
+          "size": 62,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "face value",
+          "x": 560,
+          "y": 300,
+          "at": 2.4,
+          "size": 66,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 751.95,
+      "t_end": 757.2
+    },
+    {
+      "id": "s158",
+      "strip_x": 32,
+      "vo": "A five-dollar note from a bank that closed in eighteen fifty-five is worth whatever a collector will pay.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1300,
+          "y": 480,
+          "at": 0.4,
+          "scale": 1.2,
+          "text": "$5",
+          "side": "b"
+        },
+        {
+          "type": "note",
+          "text": "1855",
+          "x": 1300,
+          "y": 700,
+          "at": 0.8,
+          "size": 62,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "$ ??? at auction",
+          "x": 1300,
+          "y": 300,
+          "at": 3.2,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 757.2,
+      "t_end": 764.85
+    },
+    {
+      "id": "s159",
+      "strip_x": 33,
+      "vo": "That booklet under the counter existed because nobody stood behind all that money.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "keeper",
+          "x": 1240,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#6B4A32",
+            "hairStyle": "bun",
+            "shirt": "#3E5C76",
+            "pants": "#3E5C76"
+          },
+          "pose": "hands_hips",
+          "mood": "neutral",
+          "at": 0.1,
+          "scale": 1.55,
+          "face": -1
+        },
+        {
+          "type": "prop",
+          "kind": "counter",
+          "x": 1200,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1
+        },
+        {
+          "type": "prop",
+          "kind": "booklet",
+          "x": 1440,
+          "y": 570,
+          "at": 0.4,
+          "scale": 0.6,
+          "text": "",
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0.8,
+          "pose": "think"
+        },
+        {
+          "who": "keeper",
+          "at": 3.23,
+          "look": 1
+        }
+      ],
+      "transition_in": "fold",
+      "counter": "1855",
+      "t_start": 764.85,
+      "t_end": 770.5
+    },
+    {
+      "id": "s160",
+      "strip_x": 33,
+      "vo": "Once someone did, Americans could finally stop reading their money before they spent it.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "(empty)",
+          "x": 1440,
+          "y": 590,
+          "at": 1.6,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "keeper",
+          "at": 0,
+          "pose": "relaxed",
+          "mood": "happy"
+        },
+        {
+          "who": "keeper",
+          "at": 3.83,
+          "look": 1
+        }
+      ],
+      "hold": true,
+      "camera": {
+        "zoom": 1.3,
+        "focus": [
+          1340,
+          600
+        ]
+      },
+      "t_start": 770.5,
+      "t_end": 776.55
+    }
+  ]
+}

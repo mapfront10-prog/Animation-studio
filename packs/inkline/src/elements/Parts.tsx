@@ -305,6 +305,73 @@ export const Prop: React.FC<P<PropEl>> = ({el, f, pal}) => {
         <InkPath d="M80,-200 h40 v150 q0,30 -30,30" p={prog(f, 10, 8)} ink={pal.ink} w={6} />
       </>
     );
+  } else if (el.kind === 'counter') {
+    // a plain wooden shop counter, base on the ground line; whoever stands behind it is hidden from the waist down
+    shapes = (
+      <>
+        <InkPath d={roundedRect(-280, -250, 560, 250, 4)} p={p} ink={pal.ink} fill="#A8784A" fillP={fill} />
+        <InkPath d={roundedRect(-300, -272, 600, 30, 4)} p={prog(f, 4, 8)} ink={pal.ink} fill="#8A5E36" fillP={fill} />
+        <InkPath d="M-140,-236 V-12 M0,-236 V-12 M140,-236 V-12" p={prog(f, 8, 10)} ink={pal.ink} w={2.5} />
+      </>
+    );
+  } else if (el.kind === 'banknote') {
+    // a paper note centred on its middle; side 'a' = greenback green, 'b' = red bank note, none = cream
+    const paper = el.side === 'a' ? '#A9C29A' : el.side === 'b' ? '#E2B8A6' : '#EFE3C6';
+    shapes = (
+      <>
+        <InkPath d={roundedRect(-180, -85, 360, 170, 6)} p={p} ink={pal.ink} fill={paper} fillP={fill} />
+        <InkPath d={roundedRect(-162, -68, 324, 136, 4)} p={prog(f, 6, 10)} ink={pal.ink} w={2} />
+        <InkPath d={circle(-112, -10, 30)} p={prog(f, 9, 6)} ink={pal.ink} w={2.5} />
+        <InkPath d={circle(112, -10, 30)} p={prog(f, 10, 6)} ink={pal.ink} w={2.5} />
+        <path d="M-60,-48 H60 M-40,52 H40" stroke={pal.ink} strokeWidth={3} strokeLinecap="round" opacity={0.5 * fill} />
+      </>
+    );
+  } else if (el.kind === 'booklet') {
+    // the bank note reporter: a thick paper booklet with a ribbon
+    shapes = (
+      <>
+        <InkPath d={roundedRect(-150, -110, 300, 220, 6)} p={p} ink={pal.ink} fill="#D9C9A3" fillP={fill} />
+        {[0, 1, 2].map((k) => (
+          <path key={k} d={`M-146,${104 + k * 6} H146`} stroke={pal.ink} strokeWidth={2} opacity={fill} />
+        ))}
+        <InkPath d="M-110,-70 H110 M-110,-40 H60" p={prog(f, 8, 8)} ink={pal.ink} w={3} />
+        <path d="M90,-110 V-40 L104,-54 L118,-40 V-110" fill={el.side ? accent : '#9C3D2E'} stroke={pal.ink} strokeWidth={2.5} opacity={fill} />
+      </>
+    );
+  } else if (el.kind === 'sack') {
+    shapes = (
+      <>
+        <InkPath d="M-110,0 Q-140,-120 -80,-190 L-60,-220 Q0,-236 60,-220 L80,-190 Q140,-120 110,0 Z" p={p} ink={pal.ink} fill="#E9DFC8" fillP={fill} />
+        <InkPath d="M-66,-206 Q0,-186 66,-206" p={prog(f, 8, 6)} ink={pal.ink} w={4} />
+        <InkPath d="M-50,-110 H50 M-36,-80 H36" p={prog(f, 10, 6)} ink={pal.ink} w={3} />
+      </>
+    );
+  } else if (el.kind === 'beads') {
+    // strings of white and purple shell beads
+    const n = 9;
+    shapes = (
+      <>
+        {[0, 1, 2].map((r) => (
+          <g key={r} opacity={prog(f, r * 5, 10)}>
+            <path d={`M-170,${-60 + r * 60} Q0,${-20 + r * 60} 170,${-60 + r * 60}`} stroke={pal.ink} strokeWidth={2} fill="none" />
+            {Array.from({length: n}, (_, k) => {
+              const tt = k / (n - 1);
+              const x = -170 + 340 * tt;
+              const y = -60 + r * 60 + 4 * 40 * tt * (1 - tt) * 1;
+              return <ellipse key={k} cx={x} cy={y} rx={15} ry={10} fill={(k + r) % 3 === 0 ? '#5B3F6E' : '#F4EFE6'} stroke={pal.ink} strokeWidth={2.5} />;
+            })}
+          </g>
+        ))}
+      </>
+    );
+  } else if (el.kind === 'leaf') {
+    // a dried tobacco leaf
+    shapes = (
+      <>
+        <InkPath d="M0,140 Q-150,40 -90,-80 Q-40,-150 0,-170 Q40,-150 90,-80 Q150,40 0,140 Z" p={p} ink={pal.ink} fill="#B58A3C" fillP={fill} />
+        <InkPath d="M0,150 V-160 M0,40 L-60,-20 M0,-10 L60,-70 M0,90 L60,30 M0,-60 L-50,-110" p={prog(f, 8, 10)} ink={pal.ink} w={2.5} />
+      </>
+    );
   } else if (el.kind === 'calendar') {
     shapes = (
       <>
