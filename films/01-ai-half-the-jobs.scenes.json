@@ -1,0 +1,3587 @@
+{
+  "format": "inkline",
+  "title": "What If AI Did Half the Jobs? Who Would Pay the Taxes?",
+  "fps": 30,
+  "palette": {
+    "paper": "#F3EEE3",
+    "ink": "#1E1B18",
+    "a": "#2E6B3F",
+    "b": "#9C3D2E"
+  },
+  "spine": "none",
+  "voices": {
+    "narrator": "aura-2-zeus-en"
+  },
+  "vo_file": null,
+  "music_file": null,
+  "sfx": true,
+  "counter": {
+    "label": "jobs in America",
+    "value": "160M",
+    "at": 0.4,
+    "icon": "note"
+  },
+  "sources": [
+    {
+      "outlet": "US Treasury / CBO, FY2025",
+      "finding": "Revenue $5.2T: individual income $2.66T, payroll $1.75T, corporate $452B (-15%)"
+    },
+    {
+      "outlet": "Federal Reserve Distributional Financial Accounts (Q2 2026)",
+      "finding": "Top 1% hold ~51% of household equities; bottom 50% ~1%"
+    },
+    {
+      "outlet": "Goldman Sachs (Briggs & Kodnani, 2023)",
+      "finding": "~2/3 of US occupations exposed; >85% of employment growth from new tech-created jobs"
+    },
+    {
+      "outlet": "Hotte et al. 2025 via ITIF",
+      "finding": "South Korea quasi-robot tax: robot installations ~28% lower vs Japan"
+    },
+    {
+      "outlet": "Alaska Department of Revenue",
+      "finding": "2025 PFD = $1,000"
+    },
+    {
+      "outlet": "OpenResearch / NBER w32719 (2024)",
+      "finding": "$1,000/month for 3 years; work fell ~1.3 hours/week"
+    },
+    {
+      "outlet": "USDA ERS",
+      "finding": "41% of workforce in agriculture in 1900; under 2% today"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s001",
+      "strip_x": 0,
+      "vo": "What if A I did half of all the jobs in America?",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "desk",
+          "x": 760,
+          "y": 900,
+          "at": 0.1,
+          "scale": 1.3
+        },
+        {
+          "type": "actor",
+          "who": "marcus",
+          "x": 500,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#4F7CAC",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.2,
+          "scale": 1.6,
+          "face": 1
+        },
+        {
+          "type": "note",
+          "text": "?",
+          "x": 1300,
+          "y": 380,
+          "at": 1.4,
+          "size": 140,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 1.6,
+          "pose": "think",
+          "look": 1
+        },
+        {
+          "who": "marcus",
+          "at": 3.42,
+          "look": 1
+        }
+      ],
+      "transition_in": "none",
+      "t_start": 0,
+      "t_end": 5.25
+    },
+    {
+      "id": "s002",
+      "strip_x": 0,
+      "vo": "Meet Marcus.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "wave",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 5.25,
+      "t_end": 6.85
+    },
+    {
+      "id": "s003",
+      "strip_x": 0,
+      "vo": "He's forty-one, and he handles insurance claims for a company in Columbus, Ohio.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "claims adjuster",
+          "x": 1150,
+          "y": 330,
+          "at": 0.8,
+          "size": 66,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "14 years",
+          "x": 1150,
+          "y": 420,
+          "at": 2.6,
+          "size": 60,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "explain"
+        },
+        {
+          "who": "marcus",
+          "at": 1.7,
+          "look": 1
+        },
+        {
+          "who": "marcus",
+          "at": 4.12,
+          "look": -1
+        }
+      ],
+      "t_start": 6.85,
+      "t_end": 12.5
+    },
+    {
+      "id": "s004",
+      "strip_x": 0,
+      "vo": "Marcus is made up.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "pretend person",
+          "x": 1150,
+          "y": 520,
+          "at": 0.3,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "shrug"
+        }
+      ],
+      "t_start": 12.5,
+      "t_end": 14.55
+    },
+    {
+      "id": "s005",
+      "strip_x": 0,
+      "vo": "His Monday morning is real enough.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "relaxed"
+        },
+        {
+          "who": "marcus",
+          "at": 1.43,
+          "look": -1
+        }
+      ],
+      "t_start": 14.55,
+      "t_end": 17.4
+    },
+    {
+      "id": "s006",
+      "strip_x": 0,
+      "vo": "His company just switched on an A I system that reads claims, checks the photos, and writes the decision letters.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "server",
+          "x": 1350,
+          "y": 900,
+          "at": 0.8,
+          "scale": 1
+        },
+        {
+          "type": "note",
+          "text": "letters: 400 an hour",
+          "x": 1180,
+          "y": 330,
+          "at": 3.6,
+          "size": 60,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "marcus",
+          "at": 3,
+          "mood": "worried"
+        },
+        {
+          "who": "marcus",
+          "at": 6.02,
+          "look": 1
+        }
+      ],
+      "t_start": 17.4,
+      "t_end": 25.85
+    },
+    {
+      "id": "s007",
+      "strip_x": 0,
+      "vo": "It does in an afternoon what his whole team did in a week.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "12 people",
+          "x": 1180,
+          "y": 420,
+          "at": 0.6,
+          "size": 60,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "head_hands",
+          "mood": "worried"
+        },
+        {
+          "who": "marcus",
+          "at": 3.12,
+          "look": 1
+        }
+      ],
+      "t_start": 25.85,
+      "t_end": 31.5
+    },
+    {
+      "id": "s008",
+      "strip_x": 1,
+      "vo": "Now picture that happening across the country, until half of all the work people get paid for is done by software.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "checkgrid",
+          "total": 40,
+          "filled": 20,
+          "cols": 10,
+          "x": 260,
+          "y": 260,
+          "at": 0.4,
+          "side": "b",
+          "scale": 1
+        },
+        {
+          "type": "note",
+          "text": "each box: 4 million jobs",
+          "x": 1060,
+          "y": 420,
+          "at": 3.4,
+          "size": 58
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "hold": true,
+      "t_start": 31.5,
+      "t_end": 40.35
+    },
+    {
+      "id": "s009",
+      "strip_x": 1,
+      "vo": "This isn't a prediction.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "just a what-if",
+          "x": 1060,
+          "y": 560,
+          "at": 0.3,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 40.35,
+      "t_end": 42.4
+    },
+    {
+      "id": "s010",
+      "strip_x": 1,
+      "vo": "Nobody knows how far A I will go, or how fast.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "unknown",
+          "x": 1060,
+          "y": 680,
+          "at": 0.3,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 42.4,
+      "t_end": 47.25
+    },
+    {
+      "id": "s011",
+      "strip_x": 1,
+      "vo": "But the question underneath is real, and it's simpler than it sounds.",
+      "elements": [],
+      "cues": [],
+      "hold": true,
+      "t_start": 47.25,
+      "t_end": 52.5
+    },
+    {
+      "id": "s012",
+      "strip_x": 1,
+      "vo": "If the paychecks go away, who pays the taxes?",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "BILLS?",
+          "x": 960,
+          "y": 800,
+          "at": 0.6,
+          "side": "b",
+          "rotate": -5
+        }
+      ],
+      "cues": [],
+      "t_start": 52.5,
+      "t_end": 56.55
+    },
+    {
+      "id": "s013",
+      "strip_x": 1,
+      "vo": "Keep an eye on the tag in the corner.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "look up there",
+          "x": 1100,
+          "y": 260,
+          "at": 0.4,
+          "size": 60,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 56.55,
+      "t_end": 60.6
+    },
+    {
+      "id": "s014",
+      "strip_x": 1,
+      "vo": "Right now, roughly a hundred and sixty million Americans have a job.",
+      "elements": [],
+      "cues": [],
+      "t_start": 60.6,
+      "t_end": 65.85
+    },
+    {
+      "id": "s015",
+      "strip_x": 2,
+      "vo": "Start with how the federal government gets its money today.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 360,
+          "y": 900,
+          "at": 0.2,
+          "scale": 0.8,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "Washington",
+          "x": 280,
+          "y": 470,
+          "at": 0.8,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "ink_flood",
+      "t_start": 65.85,
+      "t_end": 70.3
+    },
+    {
+      "id": "s016",
+      "strip_x": 2,
+      "vo": "In fiscal year twenty twenty-five, it collected about five point two trillion dollars.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$5.2T",
+          "x": 900,
+          "y": 300,
+          "at": 0.8,
+          "size": 90,
+          "side": "b"
+        }
+      ],
+      "cues": [],
+      "t_start": 70.3,
+      "t_end": 75.95
+    },
+    {
+      "id": "s017",
+      "strip_x": 2,
+      "vo": "About half came from individual income taxes.",
+      "elements": [
+        {
+          "type": "bars",
+          "rows": [
+            {
+              "label": "income tax",
+              "value": 2656,
+              "display": "$2.66T  (51%)",
+              "side": "b"
+            },
+            {
+              "label": "payroll tax",
+              "value": 1748,
+              "display": "$1.75T  (34%)",
+              "side": "b"
+            },
+            {
+              "label": "corporate",
+              "value": 452,
+              "display": "$0.45T  (9%)",
+              "side": "a"
+            }
+          ],
+          "x": 640,
+          "y": 460,
+          "at": 0.3,
+          "width": 640
+        }
+      ],
+      "cues": [],
+      "t_start": 75.95,
+      "t_end": 79.2
+    },
+    {
+      "id": "s018",
+      "strip_x": 2,
+      "vo": "About a third came from payroll taxes, the ones for Social Security and Medicare.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "retirement + health care",
+          "x": 640,
+          "y": 760,
+          "at": 0.8,
+          "size": 54,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 79.2,
+      "t_end": 85.25
+    },
+    {
+      "id": "s019",
+      "strip_x": 2,
+      "vo": "Corporate income taxes brought in less than a tenth.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "smallest of the 3",
+          "x": 1350,
+          "y": 860,
+          "at": 0.8,
+          "size": 56,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 85.25,
+      "t_end": 89.3
+    },
+    {
+      "id": "s020",
+      "strip_x": 2,
+      "vo": "So the money comes from people, and most of it comes from people who work.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "source: Treasury, CBO",
+          "x": 640,
+          "y": 860,
+          "at": 0.6,
+          "size": 50,
+          "life": 1
+        },
+        {
+          "type": "stamp",
+          "text": "PAYCHECKS",
+          "x": 1350,
+          "y": 820,
+          "at": 2.2,
+          "side": "b",
+          "rotate": -6
+        }
+      ],
+      "cues": [],
+      "hold": true,
+      "t_start": 89.3,
+      "t_end": 95.75
+    },
+    {
+      "id": "s021",
+      "strip_x": 3,
+      "vo": "Look at Marcus's pay stub.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "marcus",
+          "x": 420,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#4F7CAC",
+            "pants": "#2F3B52"
+          },
+          "pose": "phone",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.55,
+          "face": 1,
+          "holding": "phone"
+        },
+        {
+          "type": "prop",
+          "kind": "booklet",
+          "x": 960,
+          "y": 470,
+          "at": 0.4,
+          "scale": 1.3,
+          "text": "PAY STUB"
+        }
+      ],
+      "cues": [],
+      "t_start": 95.75,
+      "t_end": 98.2
+    },
+    {
+      "id": "s022",
+      "strip_x": 3,
+      "vo": "Every two weeks, before the money even reaches him, a slice goes to federal income tax.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "withheld",
+          "x": 1320,
+          "y": 330,
+          "at": 1.4,
+          "size": 60,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "marcus",
+          "at": 4.12,
+          "look": 1
+        }
+      ],
+      "t_start": 98.2,
+      "t_end": 105.05
+    },
+    {
+      "id": "s023",
+      "strip_x": 3,
+      "vo": "Another six point two percent goes to Social Security,",
+      "elements": [
+        {
+          "type": "note",
+          "text": "Soc. Sec. 6.2%",
+          "x": 1320,
+          "y": 420,
+          "at": 0.4,
+          "size": 60,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 105.05,
+      "t_end": 109.1
+    },
+    {
+      "id": "s024",
+      "strip_x": 3,
+      "vo": "and one point four five percent goes to Medicare.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "health 1.45%",
+          "x": 1320,
+          "y": 510,
+          "at": 0.4,
+          "size": 60,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 109.1,
+      "t_end": 113.15
+    },
+    {
+      "id": "s025",
+      "strip_x": 3,
+      "vo": "His employer matches both of those.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "+ same again from the company",
+          "x": 1100,
+          "y": 760,
+          "at": 0.6,
+          "size": 56,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "open_hands"
+        }
+      ],
+      "t_start": 113.15,
+      "t_end": 116
+    },
+    {
+      "id": "s026",
+      "strip_x": 3,
+      "vo": "That's the key detail.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "point_up"
+        }
+      ],
+      "hold": true,
+      "t_start": 116,
+      "t_end": 118.05
+    },
+    {
+      "id": "s027",
+      "strip_x": 3,
+      "vo": "Payroll taxes are charged on wages.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "wages only",
+          "x": 1320,
+          "y": 600,
+          "at": 0.3,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 118.05,
+      "t_end": 120.9
+    },
+    {
+      "id": "s028",
+      "strip_x": 3,
+      "vo": "No wage, no payroll tax.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "shrug"
+        }
+      ],
+      "t_start": 120.9,
+      "t_end": 123.35
+    },
+    {
+      "id": "s029",
+      "strip_x": 3,
+      "vo": "And Social Security checks for today's retirees are paid mostly out of today's workers' paychecks.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c3",
+          "x": 1600,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "relaxed",
+          "mood": "happy",
+          "at": 0.8,
+          "scale": 1.3,
+          "face": -1
+        },
+        {
+          "type": "note",
+          "text": "retiree",
+          "x": 1500,
+          "y": 960,
+          "at": 1.6,
+          "size": 52,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "marcus",
+          "at": 4.03,
+          "look": -1
+        }
+      ],
+      "t_start": 123.35,
+      "t_end": 129.8
+    },
+    {
+      "id": "s030",
+      "strip_x": 4,
+      "vo": "That system is already stretched.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "c3",
+          "x": 1450,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.45,
+          "face": -1
+        },
+        {
+          "type": "note",
+          "text": "Social Security",
+          "x": 300,
+          "y": 260,
+          "at": 0.3,
+          "size": 62
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 129.8,
+      "t_end": 132.25
+    },
+    {
+      "id": "s031",
+      "strip_x": 4,
+      "vo": "In twenty twenty-five, about a hundred and eighty-five million people paid Social Security taxes at some point in the year,",
+      "elements": [
+        {
+          "type": "bars",
+          "rows": [
+            {
+              "label": "paying in",
+              "value": 185,
+              "display": "185M",
+              "side": "a"
+            },
+            {
+              "label": "collecting",
+              "value": 70,
+              "display": "70M",
+              "side": "b"
+            }
+          ],
+          "x": 560,
+          "y": 380,
+          "at": 1.4,
+          "width": 480
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 4.92,
+          "look": -1
+        }
+      ],
+      "t_start": 132.25,
+      "t_end": 140.7
+    },
+    {
+      "id": "s032",
+      "strip_x": 4,
+      "vo": "and about seventy million people received benefits.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "retirees, survivors, disabled",
+          "x": 560,
+          "y": 700,
+          "at": 0.6,
+          "size": 54,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0.6,
+          "pose": "wave",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 140.7,
+      "t_end": 143.95
+    },
+    {
+      "id": "s033",
+      "strip_x": 4,
+      "vo": "That's about two point six workers for every person getting a check.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "2.6 : 1",
+          "x": 760,
+          "y": 660,
+          "at": 0.6,
+          "size": 96,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 2.92,
+          "look": -1
+        }
+      ],
+      "t_start": 143.95,
+      "t_end": 149.2
+    },
+    {
+      "id": "s034",
+      "strip_x": 4,
+      "vo": "Even with no A I at all, that number is falling as baby boomers retire.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "2034: 2.3 : 1",
+          "x": 760,
+          "y": 780,
+          "at": 1.6,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "point_up"
+        },
+        {
+          "who": "c3",
+          "at": 4.03,
+          "look": 1
+        }
+      ],
+      "t_start": 149.2,
+      "t_end": 155.65
+    },
+    {
+      "id": "s035",
+      "strip_x": 4,
+      "vo": "The trustees who oversee Social Security already project that its retirement fund runs out of reserves in late twenty thirty-two.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "Trustees Report, 2026",
+          "x": 300,
+          "y": 960,
+          "at": 3,
+          "size": 50,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "think",
+          "mood": "worried"
+        },
+        {
+          "who": "c3",
+          "at": 5.72,
+          "look": 1
+        }
+      ],
+      "t_start": 155.65,
+      "t_end": 164.1
+    },
+    {
+      "id": "s036",
+      "strip_x": 4,
+      "vo": "After that, the taxes still coming in would cover about seventy-eight percent of promised benefits.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "78%",
+          "x": 1100,
+          "y": 840,
+          "at": 1.8,
+          "side": "b",
+          "rotate": -6
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        },
+        {
+          "who": "c3",
+          "at": 4.12,
+          "look": 1
+        }
+      ],
+      "t_start": 164.1,
+      "t_end": 170.55
+    },
+    {
+      "id": "s037",
+      "strip_x": 4,
+      "vo": "Now imagine half the paychecks disappear.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 0,
+          "pose": "head_hands",
+          "mood": "worried"
+        }
+      ],
+      "hold": true,
+      "t_start": 170.55,
+      "t_end": 173.4
+    },
+    {
+      "id": "s038",
+      "strip_x": 4,
+      "vo": "Two point six workers per retiree could start to look more like one point three.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "rough math: ~1.3 : 1",
+          "x": 760,
+          "y": 680,
+          "at": 1.4,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c3",
+          "at": 3.92,
+          "look": -1
+        }
+      ],
+      "t_start": 173.4,
+      "t_end": 179.85
+    },
+    {
+      "id": "s039",
+      "strip_x": 5,
+      "vo": "Now flip the switch.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "desk",
+          "x": 760,
+          "y": 900,
+          "at": 0.1,
+          "scale": 1.3
+        },
+        {
+          "type": "actor",
+          "who": "marcus",
+          "x": 500,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#4F7CAC",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.2,
+          "scale": 1.6,
+          "face": 1
+        },
+        {
+          "type": "prop",
+          "kind": "server",
+          "x": 1350,
+          "y": 900,
+          "at": 0.4,
+          "scale": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0.4,
+          "pose": "think",
+          "mood": "worried"
+        }
+      ],
+      "transition_in": "fold",
+      "counter": "?",
+      "t_start": 179.85,
+      "t_end": 181.9
+    },
+    {
+      "id": "s040",
+      "strip_x": 5,
+      "vo": "Half the jobs are gone.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "50%",
+          "x": 1150,
+          "y": 340,
+          "at": 0.4,
+          "side": "b",
+          "rotate": -7
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        }
+      ],
+      "counter": "80M",
+      "t_start": 181.9,
+      "t_end": 184.35
+    },
+    {
+      "id": "s041",
+      "strip_x": 5,
+      "vo": "Marcus's team of twelve is down to three people who check the A I's work.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c1",
+          "x": 1650,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#A44A3F",
+            "pants": "#2B2B2B"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.3,
+          "scale": 1.1,
+          "face": -1
+        },
+        {
+          "type": "note",
+          "text": "12 to 3",
+          "x": 1050,
+          "y": 520,
+          "at": 1.4,
+          "size": 72,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 3.92,
+          "look": 1
+        }
+      ],
+      "t_start": 184.35,
+      "t_end": 190.8
+    },
+    {
+      "id": "s042",
+      "strip_x": 5,
+      "vo": "Marcus isn't one of them.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "head_hands",
+          "mood": "sad"
+        }
+      ],
+      "t_start": 190.8,
+      "t_end": 193.25
+    },
+    {
+      "id": "s043",
+      "strip_x": 6,
+      "vo": "Here's the rough math, and it's only rough.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "note",
+          "text": "back of envelope",
+          "x": 300,
+          "y": 260,
+          "at": 0.3,
+          "size": 62
+        },
+        {
+          "type": "bars",
+          "rows": [
+            {
+              "label": "payroll tax now",
+              "value": 1748,
+              "display": "$1.75T",
+              "side": "b"
+            }
+          ],
+          "x": 600,
+          "y": 380,
+          "at": 0.6,
+          "width": 700,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 193.25,
+      "t_end": 196.9
+    },
+    {
+      "id": "s044",
+      "strip_x": 6,
+      "vo": "If total wages fell by half, payroll tax collections would fall by roughly half too,",
+      "elements": [
+        {
+          "type": "bars",
+          "rows": [
+            {
+              "label": "payroll tax now",
+              "value": 1748,
+              "display": "$1.75T",
+              "side": "b"
+            },
+            {
+              "label": "half the wages",
+              "value": 874,
+              "display": "~$0.87T",
+              "side": "b"
+            }
+          ],
+          "x": 600,
+          "y": 380,
+          "at": 0.1,
+          "width": 700
+        }
+      ],
+      "cues": [],
+      "t_start": 196.9,
+      "t_end": 203.35
+    },
+    {
+      "id": "s045",
+      "strip_x": 6,
+      "vo": "something like eight hundred and seventy billion dollars a year.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "-$870B/yr",
+          "x": 1100,
+          "y": 660,
+          "at": 0.4,
+          "size": 80,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 203.35,
+      "t_end": 207.8
+    },
+    {
+      "id": "s046",
+      "strip_x": 6,
+      "vo": "Income taxes on wages would drop by hundreds of billions more.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "income tax: down too",
+          "x": 560,
+          "y": 760,
+          "at": 0.6,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 207.8,
+      "t_end": 212.65
+    },
+    {
+      "id": "s047",
+      "strip_x": 6,
+      "vo": "Meanwhile, the people without paychecks would need more help, not less.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "more help needed",
+          "x": 560,
+          "y": 860,
+          "at": 0.6,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "hold": true,
+      "t_start": 212.65,
+      "t_end": 217.5
+    },
+    {
+      "id": "s048",
+      "strip_x": 6,
+      "vo": "The government would be collecting much less while trying to spend much more.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "SQUEEZE",
+          "x": 1400,
+          "y": 820,
+          "at": 1.6,
+          "side": "b",
+          "rotate": -6
+        }
+      ],
+      "cues": [],
+      "t_start": 217.5,
+      "t_end": 223.15
+    },
+    {
+      "id": "s049",
+      "strip_x": 7,
+      "vo": "But wait.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "server",
+          "x": 960,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1.3
+        }
+      ],
+      "cues": [],
+      "transition_in": "ink_flood",
+      "counter": "80M",
+      "t_start": 223.15,
+      "t_end": 224.75
+    },
+    {
+      "id": "s050",
+      "strip_x": 7,
+      "vo": "The claims still get processed.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "work still done",
+          "x": 960,
+          "y": 400,
+          "at": 0.4,
+          "size": 64,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 224.75,
+      "t_end": 227.2
+    },
+    {
+      "id": "s051",
+      "strip_x": 7,
+      "vo": "The money the company used to pay Marcus didn't disappear.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 520,
+          "y": 900,
+          "at": 0.4,
+          "scale": 1,
+          "h": 200,
+          "w": 220
+        },
+        {
+          "type": "note",
+          "text": "Marcus's old salary",
+          "x": 420,
+          "y": 560,
+          "at": 1.4,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 227.2,
+      "t_end": 231.65
+    },
+    {
+      "id": "s052",
+      "strip_x": 7,
+      "vo": "Some of it pays for the A I.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "coin",
+          "x": 1300,
+          "y": 520,
+          "at": 0.3,
+          "scale": 0.9
+        }
+      ],
+      "cues": [],
+      "t_start": 231.65,
+      "t_end": 235.3
+    },
+    {
+      "id": "s053",
+      "strip_x": 7,
+      "vo": "A lot of the rest becomes profit.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 1550,
+          "y": 900,
+          "at": 0.3,
+          "scale": 1,
+          "h": 300,
+          "w": 220
+        },
+        {
+          "type": "note",
+          "text": "extra margin",
+          "x": 1500,
+          "y": 480,
+          "at": 0.8,
+          "size": 66,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 235.3,
+      "t_end": 238.55
+    },
+    {
+      "id": "s054",
+      "strip_x": 8,
+      "vo": "And profit goes to the people who own the company.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "owner",
+          "x": 1300,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9C4BA",
+            "hairStyle": "short",
+            "shirt": "#5F6B3A",
+            "pants": "#2B2B2B"
+          },
+          "pose": "celebrate",
+          "mood": "happy",
+          "at": 0,
+          "scale": 1.55,
+          "face": -1
+        },
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 1650,
+          "y": 900,
+          "at": 0.4,
+          "scale": 1,
+          "h": 260,
+          "w": 200
+        }
+      ],
+      "cues": [],
+      "hold": true,
+      "t_start": 238.55,
+      "t_end": 243
+    },
+    {
+      "id": "s055",
+      "strip_x": 8,
+      "vo": "That's the twist in the story.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "owner",
+          "at": 0,
+          "pose": "hands_hips"
+        }
+      ],
+      "hold": true,
+      "t_start": 243,
+      "t_end": 245.85
+    },
+    {
+      "id": "s056",
+      "strip_x": 8,
+      "vo": "According to the Federal Reserve, the richest one percent of American households own about half of all the stock held by households.",
+      "elements": [
+        {
+          "type": "bars",
+          "rows": [
+            {
+              "label": "top 1%",
+              "value": 50.9,
+              "display": "51%",
+              "side": "b"
+            },
+            {
+              "label": "next 9%",
+              "value": 36,
+              "display": "~36%",
+              "side": null
+            },
+            {
+              "label": "next 40%",
+              "value": 12,
+              "display": "~12%",
+              "side": null
+            },
+            {
+              "label": "bottom 50%",
+              "value": 1.1,
+              "display": "1%",
+              "side": "a"
+            }
+          ],
+          "x": 420,
+          "y": 300,
+          "at": 1.2,
+          "width": 480
+        },
+        {
+          "type": "note",
+          "text": "who owns stock",
+          "x": 420,
+          "y": 240,
+          "at": 0.8,
+          "size": 56,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "owner",
+          "at": 5.22,
+          "look": 1
+        }
+      ],
+      "t_start": 245.85,
+      "t_end": 255.1
+    },
+    {
+      "id": "s057",
+      "strip_x": 8,
+      "vo": "The bottom half of households own about one percent.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "owner",
+          "at": 0,
+          "pose": "open_hands"
+        }
+      ],
+      "t_start": 255.1,
+      "t_end": 259.15
+    },
+    {
+      "id": "s058",
+      "strip_x": 8,
+      "vo": "So if A I turns wages into profits, the money keeps flowing.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "pay -> payout",
+          "x": 560,
+          "y": 640,
+          "at": 0.8,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "owner",
+          "at": 3.02,
+          "look": -1
+        }
+      ],
+      "t_start": 259.15,
+      "t_end": 264.4
+    },
+    {
+      "id": "s059",
+      "strip_x": 8,
+      "vo": "It just flows to far fewer people.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "owner",
+          "at": 0,
+          "pose": "celebrate",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 264.4,
+      "t_end": 267.65
+    },
+    {
+      "id": "s060",
+      "strip_x": 8,
+      "vo": "And profits are taxed differently than paychecks.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "no payroll tax on profit",
+          "x": 560,
+          "y": 740,
+          "at": 0.8,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "owner",
+          "at": 0,
+          "pose": "arms_crossed"
+        }
+      ],
+      "t_start": 267.65,
+      "t_end": 270.9
+    },
+    {
+      "id": "s061",
+      "strip_x": 9,
+      "vo": "Corporate income taxes are already the smallest of the big three.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "bars",
+          "rows": [
+            {
+              "label": "2024",
+              "value": 530,
+              "display": "$530B",
+              "side": "b"
+            },
+            {
+              "label": "2025",
+              "value": 452,
+              "display": "$452B",
+              "side": "b"
+            }
+          ],
+          "x": 520,
+          "y": 380,
+          "at": 0.4,
+          "width": 700
+        },
+        {
+          "type": "note",
+          "text": "corporate tax collected",
+          "x": 520,
+          "y": 320,
+          "at": 0.2,
+          "size": 56,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 270.9,
+      "t_end": 275.75
+    },
+    {
+      "id": "s062",
+      "strip_x": 9,
+      "vo": "In twenty twenty-five, they actually fell about fifteen percent, partly because a new law let companies take bigger deductions.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "-15%",
+          "x": 1350,
+          "y": 470,
+          "at": 1.6,
+          "size": 90,
+          "side": "b",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "CBO",
+          "x": 520,
+          "y": 620,
+          "at": 3.4,
+          "size": 50,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 275.75,
+      "t_end": 283.8
+    },
+    {
+      "id": "s063",
+      "strip_x": 9,
+      "vo": "If half the country's wages turned into profits, today's tax system wouldn't automatically catch that money.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "GAP",
+          "x": 960,
+          "y": 800,
+          "at": 2.8,
+          "side": "b",
+          "rotate": -5
+        }
+      ],
+      "cues": [],
+      "t_start": 283.8,
+      "t_end": 290.65
+    },
+    {
+      "id": "s064",
+      "strip_x": 10,
+      "vo": "And it isn't only Washington's problem.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1450,
+          "y": 900,
+          "at": 0.2,
+          "scale": 0.75,
+          "side": "a"
+        },
+        {
+          "type": "note",
+          "text": "state capitol",
+          "x": 1350,
+          "y": 480,
+          "at": 0.8,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "t_start": 290.65,
+      "t_end": 293.5
+    },
+    {
+      "id": "s065",
+      "strip_x": 10,
+      "vo": "Forty-one states tax wages.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "41 of 50",
+          "x": 420,
+          "y": 300,
+          "at": 0.4,
+          "size": 84,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 293.5,
+      "t_end": 295.55
+    },
+    {
+      "id": "s066",
+      "strip_x": 10,
+      "vo": "Ohio, where Marcus lives, now taxes income at a flat two point seven five percent.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "marcus",
+          "x": 760,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#4F7CAC",
+            "pants": "#2F3B52"
+          },
+          "pose": "point",
+          "mood": "neutral",
+          "at": 0.3,
+          "scale": 1.45,
+          "face": 1
+        },
+        {
+          "type": "note",
+          "text": "Columbus: 2.75%",
+          "x": 420,
+          "y": 420,
+          "at": 2.6,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 295.55,
+      "t_end": 302
+    },
+    {
+      "id": "s067",
+      "strip_x": 10,
+      "vo": "Nearly every state also charges sales tax, and sales tax only works when people have money to spend.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c2",
+          "x": 1150,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9A24B",
+            "hairStyle": "long",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "hands_hips",
+          "mood": "neutral",
+          "at": 0.6,
+          "scale": 1.4,
+          "face": -1
+        },
+        {
+          "type": "prop",
+          "kind": "counter",
+          "x": 1150,
+          "y": 900,
+          "at": 0.8,
+          "scale": 0.7
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 3.6,
+          "pose": "open_hands"
+        }
+      ],
+      "hold": true,
+      "t_start": 302,
+      "t_end": 309.65
+    },
+    {
+      "id": "s068",
+      "strip_x": 10,
+      "vo": "So a state would lose money twice.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "x2",
+          "x": 420,
+          "y": 620,
+          "at": 0.4,
+          "side": "b",
+          "rotate": -6
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "point_up"
+        }
+      ],
+      "t_start": 309.65,
+      "t_end": 312.9
+    },
+    {
+      "id": "s069",
+      "strip_x": 10,
+      "vo": "Once from the paychecks, and again from all the shopping those paychecks used to pay for.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0.6,
+          "pose": "arms_crossed",
+          "mood": "worried"
+        },
+        {
+          "who": "marcus",
+          "at": 2.4,
+          "pose": "shrug",
+          "mood": "worried"
+        }
+      ],
+      "t_start": 312.9,
+      "t_end": 319.75
+    },
+    {
+      "id": "s070",
+      "strip_x": 10,
+      "vo": "That's the money behind things people notice fast, like roads, colleges and state police.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "roads, colleges, troopers",
+          "x": 420,
+          "y": 960,
+          "at": 2.2,
+          "size": 56,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "explain"
+        }
+      ],
+      "t_start": 319.75,
+      "t_end": 325.8
+    },
+    {
+      "id": "s071",
+      "strip_x": 11,
+      "vo": "So what could a country do?",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "marcus",
+          "x": 420,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#4F7CAC",
+            "pants": "#2F3B52"
+          },
+          "pose": "think",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.5,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "counter": "80M",
+      "t_start": 325.8,
+      "t_end": 328.65
+    },
+    {
+      "id": "s072",
+      "strip_x": 11,
+      "vo": "People have floated three big ideas, and each one has a catch.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "1. tax the robots",
+          "x": 900,
+          "y": 300,
+          "at": 0.8,
+          "size": 62,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "2. tax the profits",
+          "x": 900,
+          "y": 400,
+          "at": 1.8,
+          "size": 62,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "3. pay everyone",
+          "x": 900,
+          "y": 500,
+          "at": 2.8,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "explain"
+        }
+      ],
+      "t_start": 328.65,
+      "t_end": 333.9
+    },
+    {
+      "id": "s073",
+      "strip_x": 12,
+      "vo": "Idea one: tax the robots.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "server",
+          "x": 1350,
+          "y": 900,
+          "at": 0.2,
+          "scale": 1.1
+        },
+        {
+          "type": "note",
+          "text": "#1",
+          "x": 260,
+          "y": 300,
+          "at": 0.3,
+          "size": 110,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 333.9,
+      "t_end": 336.35
+    },
+    {
+      "id": "s074",
+      "strip_x": 12,
+      "vo": "In twenty seventeen, Bill Gates suggested that a robot doing a worker's job could be taxed the way the worker was.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "2017",
+          "x": 700,
+          "y": 300,
+          "at": 0.8,
+          "size": 80,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "tax the machine like the worker",
+          "x": 560,
+          "y": 420,
+          "at": 3,
+          "size": 56,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 336.35,
+      "t_end": 345.2
+    },
+    {
+      "id": "s075",
+      "strip_x": 12,
+      "vo": "Around the same time, South Korea did something close.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "Seoul",
+          "x": 700,
+          "y": 560,
+          "at": 0.4,
+          "size": 66,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 345.2,
+      "t_end": 349.25
+    },
+    {
+      "id": "s076",
+      "strip_x": 12,
+      "vo": "It shrank the tax breaks companies got for buying automation equipment.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "automation tax break: cut",
+          "x": 700,
+          "y": 660,
+          "at": 1,
+          "size": 60,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 349.25,
+      "t_end": 354.1
+    },
+    {
+      "id": "s077",
+      "strip_x": 12,
+      "vo": "A later study found Korean industries installed about twenty-eight percent fewer robots than similar industries in Japan.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "-28%",
+          "x": 1300,
+          "y": 330,
+          "at": 2.4,
+          "size": 72,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "hold": true,
+      "t_start": 354.1,
+      "t_end": 361.35
+    },
+    {
+      "id": "s078",
+      "strip_x": 12,
+      "vo": "Critics, like former Treasury Secretary Larry Summers, argue that taxing robots means taxing progress, and slows down the very thing that makes a country richer.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "SLOWER?",
+          "x": 1250,
+          "y": 380,
+          "at": 3.6,
+          "side": "b",
+          "rotate": 6
+        }
+      ],
+      "cues": [],
+      "t_start": 361.35,
+      "t_end": 371.8
+    },
+    {
+      "id": "s079",
+      "strip_x": 13,
+      "vo": "Idea two: tax profits and investment gains more, since that's where the money would be going.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "owner",
+          "x": 1300,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9C4BA",
+            "hairStyle": "short",
+            "shirt": "#5F6B3A",
+            "pants": "#2B2B2B"
+          },
+          "pose": "arms_crossed",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.5,
+          "face": -1
+        },
+        {
+          "type": "note",
+          "text": "#2",
+          "x": 260,
+          "y": 300,
+          "at": 0.3,
+          "size": 110,
+          "side": "a",
+          "life": 1
+        },
+        {
+          "type": "prop",
+          "kind": "cash",
+          "x": 900,
+          "y": 900,
+          "at": 1.6,
+          "scale": 1,
+          "h": 240,
+          "w": 220
+        }
+      ],
+      "cues": [
+        {
+          "who": "owner",
+          "at": 4.23,
+          "look": -1
+        }
+      ],
+      "t_start": 371.8,
+      "t_end": 378.65
+    },
+    {
+      "id": "s080",
+      "strip_x": 13,
+      "vo": "Supporters say it simply follows the money.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "follow the $",
+          "x": 760,
+          "y": 380,
+          "at": 0.4,
+          "size": 64,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "owner",
+          "at": 0,
+          "pose": "shrug"
+        }
+      ],
+      "hold": true,
+      "t_start": 378.65,
+      "t_end": 381.9
+    },
+    {
+      "id": "s081",
+      "strip_x": 13,
+      "vo": "Opponents say companies and capital can move to other countries far more easily than workers can.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "building",
+          "x": 1650,
+          "y": 900,
+          "at": 1.4,
+          "scale": 0.55
+        },
+        {
+          "type": "note",
+          "text": "moves abroad?",
+          "x": 1620,
+          "y": 620,
+          "at": 2.4,
+          "size": 56,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "owner",
+          "at": 0.6,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "owner",
+          "at": 4.62,
+          "look": -1
+        }
+      ],
+      "hold": true,
+      "t_start": 381.9,
+      "t_end": 388.75
+    },
+    {
+      "id": "s082",
+      "strip_x": 14,
+      "vo": "Idea three: send everyone a check.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "a"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "marcus",
+          "x": 520,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#4F7CAC",
+            "pants": "#2F3B52"
+          },
+          "pose": "phone",
+          "mood": "happy",
+          "at": 0,
+          "scale": 1.5,
+          "face": 1,
+          "holding": "phone"
+        },
+        {
+          "type": "note",
+          "text": "#3",
+          "x": 260,
+          "y": 300,
+          "at": 0.3,
+          "size": 110,
+          "side": "a",
+          "life": 1
+        },
+        {
+          "type": "prop",
+          "kind": "banknote",
+          "x": 1100,
+          "y": 480,
+          "at": 0.8,
+          "scale": 0.8,
+          "text": "$1,000",
+          "side": "a"
+        }
+      ],
+      "cues": [],
+      "t_start": 388.75,
+      "t_end": 391.6
+    },
+    {
+      "id": "s083",
+      "strip_x": 14,
+      "vo": "Alaska has done a version of this since nineteen eighty-two, using oil money.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "oil dividend",
+          "x": 1150,
+          "y": 300,
+          "at": 0.6,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 3.12,
+          "look": -1
+        }
+      ],
+      "t_start": 391.6,
+      "t_end": 397.25
+    },
+    {
+      "id": "s084",
+      "strip_x": 14,
+      "vo": "Every resident gets a yearly dividend.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "celebrate",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 397.25,
+      "t_end": 400.1
+    },
+    {
+      "id": "s085",
+      "strip_x": 14,
+      "vo": "In twenty twenty-five it was one thousand dollars.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "2025: $1,000",
+          "x": 1150,
+          "y": 680,
+          "at": 0.4,
+          "size": 66,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 400.1,
+      "t_end": 403.75
+    },
+    {
+      "id": "s086",
+      "strip_x": 14,
+      "vo": "That's one thousand dollars a year, not a month.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "PER YEAR",
+          "x": 1300,
+          "y": 820,
+          "at": 0.6,
+          "side": "b",
+          "rotate": -6
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "shrug",
+          "mood": "neutral"
+        }
+      ],
+      "t_start": 403.75,
+      "t_end": 407.8
+    },
+    {
+      "id": "s087",
+      "strip_x": 15,
+      "vo": "A bigger test came from a group called OpenResearch.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "c2",
+          "x": 420,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9A24B",
+            "hairStyle": "long",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "phone",
+          "mood": "happy",
+          "at": 0,
+          "scale": 1.45,
+          "face": 1,
+          "holding": "phone"
+        },
+        {
+          "type": "actor",
+          "who": "c0",
+          "x": 760,
+          "y": 900,
+          "look": {
+            "skin": "#F0C8A0",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#E3B341",
+            "pants": "#34495E"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.4,
+          "scale": 1.45,
+          "face": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 407.8,
+      "t_end": 411.85
+    },
+    {
+      "id": "s088",
+      "strip_x": 15,
+      "vo": "From twenty twenty to twenty twenty-three, a thousand low-income people got one thousand dollars a month, no strings attached.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "1,000 chosen",
+          "x": 1200,
+          "y": 300,
+          "at": 1,
+          "size": 62,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "$1,000/mo",
+          "x": 1200,
+          "y": 400,
+          "at": 2.4,
+          "size": 62,
+          "side": "a",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "3 years",
+          "x": 1200,
+          "y": 500,
+          "at": 3.8,
+          "size": 62,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 411.85,
+      "t_end": 419.9
+    },
+    {
+      "id": "s089",
+      "strip_x": 15,
+      "vo": "They spent more on basics like food and rent.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "celebrate",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 419.9,
+      "t_end": 423.95
+    },
+    {
+      "id": "s090",
+      "strip_x": 15,
+      "vo": "They also worked a little less, about one point three hours a week less on average.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "-1.3 hrs/week",
+          "x": 1200,
+          "y": 640,
+          "at": 1.4,
+          "size": 70,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0,
+          "pose": "sit",
+          "mood": "happy"
+        },
+        {
+          "who": "c2",
+          "at": 4.12,
+          "look": 1
+        }
+      ],
+      "t_start": 423.95,
+      "t_end": 430.8
+    },
+    {
+      "id": "s091",
+      "strip_x": 15,
+      "vo": "Now scale it up.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "point_up"
+        }
+      ],
+      "hold": true,
+      "t_start": 430.8,
+      "t_end": 432.85
+    },
+    {
+      "id": "s092",
+      "strip_x": 15,
+      "vo": "One thousand dollars a month for roughly two hundred sixty million American adults comes to more than three trillion dollars a year.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "$1,000 x 12 x 260M",
+          "x": 1050,
+          "y": 760,
+          "at": 1.6,
+          "size": 58,
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "= $3.1T/yr",
+          "x": 1050,
+          "y": 860,
+          "at": 4.2,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 6.72,
+          "look": 1
+        }
+      ],
+      "t_start": 432.85,
+      "t_end": 442.1
+    },
+    {
+      "id": "s093",
+      "strip_x": 15,
+      "vo": "That's well over half of everything the federal government collected in twenty twenty-five.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "vs. $5.2T taken in",
+          "x": 1050,
+          "y": 960,
+          "at": 1.6,
+          "size": 56,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 442.1,
+      "t_end": 447.75
+    },
+    {
+      "id": "s094",
+      "strip_x": 16,
+      "vo": "Before anyone panics, here's what history says.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0,
+          "side": "b"
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "calendar",
+          "x": 300,
+          "y": 320,
+          "at": 0.2,
+          "scale": 1,
+          "text": "1900"
+        }
+      ],
+      "cues": [],
+      "transition_in": "ink_flood",
+      "t_start": 447.75,
+      "t_end": 451
+    },
+    {
+      "id": "s095",
+      "strip_x": 16,
+      "vo": "In nineteen hundred, about forty percent of American workers worked on farms.",
+      "elements": [
+        {
+          "type": "actor",
+          "who": "c0",
+          "x": 700,
+          "y": 900,
+          "look": {
+            "skin": "#F0C8A0",
+            "hair": "#9C3D2E",
+            "hairStyle": "cap",
+            "shirt": "#E3B341",
+            "pants": "#34495E"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.3,
+          "scale": 1.3,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "c1",
+          "x": 900,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#A44A3F",
+            "pants": "#2B2B2B"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.5,
+          "scale": 1.3,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "c3",
+          "x": 1100,
+          "y": 900,
+          "look": {
+            "skin": "#D4A27A",
+            "hair": "#6B6B6B",
+            "hairStyle": "short",
+            "shirt": "#5E8C61",
+            "pants": "#4A3B2F"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.7,
+          "scale": 1.3,
+          "face": 1
+        },
+        {
+          "type": "actor",
+          "who": "c2",
+          "x": 1300,
+          "y": 900,
+          "look": {
+            "skin": "#E8B98F",
+            "hair": "#C9A24B",
+            "hairStyle": "long",
+            "shirt": "#7A6FAE",
+            "pants": "#3B4A5A"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.9,
+          "scale": 1.3,
+          "face": 1
+        },
+        {
+          "type": "note",
+          "text": "farm work: 41%",
+          "x": 1000,
+          "y": 300,
+          "at": 2.2,
+          "size": 66,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 451,
+      "t_end": 456.25
+    },
+    {
+      "id": "s096",
+      "strip_x": 16,
+      "vo": "Machines took over most of that work.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "c0",
+          "at": 0,
+          "pose": "shrug"
+        },
+        {
+          "who": "c1",
+          "at": 0.5,
+          "pose": "shrug"
+        }
+      ],
+      "t_start": 456.25,
+      "t_end": 459.5
+    },
+    {
+      "id": "s097",
+      "strip_x": 16,
+      "vo": "Today, it's under two percent.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "now: < 2%",
+          "x": 1000,
+          "y": 400,
+          "at": 0.3,
+          "size": 66,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 459.5,
+      "t_end": 461.95
+    },
+    {
+      "id": "s098",
+      "strip_x": 16,
+      "vo": "But most of those people's grandchildren didn't end up unemployed.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "c2",
+          "at": 0,
+          "pose": "celebrate",
+          "mood": "happy"
+        },
+        {
+          "who": "c3",
+          "at": 0.4,
+          "pose": "celebrate",
+          "mood": "happy"
+        }
+      ],
+      "t_start": 461.95,
+      "t_end": 466.4
+    },
+    {
+      "id": "s099",
+      "strip_x": 16,
+      "vo": "They ended up in jobs nobody in nineteen hundred could have imagined.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "pilot, coder, nurse, YouTuber",
+          "x": 900,
+          "y": 960,
+          "at": 1.4,
+          "size": 56,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "t_start": 466.4,
+      "t_end": 471.65
+    },
+    {
+      "id": "s100",
+      "strip_x": 17,
+      "vo": "Goldman Sachs economists made the same point about A I.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "note",
+          "text": "Briggs & Kodnani, 2023",
+          "x": 300,
+          "y": 260,
+          "at": 0.3,
+          "size": 58
+        }
+      ],
+      "cues": [],
+      "counter": "80M",
+      "t_start": 471.65,
+      "t_end": 476.1
+    },
+    {
+      "id": "s101",
+      "strip_x": 17,
+      "vo": "They estimated about two thirds of U S jobs are exposed to some automation by A I,",
+      "elements": [
+        {
+          "type": "checkgrid",
+          "total": 30,
+          "filled": 20,
+          "cols": 10,
+          "x": 300,
+          "y": 340,
+          "at": 0.4,
+          "side": "b",
+          "scale": 0.9
+        }
+      ],
+      "cues": [],
+      "hold": true,
+      "t_start": 476.1,
+      "t_end": 483.35
+    },
+    {
+      "id": "s102",
+      "strip_x": 17,
+      "vo": "but that most of those jobs would only be partly automated, more likely changed than eliminated.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "partly, not fully",
+          "x": 1150,
+          "y": 380,
+          "at": 2,
+          "size": 62,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "hold": true,
+      "t_start": 483.35,
+      "t_end": 490.2
+    },
+    {
+      "id": "s103",
+      "strip_x": 17,
+      "vo": "And they found that more than eighty-five percent of employment growth over the past eighty years came from new kinds of jobs created by technology.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "tech-born jobs: 85%+",
+          "x": 1150,
+          "y": 520,
+          "at": 2.4,
+          "size": 72,
+          "side": "a",
+          "life": 1
+        },
+        {
+          "type": "note",
+          "text": "since the 1940s",
+          "x": 1150,
+          "y": 620,
+          "at": 4.4,
+          "size": 56,
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "hold": true,
+      "t_start": 490.2,
+      "t_end": 500.65
+    },
+    {
+      "id": "s104",
+      "strip_x": 17,
+      "vo": "The catch is the in-between.",
+      "elements": [
+        {
+          "type": "stamp",
+          "text": "GAP",
+          "x": 960,
+          "y": 820,
+          "at": 0.4,
+          "side": "b",
+          "rotate": -5
+        }
+      ],
+      "cues": [],
+      "t_start": 500.65,
+      "t_end": 503.1
+    },
+    {
+      "id": "s105",
+      "strip_x": 17,
+      "vo": "New jobs take years to appear, and the people who lose the old ones aren't always the people who get the new ones.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "retraining",
+          "x": 560,
+          "y": 860,
+          "at": 1.2,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [],
+      "hold": true,
+      "t_start": 503.1,
+      "t_end": 512.75
+    },
+    {
+      "id": "s106",
+      "strip_x": 18,
+      "vo": "So back to Marcus.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "prop",
+          "kind": "desk",
+          "x": 760,
+          "y": 900,
+          "at": 0.1,
+          "scale": 1.3
+        },
+        {
+          "type": "actor",
+          "who": "marcus",
+          "x": 500,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#4F7CAC",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0.2,
+          "scale": 1.6,
+          "face": 1
+        },
+        {
+          "type": "prop",
+          "kind": "server",
+          "x": 1350,
+          "y": 900,
+          "at": 0.4,
+          "scale": 1
+        }
+      ],
+      "cues": [],
+      "transition_in": "fold",
+      "counter": "?",
+      "t_start": 512.75,
+      "t_end": 514.8
+    },
+    {
+      "id": "s107",
+      "strip_x": 18,
+      "vo": "If A I takes half the jobs quickly, the country has a money problem before it has a jobs answer.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "money problem first",
+          "x": 1150,
+          "y": 300,
+          "at": 2.6,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "think",
+          "mood": "worried"
+        },
+        {
+          "who": "marcus",
+          "at": 5.52,
+          "look": 1
+        }
+      ],
+      "t_start": 514.8,
+      "t_end": 523.25
+    },
+    {
+      "id": "s108",
+      "strip_x": 18,
+      "vo": "Payroll taxes shrink.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "payroll tax: down",
+          "x": 1150,
+          "y": 400,
+          "at": 0.3,
+          "size": 58,
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        }
+      ],
+      "t_start": 523.25,
+      "t_end": 524.9
+    },
+    {
+      "id": "s109",
+      "strip_x": 18,
+      "vo": "Profits grow, but mostly for people who already own a lot.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "owners: up",
+          "x": 1150,
+          "y": 490,
+          "at": 0.3,
+          "size": 58,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 2.58,
+          "look": -1
+        }
+      ],
+      "t_start": 524.9,
+      "t_end": 529.75
+    },
+    {
+      "id": "s110",
+      "strip_x": 18,
+      "vo": "And the help Marcus might need costs more than the system is built to raise.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "slump",
+          "mood": "sad"
+        },
+        {
+          "who": "marcus",
+          "at": 3.23,
+          "look": -1
+        }
+      ],
+      "t_start": 529.75,
+      "t_end": 536.2
+    },
+    {
+      "id": "s111",
+      "strip_x": 18,
+      "vo": "If it happens slowly, history suggests Marcus, or his kids, find new work, and the tax system has time to catch up.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "slowly = time to adapt",
+          "x": 1150,
+          "y": 300,
+          "at": 3.2,
+          "size": 60,
+          "side": "a",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 1.4,
+          "pose": "relaxed",
+          "mood": "neutral"
+        },
+        {
+          "who": "marcus",
+          "at": 3.8,
+          "pose": "hands_hips",
+          "mood": "happy"
+        },
+        {
+          "who": "marcus",
+          "at": 6.53,
+          "look": -1
+        }
+      ],
+      "hold": true,
+      "t_start": 536.2,
+      "t_end": 545.45
+    },
+    {
+      "id": "s112",
+      "strip_x": 19,
+      "vo": "Either way, the question doesn't go away.",
+      "elements": [
+        {
+          "type": "prop",
+          "kind": "sheet",
+          "x": 960,
+          "y": 540,
+          "w": 1720,
+          "h": 880,
+          "rotate": -1,
+          "at": 0
+        },
+        {
+          "type": "prop",
+          "kind": "ground",
+          "x": 960,
+          "y": 900,
+          "w": 1640,
+          "at": 0.1
+        },
+        {
+          "type": "actor",
+          "who": "marcus",
+          "x": 760,
+          "y": 900,
+          "look": {
+            "skin": "#8D5A3B",
+            "hair": "#1B1410",
+            "hairStyle": "short",
+            "shirt": "#4F7CAC",
+            "pants": "#2F3B52"
+          },
+          "pose": "relaxed",
+          "mood": "neutral",
+          "at": 0,
+          "scale": 1.6,
+          "face": 1
+        },
+        {
+          "type": "prop",
+          "kind": "booklet",
+          "x": 1250,
+          "y": 470,
+          "at": 0.6,
+          "scale": 1,
+          "text": "PAY STUB"
+        }
+      ],
+      "cues": [],
+      "t_start": 545.45,
+      "t_end": 548.7
+    },
+    {
+      "id": "s113",
+      "strip_x": 19,
+      "vo": "Most of what the government spends has been paid for by people going to work.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "point",
+          "face": 1
+        },
+        {
+          "who": "marcus",
+          "at": 3.23,
+          "look": -1
+        }
+      ],
+      "t_start": 548.7,
+      "t_end": 555.15
+    },
+    {
+      "id": "s114",
+      "strip_x": 19,
+      "vo": "Marcus's paycheck was never just his pay.",
+      "elements": [],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "think"
+        }
+      ],
+      "hold": true,
+      "t_start": 555.15,
+      "t_end": 558.4
+    },
+    {
+      "id": "s115",
+      "strip_x": 19,
+      "vo": "It was a small piece of how the whole country paid its bills.",
+      "elements": [
+        {
+          "type": "note",
+          "text": "his share",
+          "x": 1250,
+          "y": 650,
+          "at": 1.2,
+          "size": 62,
+          "side": "b",
+          "life": 1
+        }
+      ],
+      "cues": [
+        {
+          "who": "marcus",
+          "at": 0,
+          "pose": "open_hands"
+        },
+        {
+          "who": "marcus",
+          "at": 3.43,
+          "look": 1
+        }
+      ],
+      "hold": true,
+      "camera": {
+        "zoom": 1.25,
+        "focus": [
+          1050,
+          540
+        ]
+      },
+      "t_start": 558.4,
+      "t_end": 564.05
+    }
+  ]
+}
