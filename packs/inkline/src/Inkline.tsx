@@ -224,6 +224,15 @@ const CornerTag: React.FC<{film: Film; frame: number; fps: number; which: 'count
             <path d="M-26,0 H26 M-26,20 H14" stroke={pal.ink} strokeWidth={3} strokeLinecap="round" opacity={0.5} />
           </g>
         )}
+        {icon === 'face' && (
+          <g transform="translate(100,92)">
+            <circle r={40} fill="#E8B98F" stroke={pal.ink} strokeWidth={4} />
+            <path d="M-38,-8 Q-34,-46 0,-46 Q34,-46 38,-8 Q20,-30 0,-30 Q-20,-30 -38,-8 Z" fill="#C9C4BA" stroke={pal.ink} strokeWidth={3} />
+            <circle cx={-13} cy={2} r={4} fill={pal.ink} />
+            <circle cx={13} cy={2} r={4} fill={pal.ink} />
+            <path d="M-12,18 Q0,26 12,18" fill="none" stroke={pal.ink} strokeWidth={3} strokeLinecap="round" />
+          </g>
+        )}
         {icon === 'note' && (
           <g transform="translate(100,92) rotate(-8)">
             <rect x={-56} y={-30} width={112} height={60} rx={4} fill="#9FB68A" stroke={pal.ink} strokeWidth={4} />

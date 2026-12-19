@@ -1,0 +1,3949 @@
+{
+ "format": "inkline",
+ "title": "Every Stock Market Crash From 1929 to 2020, Lived by One Woman",
+ "fps": 30,
+ "palette": {
+  "paper": "#F3EEE3",
+  "ink": "#1E1B18",
+  "a": "#2E6B3F",
+  "b": "#9C3D2E"
+ },
+ "spine": "none",
+ "voices": {
+  "narrator": "aura-2-zeus-en"
+ },
+ "vo_file": null,
+ "music_file": null,
+ "sfx": true,
+ "counter": {
+  "label": "the year",
+  "value": "2020",
+  "at": 0.4,
+  "icon": "calendar"
+ },
+ "counter2": {
+  "label": "Ruth's age",
+  "value": "100",
+  "icon": "face"
+ },
+ "sources": [
+  {
+   "outlet": "Wikipedia / Motley Fool / Benzinga",
+   "finding": "Dow 381.17 (Sep 3, 1929) to 41.22 (Jul 8, 1932), -89%; regained Nov 23, 1954; Black Tuesday -11.7%"
+  },
+  {
+   "outlet": "Benzinga",
+   "finding": "US unemployment 24.1% in 1932"
+  },
+  {
+   "outlet": "S&P data via Plus500 / financial history sources",
+   "finding": "1973-74: S&P 500 -48.2% (Jan 11, 1973 to Oct 3, 1974); CPI 11.03% in 1974; oil price quadrupled"
+  },
+  {
+   "outlet": "Federal Reserve History",
+   "finding": "Oct 19, 1987: Dow -22.6%, largest one-day decline; portfolio insurance; recovered by 1989"
+  },
+  {
+   "outlet": "Fortune / NPR / Kiplinger",
+   "finding": "Nasdaq 5,048.62 (Mar 10, 2000) to 1,114 (Oct 2002), -78%; regained Apr 23, 2015"
+  },
+  {
+   "outlet": "Atlanta Fed / Kiplinger / NPR / History.com",
+   "finding": "S&P 500 -56.8% (Oct 9, 2007 to Mar 9, 2009); Lehman Sep 15, 2008, $619B debts; unemployment 10% Oct 2009; record Mar 2013"
+  },
+  {
+   "outlet": "NPR / Fortune / Reuters",
+   "finding": "S&P 500 -34% Feb 19 to Mar 23, 2020 (33 days); record Aug 18, 2020; unemployment 14.7% April 2020"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s001",
+   "strip_x": 0,
+   "vo": "Every major stock market crash from nineteen twenty-nine to twenty twenty, seen through one life.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "ruthold",
+     "x": 960,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#E4E0D8",
+      "hairStyle": "bun",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "relaxed",
+     "mood": "happy",
+     "at": 0.4,
+     "scale": 1.6,
+     "face": 1
+    },
+    {
+     "type": "note",
+     "text": "1929 to 2020",
+     "x": 960,
+     "y": 280,
+     "at": 1.6,
+     "size": 76,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 4.03,
+     "look": 1
+    }
+   ],
+   "transition_in": "none",
+   "t_start": 0,
+   "t_end": 6.45
+  },
+  {
+   "id": "s002",
+   "strip_x": 0,
+   "vo": "Meet Ruth.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "wave",
+     "mood": "happy"
+    }
+   ],
+   "t_start": 6.45,
+   "t_end": 8.05
+  },
+  {
+   "id": "s003",
+   "strip_x": 0,
+   "vo": "She's made up, but every crash she lives through is real.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "pretend person, real history",
+     "x": 960,
+     "y": 380,
+     "at": 1,
+     "size": 58,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "explain"
+    },
+    {
+     "who": "ruthold",
+     "at": 2.93,
+     "look": 1
+    }
+   ],
+   "t_start": 8.05,
+   "t_end": 12.9
+  },
+  {
+   "id": "s004",
+   "strip_x": 0,
+   "vo": "She's born in the spring of nineteen twenty, which means she'll be around for all of them.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "6 crashes",
+     "x": 1350,
+     "y": 600,
+     "at": 2.2,
+     "size": 66,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "point_up"
+    },
+    {
+     "who": "ruthold",
+     "at": 1.1,
+     "look": -1
+    },
+    {
+     "who": "ruthold",
+     "at": 4.72,
+     "look": 1
+    }
+   ],
+   "t_start": 12.9,
+   "t_end": 20.15
+  },
+  {
+   "id": "s005",
+   "strip_x": 0,
+   "vo": "Keep an eye on the corner: the year, and Ruth's age.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "point",
+     "face": 1
+    },
+    {
+     "who": "ruthold",
+     "at": 2.43,
+     "look": -1
+    }
+   ],
+   "counter2": "100",
+   "t_start": 20.15,
+   "t_end": 25
+  },
+  {
+   "id": "s006",
+   "strip_x": 1,
+   "vo": "It's October nineteen twenty-nine, in Pittsburgh. Ruth is nine.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "prop",
+     "kind": "building",
+     "x": 1450,
+     "y": 900,
+     "at": 0.2,
+     "scale": 0.85
+    },
+    {
+     "type": "note",
+     "text": "BANK",
+     "x": 1400,
+     "y": 470,
+     "at": 0.6,
+     "size": 60,
+     "life": 1
+    },
+    {
+     "type": "actor",
+     "who": "father",
+     "x": 700,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#3A2A1E",
+      "hairStyle": "cap",
+      "shirt": "#5F6B3A",
+      "pants": "#3B4A5A"
+     },
+     "pose": "relaxed",
+     "mood": "happy",
+     "at": 0.3,
+     "scale": 1.55,
+     "face": 1
+    },
+    {
+     "type": "actor",
+     "who": "ruthkid",
+     "x": 960,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#8A5A2B",
+      "hairStyle": "long",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "relaxed",
+     "mood": "happy",
+     "at": 0.5,
+     "scale": 1,
+     "face": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "father",
+     "at": 2.32,
+     "look": 1
+    }
+   ],
+   "transition_in": "ink_flood",
+   "counter": "1929",
+   "counter2": "9",
+   "t_start": 25,
+   "t_end": 29.05
+  },
+  {
+   "id": "s007",
+   "strip_x": 1,
+   "vo": "Her father keeps the family savings at the bank on the corner, plus a little in stocks, which everyone seems to be buying.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "cash",
+     "x": 400,
+     "y": 900,
+     "at": 1.2,
+     "scale": 1,
+     "h": 120,
+     "w": 180
+    },
+    {
+     "type": "note",
+     "text": "stock fever",
+     "x": 420,
+     "y": 500,
+     "at": 3.6,
+     "size": 58,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "father",
+     "at": 0.4,
+     "pose": "point",
+     "face": 1
+    },
+    {
+     "who": "father",
+     "at": 6.62,
+     "look": -1
+    }
+   ],
+   "t_start": 29.05,
+   "t_end": 38.7
+  },
+  {
+   "id": "s008",
+   "strip_x": 1,
+   "vo": "The market has been climbing for nine years.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "father",
+     "at": 0,
+     "pose": "celebrate",
+     "mood": "happy"
+    }
+   ],
+   "t_start": 38.7,
+   "t_end": 42.35
+  },
+  {
+   "id": "s009",
+   "strip_x": 1,
+   "vo": "On September third, the Dow Jones Industrial Average closed at a record: three hundred eighty-one.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "381.17",
+     "x": 700,
+     "y": 300,
+     "at": 1.6,
+     "size": 80,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthkid",
+     "at": 0.6,
+     "pose": "celebrate"
+    },
+    {
+     "who": "father",
+     "at": 4.03,
+     "look": 1
+    }
+   ],
+   "t_start": 42.35,
+   "t_end": 48.8
+  },
+  {
+   "id": "s010",
+   "strip_x": 1,
+   "vo": "Then, on Monday, October twenty-eighth, it fell almost thirteen percent in a day.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "-13%",
+     "x": 1150,
+     "y": 640,
+     "at": 1.6,
+     "side": "b",
+     "rotate": -7
+    }
+   ],
+   "cues": [
+    {
+     "who": "father",
+     "at": 0.4,
+     "pose": "head_hands",
+     "mood": "worried"
+    }
+   ],
+   "t_start": 48.8,
+   "t_end": 54.45
+  },
+  {
+   "id": "s011",
+   "strip_x": 1,
+   "vo": "On Tuesday it fell almost twelve percent more.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "-11.7%",
+     "x": 400,
+     "y": 640,
+     "at": 0.6,
+     "size": 70,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthkid",
+     "at": 0,
+     "mood": "worried"
+    }
+   ],
+   "t_start": 54.45,
+   "t_end": 58.1
+  },
+  {
+   "id": "s012",
+   "strip_x": 1,
+   "vo": "People called it Black Tuesday.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "father",
+     "at": 0,
+     "pose": "slump",
+     "mood": "sad"
+    }
+   ],
+   "t_start": 58.1,
+   "t_end": 60.55
+  },
+  {
+   "id": "s013",
+   "strip_x": 1,
+   "vo": "Part of what made it so brutal was borrowing.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "margin",
+     "x": 400,
+     "y": 330,
+     "at": 0.6,
+     "size": 70,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "father",
+     "at": 0,
+     "pose": "think"
+    }
+   ],
+   "t_start": 60.55,
+   "t_end": 64.6
+  },
+  {
+   "id": "s014",
+   "strip_x": 1,
+   "vo": "Many people had bought stocks on margin, putting down as little as ten percent and borrowing the rest from their broker.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "$10 yours + $90 borrowed",
+     "x": 420,
+     "y": 440,
+     "at": 2.6,
+     "size": 56,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "father",
+     "at": 0,
+     "pose": "explain"
+    },
+    {
+     "who": "father",
+     "at": 5.72,
+     "look": 1
+    }
+   ],
+   "t_start": 64.6,
+   "t_end": 73.45
+  },
+  {
+   "id": "s015",
+   "strip_x": 1,
+   "vo": "When prices fell, brokers demanded more cash, and anyone who couldn't pay was sold out, which pushed prices down even further.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "forced selling",
+     "x": 420,
+     "y": 540,
+     "at": 3,
+     "size": 58,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "father",
+     "at": 2,
+     "pose": "head_hands",
+     "mood": "worried"
+    },
+    {
+     "who": "father",
+     "at": 5.92,
+     "look": 1
+    }
+   ],
+   "t_start": 73.45,
+   "t_end": 82.3
+  },
+  {
+   "id": "s016",
+   "strip_x": 2,
+   "vo": "But that was only the start.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "b"
+    },
+    {
+     "type": "linechart",
+     "points": [
+      {
+       "v": 381,
+       "label": "Sep 1929"
+      },
+      {
+       "v": 230
+      },
+      {
+       "v": 199
+      },
+      {
+       "v": 294
+      },
+      {
+       "v": 160
+      },
+      {
+       "v": 100
+      },
+      {
+       "v": 41,
+       "label": "Jul 1932",
+       "tag": "41"
+      }
+     ],
+     "x": 420,
+     "y": 300,
+     "w": 1000,
+     "h": 420,
+     "at": 0.3,
+     "side": "b",
+     "draw": 110,
+     "title": "the Dow, 1929 to 1932",
+     "min": 0,
+     "max": 427
+    }
+   ],
+   "cues": [],
+   "t_start": 82.3,
+   "t_end": 85.15
+  },
+  {
+   "id": "s017",
+   "strip_x": 2,
+   "vo": "Stocks kept sliding, with false recoveries along the way, for almost three years.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "nearly 3 years",
+     "x": 1100,
+     "y": 860,
+     "at": 2.4,
+     "size": 56,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 85.15,
+   "t_end": 90.8
+  },
+  {
+   "id": "s018",
+   "strip_x": 2,
+   "vo": "By July nineteen thirty-two, the Dow had lost about eighty-nine percent.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "-89%",
+     "x": 1250,
+     "y": 560,
+     "at": 1.4,
+     "size": 110,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 90.8,
+   "t_end": 95.65
+  },
+  {
+   "id": "s019",
+   "strip_x": 2,
+   "vo": "A hundred dollars in those stocks was worth about eleven.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "$100 -> $11",
+     "x": 600,
+     "y": 960,
+     "at": 0.8,
+     "size": 62,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "hold": true,
+   "t_start": 95.65,
+   "t_end": 100.1
+  },
+  {
+   "id": "s020",
+   "strip_x": 3,
+   "vo": "And the bank on the corner?",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "prop",
+     "kind": "building",
+     "x": 1250,
+     "y": 900,
+     "at": 0.1,
+     "scale": 0.85
+    },
+    {
+     "type": "actor",
+     "who": "father",
+     "x": 560,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#3A2A1E",
+      "hairStyle": "cap",
+      "shirt": "#5F6B3A",
+      "pants": "#3B4A5A"
+     },
+     "pose": "think",
+     "mood": "worried",
+     "at": 0,
+     "scale": 1.55,
+     "face": 1
+    },
+    {
+     "type": "actor",
+     "who": "ruthkid",
+     "x": 800,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#8A5A2B",
+      "hairStyle": "long",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "relaxed",
+     "mood": "worried",
+     "at": 0,
+     "scale": 1,
+     "face": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 100.1,
+   "t_end": 102.95
+  },
+  {
+   "id": "s021",
+   "strip_x": 3,
+   "vo": "Thousands of banks failed in the early nineteen thirties, and when a bank failed, savers could lose everything they had in it.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "CLOSED",
+     "x": 1250,
+     "y": 560,
+     "at": 1.8,
+     "side": "b",
+     "rotate": -8,
+     "life": 2
+    }
+   ],
+   "cues": [
+    {
+     "who": "father",
+     "at": 2.6,
+     "pose": "head_hands",
+     "mood": "sad"
+    },
+    {
+     "who": "father",
+     "at": 5.92,
+     "look": 1
+    }
+   ],
+   "t_start": 102.95,
+   "t_end": 112.2
+  },
+  {
+   "id": "s022",
+   "strip_x": 3,
+   "vo": "Ruth's father lost the family's savings.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "father",
+     "at": 0,
+     "pose": "slump",
+     "mood": "sad"
+    },
+    {
+     "who": "ruthkid",
+     "at": 0.6,
+     "mood": "sad"
+    }
+   ],
+   "t_start": 112.2,
+   "t_end": 115.05
+  },
+  {
+   "id": "s023",
+   "strip_x": 3,
+   "vo": "By nineteen thirty-two, about one in four American workers had no job.",
+   "elements": [
+    {
+     "type": "checkgrid",
+     "total": 20,
+     "filled": 5,
+     "cols": 10,
+     "x": 300,
+     "y": 260,
+     "at": 0.4,
+     "side": "b",
+     "scale": 0.9
+    }
+   ],
+   "cues": [
+    {
+     "who": "father",
+     "at": 2.83,
+     "look": -1
+    }
+   ],
+   "counter": "1932",
+   "counter2": "12",
+   "t_start": 115.05,
+   "t_end": 120.3
+  },
+  {
+   "id": "s024",
+   "strip_x": 3,
+   "vo": "In nineteen thirty-three, Congress created federal deposit insurance, so a bank failure couldn't wipe out ordinary savings again.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "FDIC",
+     "x": 1250,
+     "y": 380,
+     "at": 3,
+     "side": "a",
+     "rotate": -5,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "father",
+     "at": 1.2,
+     "pose": "relaxed",
+     "mood": "neutral"
+    },
+    {
+     "who": "father",
+     "at": 5.32,
+     "look": 1
+    }
+   ],
+   "counter": "1933",
+   "counter2": "13",
+   "t_start": 120.3,
+   "t_end": 127.95
+  },
+  {
+   "id": "s025",
+   "strip_x": 3,
+   "vo": "And the Dow didn't get back to its nineteen twenty-nine high until November nineteen fifty-four.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "Nov. 1954",
+     "x": 560,
+     "y": 300,
+     "at": 2.6,
+     "size": 72,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "counter": "1954",
+   "counter2": "34",
+   "t_start": 127.95,
+   "t_end": 134.4
+  },
+  {
+   "id": "s026",
+   "strip_x": 3,
+   "vo": "Twenty-five years.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "25 YRS",
+     "x": 1180,
+     "y": 330,
+     "at": 0.3,
+     "side": "b",
+     "rotate": -6,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "hold": true,
+   "t_start": 134.4,
+   "t_end": 136
+  },
+  {
+   "id": "s027",
+   "strip_x": 3,
+   "vo": "Ruth grew up with one rule from her father: never trust the stock market.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "lesson learned",
+     "x": 900,
+     "y": 420,
+     "at": 1.6,
+     "size": 64,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "father",
+     "at": 0,
+     "pose": "point_up",
+     "mood": "neutral"
+    },
+    {
+     "who": "father",
+     "at": 3.83,
+     "look": 1
+    }
+   ],
+   "t_start": 136,
+   "t_end": 142.05
+  },
+  {
+   "id": "s028",
+   "strip_x": 4,
+   "vo": "Jump ahead to January nineteen seventy-three. Ruth is fifty-two.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "ruth",
+     "x": 640,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#8A5A2B",
+      "hairStyle": "bun",
+      "shirt": "#3E7C7B",
+      "pants": "#2F3B52"
+     },
+     "pose": "relaxed",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.6,
+     "face": 1
+    },
+    {
+     "type": "prop",
+     "kind": "desk",
+     "x": 1150,
+     "y": 900,
+     "at": 0.3,
+     "scale": 1.1
+    }
+   ],
+   "cues": [],
+   "transition_in": "fold",
+   "counter": "1973",
+   "counter2": "52",
+   "t_start": 142.05,
+   "t_end": 146.1
+  },
+  {
+   "id": "s029",
+   "strip_x": 4,
+   "vo": "She's a school secretary, and despite her father's rule, she puts a little into a stock fund every month.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "coin",
+     "x": 1300,
+     "y": 560,
+     "at": 2.4,
+     "scale": 0.8
+    },
+    {
+     "type": "note",
+     "text": "$25/mo",
+     "x": 1150,
+     "y": 360,
+     "at": 3.4,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruth",
+     "at": 0,
+     "pose": "explain"
+    },
+    {
+     "who": "ruth",
+     "at": 5.73,
+     "look": -1
+    }
+   ],
+   "t_start": 146.1,
+   "t_end": 154.15
+  },
+  {
+   "id": "s030",
+   "strip_x": 4,
+   "vo": "That month, the S and P five hundred hit a new record.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "all-time high",
+     "x": 1150,
+     "y": 460,
+     "at": 0.8,
+     "size": 60,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruth",
+     "at": 0,
+     "pose": "hands_hips",
+     "mood": "happy"
+    },
+    {
+     "who": "ruth",
+     "at": 3.02,
+     "look": 1
+    }
+   ],
+   "t_start": 154.15,
+   "t_end": 159.4
+  },
+  {
+   "id": "s031",
+   "strip_x": 5,
+   "vo": "Then came the oil shock.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "b"
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "prop",
+     "kind": "pump",
+     "x": 560,
+     "y": 900,
+     "at": 0.2,
+     "scale": 1
+    },
+    {
+     "type": "prop",
+     "kind": "pump",
+     "x": 860,
+     "y": 900,
+     "at": 0.5,
+     "scale": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 159.4,
+   "t_end": 161.85
+  },
+  {
+   "id": "s032",
+   "strip_x": 5,
+   "vo": "In October nineteen seventy-three, Arab oil producers cut off oil to the United States, and by early nineteen seventy-four the price of oil had roughly quadrupled.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "barrel price x4",
+     "x": 1250,
+     "y": 330,
+     "at": 3.8,
+     "size": 96,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "counter": "1974",
+   "counter2": "53",
+   "t_start": 161.85,
+   "t_end": 172.7,
+   "hold": true
+  },
+  {
+   "id": "s033",
+   "strip_x": 5,
+   "vo": "Gas stations ran dry, and lines stretched around the block.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "NO GAS TODAY",
+     "x": 700,
+     "y": 460,
+     "at": 0.6,
+     "size": 58,
+     "side": "b",
+     "life": 1
+    },
+    {
+     "type": "actor",
+     "who": "c0",
+     "x": 1200,
+     "y": 900,
+     "look": {
+      "skin": "#F0C8A0",
+      "hair": "#9C3D2E",
+      "hairStyle": "cap",
+      "shirt": "#E3B341",
+      "pants": "#34495E"
+     },
+     "pose": "arms_crossed",
+     "mood": "angry",
+     "at": 0.8,
+     "scale": 1.2,
+     "face": 1
+    },
+    {
+     "type": "actor",
+     "who": "c1",
+     "x": 1400,
+     "y": 900,
+     "look": {
+      "skin": "#8D5A3B",
+      "hair": "#1B1410",
+      "hairStyle": "short",
+      "shirt": "#A44A3F",
+      "pants": "#2B2B2B"
+     },
+     "pose": "arms_crossed",
+     "mood": "worried",
+     "at": 1.1,
+     "scale": 1.2,
+     "face": 1
+    },
+    {
+     "type": "actor",
+     "who": "c2",
+     "x": 1600,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#C9A24B",
+      "hairStyle": "long",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "arms_crossed",
+     "mood": "worried",
+     "at": 1.4,
+     "scale": 1.2,
+     "face": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 172.7,
+   "t_end": 177.15
+  },
+  {
+   "id": "s034",
+   "strip_x": 5,
+   "vo": "Some states even rationed gas by license plate, with odd-numbered plates filling up on odd days.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "gas by the calendar",
+     "x": 700,
+     "y": 560,
+     "at": 2.6,
+     "size": 58,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "c1",
+     "at": 0.4,
+     "pose": "shrug"
+    }
+   ],
+   "t_start": 177.15,
+   "t_end": 184
+  },
+  {
+   "id": "s035",
+   "strip_x": 5,
+   "vo": "Inflation hit about eleven percent in nineteen seventy-four.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "prices +11%",
+     "x": 700,
+     "y": 330,
+     "at": 0.6,
+     "size": 66,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 184,
+   "t_end": 187.65
+  },
+  {
+   "id": "s036",
+   "strip_x": 6,
+   "vo": "Stocks fell for almost two years.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "b"
+    },
+    {
+     "type": "linechart",
+     "points": [
+      {
+       "v": 120,
+       "label": "Jan 1973"
+      },
+      {
+       "v": 110
+      },
+      {
+       "v": 104
+      },
+      {
+       "v": 96
+      },
+      {
+       "v": 90
+      },
+      {
+       "v": 80
+      },
+      {
+       "v": 70
+      },
+      {
+       "v": 62,
+       "label": "Oct 1974",
+       "tag": "62"
+      }
+     ],
+     "x": 420,
+     "y": 300,
+     "w": 1000,
+     "h": 420,
+     "at": 0.3,
+     "side": "b",
+     "draw": 80,
+     "title": "S&P 500, 1973 to 1974",
+     "min": 0,
+     "max": 134
+    }
+   ],
+   "cues": [],
+   "t_start": 187.65,
+   "t_end": 190.5
+  },
+  {
+   "id": "s037",
+   "strip_x": 6,
+   "vo": "By October nineteen seventy-four, the S and P five hundred was down forty-eight percent.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "-48%",
+     "x": 1250,
+     "y": 520,
+     "at": 1.6,
+     "size": 110,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 190.5,
+   "t_end": 196.55
+  },
+  {
+   "id": "s038",
+   "strip_x": 6,
+   "vo": "This crash was slow, with no single terrible day, just month after month of losses.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "slow bleed",
+     "x": 600,
+     "y": 960,
+     "at": 2,
+     "size": 56,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "hold": true,
+   "t_start": 196.55,
+   "t_end": 203
+  },
+  {
+   "id": "s039",
+   "strip_x": 6,
+   "vo": "And with prices rising so fast, whatever money people had left bought less and less.",
+   "elements": [],
+   "cues": [],
+   "t_start": 203,
+   "t_end": 209.45,
+   "hold": true
+  },
+  {
+   "id": "s040",
+   "strip_x": 6,
+   "vo": "The S and P took about seven and a half years to climb back to its old high.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "1973 -> 1980",
+     "x": 1150,
+     "y": 880,
+     "at": 2.2,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 209.45,
+   "t_end": 217.1
+  },
+  {
+   "id": "s041",
+   "strip_x": 6,
+   "vo": "Adjusted for inflation, the Dow took about twenty years.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "real terms: ~20 yrs",
+     "x": 1150,
+     "y": 960,
+     "at": 1.2,
+     "size": 56,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "hold": true,
+   "t_start": 217.1,
+   "t_end": 221.15
+  },
+  {
+   "id": "s042",
+   "strip_x": 7,
+   "vo": "Ruth kept putting in her little bit each month, buying at prices she didn't know were low.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "ruth",
+     "x": 640,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#8A5A2B",
+      "hairStyle": "bun",
+      "shirt": "#3E7C7B",
+      "pants": "#2F3B52"
+     },
+     "pose": "hands_hips",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.6,
+     "face": 1
+    },
+    {
+     "type": "prop",
+     "kind": "coin",
+     "x": 1050,
+     "y": 520,
+     "at": 1,
+     "scale": 0.7
+    },
+    {
+     "type": "prop",
+     "kind": "coin",
+     "x": 1200,
+     "y": 600,
+     "at": 2,
+     "scale": 0.7
+    },
+    {
+     "type": "prop",
+     "kind": "coin",
+     "x": 1350,
+     "y": 520,
+     "at": 3,
+     "scale": 0.7
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruth",
+     "at": 0.4,
+     "pose": "point",
+     "face": 1
+    }
+   ],
+   "t_start": 221.15,
+   "t_end": 228.4
+  },
+  {
+   "id": "s043",
+   "strip_x": 7,
+   "vo": "It didn't feel smart.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "ruth",
+     "at": 0,
+     "pose": "shrug",
+     "mood": "worried"
+    }
+   ],
+   "t_start": 228.4,
+   "t_end": 230.45
+  },
+  {
+   "id": "s044",
+   "strip_x": 7,
+   "vo": "It just felt like a habit.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "ruth",
+     "at": 0,
+     "pose": "relaxed",
+     "mood": "neutral"
+    }
+   ],
+   "t_start": 230.45,
+   "t_end": 233.3
+  },
+  {
+   "id": "s045",
+   "strip_x": 8,
+   "vo": "October nineteenth, nineteen eighty-seven. Ruth is sixty-seven and newly retired.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "ruthgray",
+     "x": 560,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#B9B2A3",
+      "hairStyle": "bun",
+      "shirt": "#3E7C7B",
+      "pants": "#2F3B52"
+     },
+     "pose": "relaxed",
+     "mood": "happy",
+     "at": 0,
+     "scale": 1.6,
+     "face": 1
+    }
+   ],
+   "cues": [],
+   "transition_in": "ink_flood",
+   "counter": "1987",
+   "counter2": "67",
+   "t_start": 233.3,
+   "t_end": 237.75
+  },
+  {
+   "id": "s046",
+   "strip_x": 8,
+   "vo": "Most of her savings are in stocks, which have more than tripled in five years.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "cash",
+     "x": 1500,
+     "y": 900,
+     "at": 0.4,
+     "scale": 1,
+     "h": 360,
+     "w": 220
+    },
+    {
+     "type": "note",
+     "text": "x3 in 5 yrs",
+     "x": 1050,
+     "y": 430,
+     "at": 2,
+     "size": 62,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthgray",
+     "at": 0,
+     "pose": "point",
+     "face": 1
+    },
+    {
+     "who": "ruthgray",
+     "at": 4.22,
+     "look": -1
+    }
+   ],
+   "t_start": 237.75,
+   "t_end": 244.2
+  },
+  {
+   "id": "s047",
+   "strip_x": 8,
+   "vo": "That Monday, the Dow fell twenty-two point six percent in a single day.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "-22.6%",
+     "x": 1050,
+     "y": 330,
+     "at": 2.4,
+     "side": "b",
+     "rotate": -7
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthgray",
+     "at": 1,
+     "pose": "head_hands",
+     "mood": "surprised"
+    }
+   ],
+   "t_start": 244.2,
+   "t_end": 249.85
+  },
+  {
+   "id": "s048",
+   "strip_x": 8,
+   "vo": "It's still the biggest one-day percentage drop in the Dow's history, bigger than any day in nineteen twenty-nine.",
+   "elements": [
+    {
+     "type": "bars",
+     "rows": [
+      {
+       "label": "Oct 19, 1987",
+       "value": 22.6,
+       "display": "-22.6%",
+       "side": "b"
+      },
+      {
+       "label": "Oct 28, 1929",
+       "value": 12.8,
+       "display": "-12.8%",
+       "side": null
+      }
+     ],
+     "x": 920,
+     "y": 560,
+     "at": 1.4,
+     "width": 340,
+     "scale": 0.8,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthgray",
+     "at": 4.52,
+     "look": -1
+    }
+   ],
+   "t_start": 249.85,
+   "t_end": 257.5
+  },
+  {
+   "id": "s049",
+   "strip_x": 8,
+   "vo": "Part of the blame went to computer-driven selling called portfolio insurance.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "sell programs",
+     "x": 1000,
+     "y": 560,
+     "at": 1.6,
+     "size": 60,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthgray",
+     "at": 0,
+     "pose": "think"
+    }
+   ],
+   "t_start": 257.5,
+   "t_end": 262.35
+  },
+  {
+   "id": "s050",
+   "strip_x": 8,
+   "vo": "As prices fell, the programs sold more, which pushed prices down further.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "sell -> fall -> sell",
+     "x": 1000,
+     "y": 660,
+     "at": 1,
+     "size": 58,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 262.35,
+   "t_end": 267.6
+  },
+  {
+   "id": "s051",
+   "strip_x": 9,
+   "vo": "Ruth's neighbor sold everything that week.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "neighbor",
+     "x": 1350,
+     "y": 900,
+     "look": {
+      "skin": "#D4A27A",
+      "hair": "#6B6B6B",
+      "hairStyle": "bald",
+      "shirt": "#34495E",
+      "pants": "#2B2B2B"
+     },
+     "pose": "phone",
+     "mood": "worried",
+     "at": 0,
+     "scale": 1.5,
+     "face": -1,
+     "holding": "phone"
+    },
+    {
+     "type": "actor",
+     "who": "ruthgray",
+     "x": 560,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#B9B2A3",
+      "hairStyle": "bun",
+      "shirt": "#3E7C7B",
+      "pants": "#2F3B52"
+     },
+     "pose": "relaxed",
+     "mood": "worried",
+     "at": 0,
+     "scale": 1.5,
+     "face": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 267.6,
+   "t_end": 270.45
+  },
+  {
+   "id": "s052",
+   "strip_x": 9,
+   "vo": "Ruth didn't, mostly because she was too stunned to call her broker.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "ruthgray",
+     "at": 0,
+     "pose": "head_hands",
+     "mood": "surprised"
+    },
+    {
+     "who": "neighbor",
+     "at": 2.62,
+     "look": -1
+    }
+   ],
+   "t_start": 270.45,
+   "t_end": 275.7
+  },
+  {
+   "id": "s053",
+   "strip_x": 9,
+   "vo": "This time, the Federal Reserve stepped in quickly, and by nineteen eighty-nine the market had recovered.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "back by 1989",
+     "x": 960,
+     "y": 330,
+     "at": 2.8,
+     "size": 66,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthgray",
+     "at": 1.6,
+     "pose": "relaxed",
+     "mood": "happy"
+    }
+   ],
+   "counter": "1989",
+   "counter2": "69",
+   "t_start": 275.7,
+   "t_end": 282.55
+  },
+  {
+   "id": "s054",
+   "strip_x": 9,
+   "vo": "Her neighbor, who sold near the bottom, missed the comeback.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "neighbor",
+     "at": 0,
+     "pose": "slump",
+     "mood": "sad"
+    },
+    {
+     "who": "neighbor",
+     "at": 2.23,
+     "look": -1
+    }
+   ],
+   "t_start": 282.55,
+   "t_end": 287
+  },
+  {
+   "id": "s055",
+   "strip_x": 9,
+   "vo": "Afterward, exchanges added circuit breakers, automatic pauses in trading when prices fall too fast.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "PAUSE",
+     "x": 960,
+     "y": 520,
+     "at": 2.4,
+     "side": "a",
+     "rotate": -4
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthgray",
+     "at": 0,
+     "pose": "explain"
+    }
+   ],
+   "t_start": 287,
+   "t_end": 293.05
+  },
+  {
+   "id": "s056",
+   "strip_x": 10,
+   "vo": "March tenth, two thousand. Ruth is seventy-nine.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "ruthold",
+     "x": 1450,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#E4E0D8",
+      "hairStyle": "bun",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "relaxed",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.5,
+     "face": -1
+    },
+    {
+     "type": "actor",
+     "who": "danny",
+     "x": 600,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#3A2A1E",
+      "hairStyle": "short",
+      "shirt": "#D9672B",
+      "pants": "#2F3B52"
+     },
+     "pose": "phone",
+     "mood": "happy",
+     "at": 0.4,
+     "scale": 1.6,
+     "face": 1,
+     "holding": "phone"
+    }
+   ],
+   "cues": [],
+   "transition_in": "fold",
+   "counter": "2000",
+   "counter2": "79",
+   "t_start": 293.05,
+   "t_end": 296.3
+  },
+  {
+   "id": "s057",
+   "strip_x": 10,
+   "vo": "Her grandson Danny is twenty-six, and he's sure the internet has changed everything.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "danny",
+     "at": 0,
+     "pose": "celebrate",
+     "mood": "happy"
+    },
+    {
+     "who": "ruthold",
+     "at": 2.83,
+     "look": -1
+    }
+   ],
+   "t_start": 296.3,
+   "t_end": 301.95
+  },
+  {
+   "id": "s058",
+   "strip_x": 10,
+   "vo": "He's put his savings into tech stocks.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "phone",
+     "x": 980,
+     "y": 470,
+     "at": 0.4,
+     "scale": 1.3,
+     "text": "TECH"
+    }
+   ],
+   "cues": [
+    {
+     "who": "danny",
+     "at": 0,
+     "pose": "point",
+     "face": 1
+    }
+   ],
+   "t_start": 301.95,
+   "t_end": 305.2
+  },
+  {
+   "id": "s059",
+   "strip_x": 10,
+   "vo": "The Nasdaq, full of tech companies, had risen about eight hundred percent in five years,",
+   "elements": [
+    {
+     "type": "note",
+     "text": "+800%",
+     "x": 980,
+     "y": 280,
+     "at": 1.2,
+     "size": 90,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 3.83,
+     "look": -1
+    }
+   ],
+   "t_start": 305.2,
+   "t_end": 311.65
+  },
+  {
+   "id": "s060",
+   "strip_x": 10,
+   "vo": "and many of those companies had never made a profit.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "earnings: none",
+     "x": 980,
+     "y": 760,
+     "at": 0.8,
+     "size": 60,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "arms_crossed",
+     "mood": "worried"
+    }
+   ],
+   "t_start": 311.65,
+   "t_end": 316.1
+  },
+  {
+   "id": "s061",
+   "strip_x": 10,
+   "vo": "That day, the Nasdaq closed at a record, just over five thousand.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "5,048",
+     "x": 980,
+     "y": 280,
+     "at": 0.8,
+     "size": 72,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "danny",
+     "at": 0,
+     "pose": "celebrate"
+    },
+    {
+     "who": "ruthold",
+     "at": 3.02,
+     "look": 1
+    }
+   ],
+   "t_start": 316.1,
+   "t_end": 321.35
+  },
+  {
+   "id": "s062",
+   "strip_x": 11,
+   "vo": "Then the bubble burst.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "b"
+    },
+    {
+     "type": "linechart",
+     "points": [
+      {
+       "v": 5048,
+       "label": "Mar 2000"
+      },
+      {
+       "v": 3800
+      },
+      {
+       "v": 2470
+      },
+      {
+       "v": 2000
+      },
+      {
+       "v": 1500
+      },
+      {
+       "v": 1114,
+       "label": "Oct 2002",
+       "tag": "1,114"
+      }
+     ],
+     "x": 420,
+     "y": 300,
+     "w": 1000,
+     "h": 420,
+     "at": 0.3,
+     "side": "b",
+     "draw": 70,
+     "title": "Nasdaq, 2000 to 2002",
+     "min": 0,
+     "max": 5654
+    }
+   ],
+   "cues": [],
+   "counter": "2002",
+   "counter2": "82",
+   "t_start": 321.35,
+   "t_end": 323.4
+  },
+  {
+   "id": "s063",
+   "strip_x": 11,
+   "vo": "Over the next two and a half years, the Nasdaq fell seventy-eight percent.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "-78%",
+     "x": 1250,
+     "y": 520,
+     "at": 1.6,
+     "size": 110,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 323.4,
+   "t_end": 329.05
+  },
+  {
+   "id": "s064",
+   "strip_x": 11,
+   "vo": "Companies like Pets dot com went from Super Bowl ads to gone.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "pets.com: closed",
+     "x": 640,
+     "y": 960,
+     "at": 1.4,
+     "size": 58,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 329.05,
+   "t_end": 334.3
+  },
+  {
+   "id": "s065",
+   "strip_x": 11,
+   "vo": "Danny's account fell from forty thousand dollars to about nine.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "$40,000 -> $9,000",
+     "x": 640,
+     "y": 880,
+     "at": 0.8,
+     "size": 60,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "hold": true,
+   "t_start": 334.3,
+   "t_end": 338.75
+  },
+  {
+   "id": "s066",
+   "strip_x": 11,
+   "vo": "The broader S and P five hundred fell about half, which hurt Ruth too, but less.",
+   "elements": [],
+   "cues": [],
+   "t_start": 338.75,
+   "t_end": 345.6,
+   "hold": true
+  },
+  {
+   "id": "s067",
+   "strip_x": 11,
+   "vo": "The Nasdaq didn't get back to its peak until April twenty fifteen.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "Apr. 2015",
+     "x": 1150,
+     "y": 880,
+     "at": 1.4,
+     "size": 62,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 345.6,
+   "t_end": 350.85
+  },
+  {
+   "id": "s068",
+   "strip_x": 11,
+   "vo": "Fifteen years.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "15 YRS",
+     "x": 1100,
+     "y": 870,
+     "at": 0.3,
+     "side": "b",
+     "rotate": -6
+    }
+   ],
+   "cues": [],
+   "hold": true,
+   "t_start": 350.85,
+   "t_end": 352.45
+  },
+  {
+   "id": "s069",
+   "strip_x": 12,
+   "vo": "Ruth told Danny her father's rule, then changed it a little.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "ruthold",
+     "x": 1300,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#E4E0D8",
+      "hairStyle": "bun",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "point_up",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.5,
+     "face": -1
+    },
+    {
+     "type": "actor",
+     "who": "danny",
+     "x": 600,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#3A2A1E",
+      "hairStyle": "short",
+      "shirt": "#D9672B",
+      "pants": "#2F3B52"
+     },
+     "pose": "slump",
+     "mood": "sad",
+     "at": 0,
+     "scale": 1.6,
+     "face": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 2.48,
+     "look": 1
+    }
+   ],
+   "t_start": 352.45,
+   "t_end": 357.3
+  },
+  {
+   "id": "s070",
+   "strip_x": 12,
+   "vo": "Don't trust one corner of the market.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "spread it out",
+     "x": 960,
+     "y": 330,
+     "at": 0.8,
+     "size": 66,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "explain"
+    }
+   ],
+   "t_start": 357.3,
+   "t_end": 360.55
+  },
+  {
+   "id": "s071",
+   "strip_x": 13,
+   "vo": "September fifteenth, two thousand eight. Ruth is eighty-eight.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "prop",
+     "kind": "house",
+     "x": 1350,
+     "y": 900,
+     "at": 0.2,
+     "scale": 0.95
+    },
+    {
+     "type": "actor",
+     "who": "maya",
+     "x": 700,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#2B1D16",
+      "hairStyle": "long",
+      "shirt": "#9C3D2E",
+      "pants": "#2B2B2B"
+     },
+     "pose": "celebrate",
+     "mood": "happy",
+     "at": 0.4,
+     "scale": 1.6,
+     "face": 1
+    }
+   ],
+   "cues": [],
+   "transition_in": "ink_flood",
+   "counter": "2008",
+   "counter2": "88",
+   "t_start": 360.55,
+   "t_end": 364.2
+  },
+  {
+   "id": "s072",
+   "strip_x": 13,
+   "vo": "Her granddaughter Maya just bought her first house, with a small down payment and a big mortgage.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "deposit: 5%",
+     "x": 1200,
+     "y": 330,
+     "at": 2.2,
+     "size": 60,
+     "life": 1
+    },
+    {
+     "type": "note",
+     "text": "loan: 95%",
+     "x": 1200,
+     "y": 420,
+     "at": 3.2,
+     "size": 60,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "maya",
+     "at": 0,
+     "pose": "point",
+     "face": 1
+    }
+   ],
+   "t_start": 364.2,
+   "t_end": 371.45
+  },
+  {
+   "id": "s073",
+   "strip_x": 13,
+   "vo": "Home prices had been rising for years, and lenders had handed out mortgages to people who couldn't afford them.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "maya",
+     "at": 0,
+     "pose": "hands_hips"
+    },
+    {
+     "who": "maya",
+     "at": 3,
+     "look": 1
+    },
+    {
+     "who": "maya",
+     "at": 5.53,
+     "look": 1
+    }
+   ],
+   "t_start": 371.45,
+   "t_end": 379.5
+  },
+  {
+   "id": "s074",
+   "strip_x": 13,
+   "vo": "When home prices started falling, those loans went bad, and the banks holding them started to wobble.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "DEFAULTS",
+     "x": 1050,
+     "y": 300,
+     "at": 2.8,
+     "side": "b",
+     "rotate": -6
+    }
+   ],
+   "cues": [
+    {
+     "who": "maya",
+     "at": 1.2,
+     "pose": "think",
+     "mood": "worried"
+    },
+    {
+     "who": "maya",
+     "at": 5.03,
+     "look": 1
+    }
+   ],
+   "t_start": 379.5,
+   "t_end": 386.75
+  },
+  {
+   "id": "s075",
+   "strip_x": 13,
+   "vo": "That Monday, the investment bank Lehman Brothers filed for bankruptcy, the largest in American history.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "building",
+     "x": 400,
+     "y": 900,
+     "at": 0.6,
+     "scale": 0.7
+    },
+    {
+     "type": "note",
+     "text": "Lehman: $619B in debt",
+     "x": 420,
+     "y": 440,
+     "at": 2.8,
+     "size": 56,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "maya",
+     "at": 0,
+     "pose": "head_hands",
+     "mood": "worried"
+    }
+   ],
+   "t_start": 386.75,
+   "t_end": 393.2
+  },
+  {
+   "id": "s076",
+   "strip_x": 13,
+   "vo": "Lending froze, and stocks plunged.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "maya",
+     "at": 0,
+     "pose": "slump",
+     "mood": "sad"
+    }
+   ],
+   "t_start": 393.2,
+   "t_end": 395.65
+  },
+  {
+   "id": "s077",
+   "strip_x": 13,
+   "vo": "In October, Congress passed a seven hundred billion dollar rescue for the banks, called TARP.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "bailout: $700B",
+     "x": 420,
+     "y": 330,
+     "at": 2.6,
+     "size": 64,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "maya",
+     "at": 0.4,
+     "pose": "think",
+     "mood": "worried"
+    }
+   ],
+   "t_start": 395.65,
+   "t_end": 402.1
+  },
+  {
+   "id": "s078",
+   "strip_x": 13,
+   "vo": "It was hugely unpopular, and the market kept falling for months anyway.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "maya",
+     "at": 0,
+     "pose": "shrug",
+     "mood": "worried"
+    },
+    {
+     "who": "maya",
+     "at": 2.62,
+     "look": -1
+    }
+   ],
+   "t_start": 402.1,
+   "t_end": 407.35
+  },
+  {
+   "id": "s079",
+   "strip_x": 14,
+   "vo": "From its peak in October two thousand seven to its low on March ninth, two thousand nine, the S and P five hundred fell about fifty-seven percent.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "b"
+    },
+    {
+     "type": "linechart",
+     "points": [
+      {
+       "v": 1565,
+       "label": "Oct 2007"
+      },
+      {
+       "v": 1400
+      },
+      {
+       "v": 1280
+      },
+      {
+       "v": 1250
+      },
+      {
+       "v": 900
+      },
+      {
+       "v": 760
+      },
+      {
+       "v": 677,
+       "label": "Mar 2009",
+       "tag": "677"
+      }
+     ],
+     "x": 420,
+     "y": 300,
+     "w": 1000,
+     "h": 420,
+     "at": 0.3,
+     "side": "b",
+     "draw": 90,
+     "title": "S&P 500, 2007 to 2009",
+     "min": 0,
+     "max": 1753
+    },
+    {
+     "type": "note",
+     "text": "-57%",
+     "x": 1250,
+     "y": 520,
+     "at": 4.6,
+     "size": 110,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "counter": "2009",
+   "counter2": "88",
+   "t_start": 407.35,
+   "t_end": 418.6,
+   "hold": true
+  },
+  {
+   "id": "s080",
+   "strip_x": 14,
+   "vo": "Home prices fell roughly thirty percent.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "homes: about -30%",
+     "x": 640,
+     "y": 960,
+     "at": 0.6,
+     "size": 58,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 418.6,
+   "t_end": 421.45
+  },
+  {
+   "id": "s081",
+   "strip_x": 14,
+   "vo": "Maya's house was suddenly worth less than she owed on it.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "underwater",
+     "x": 640,
+     "y": 880,
+     "at": 0.8,
+     "size": 60,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "hold": true,
+   "t_start": 421.45,
+   "t_end": 426.3
+  },
+  {
+   "id": "s082",
+   "strip_x": 14,
+   "vo": "Unemployment hit ten percent in October two thousand nine.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "jobless: 10%",
+     "x": 1150,
+     "y": 880,
+     "at": 0.8,
+     "size": 60,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 426.3,
+   "t_end": 430.35
+  },
+  {
+   "id": "s083",
+   "strip_x": 14,
+   "vo": "The S and P got back to its old high in March twenty thirteen, about five and a half years after the peak.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "Mar. 2013",
+     "x": 1150,
+     "y": 960,
+     "at": 2.2,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "counter": "2013",
+   "counter2": "92",
+   "t_start": 430.35,
+   "t_end": 440,
+   "hold": true
+  },
+  {
+   "id": "s084",
+   "strip_x": 15,
+   "vo": "Maya kept her house by keeping her job and making every payment.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "prop",
+     "kind": "house",
+     "x": 1300,
+     "y": 900,
+     "at": 0.1,
+     "scale": 0.9
+    },
+    {
+     "type": "actor",
+     "who": "maya",
+     "x": 640,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#2B1D16",
+      "hairStyle": "long",
+      "shirt": "#9C3D2E",
+      "pants": "#2B2B2B"
+     },
+     "pose": "hands_hips",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.6,
+     "face": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "maya",
+     "at": 2.4,
+     "pose": "point",
+     "face": 1
+    }
+   ],
+   "t_start": 440,
+   "t_end": 445.25
+  },
+  {
+   "id": "s085",
+   "strip_x": 15,
+   "vo": "Many neighbors on her street couldn't.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "house",
+     "x": 1700,
+     "y": 900,
+     "at": 0.4,
+     "scale": 0.5
+    },
+    {
+     "type": "note",
+     "text": "FOR SALE",
+     "x": 1650,
+     "y": 520,
+     "at": 1,
+     "size": 52,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "maya",
+     "at": 0,
+     "pose": "slump",
+     "mood": "sad"
+    }
+   ],
+   "t_start": 445.25,
+   "t_end": 448.1
+  },
+  {
+   "id": "s086",
+   "strip_x": 16,
+   "vo": "February nineteenth, twenty twenty. Ruth is ninety-nine.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "ruthold",
+     "x": 760,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#E4E0D8",
+      "hairStyle": "bun",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "relaxed",
+     "mood": "happy",
+     "at": 0,
+     "scale": 1.6,
+     "face": 1
+    },
+    {
+     "type": "note",
+     "text": "record high",
+     "x": 1200,
+     "y": 330,
+     "at": 1.4,
+     "size": 62,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "transition_in": "fold",
+   "counter": "2020",
+   "counter2": "99",
+   "t_start": 448.1,
+   "t_end": 451.35
+  },
+  {
+   "id": "s087",
+   "strip_x": 16,
+   "vo": "The S and P five hundred closes at a record.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "hands_hips",
+     "mood": "happy"
+    },
+    {
+     "who": "ruthold",
+     "at": 2.23,
+     "look": -1
+    }
+   ],
+   "t_start": 451.35,
+   "t_end": 455.8
+  },
+  {
+   "id": "s088",
+   "strip_x": 16,
+   "vo": "Within weeks, a new virus shuts down much of the world.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "CLOSED",
+     "x": 1250,
+     "y": 560,
+     "at": 1.6,
+     "side": "b",
+     "rotate": -6,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0.4,
+     "pose": "head_hands",
+     "mood": "worried"
+    }
+   ],
+   "t_start": 455.8,
+   "t_end": 460.65
+  },
+  {
+   "id": "s089",
+   "strip_x": 16,
+   "vo": "Between February nineteenth and March twenty-third, the S and P fell thirty-four percent.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "-34%",
+     "x": 1250,
+     "y": 380,
+     "at": 1.6,
+     "size": 110,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 460.65,
+   "t_end": 466.3
+  },
+  {
+   "id": "s090",
+   "strip_x": 16,
+   "vo": "That took thirty-three days.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "one month",
+     "x": 1250,
+     "y": 460,
+     "at": 0.4,
+     "size": 72,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "hold": true,
+   "t_start": 466.3,
+   "t_end": 468.35
+  },
+  {
+   "id": "s091",
+   "strip_x": 16,
+   "vo": "Unemployment jumped to almost fifteen percent in April.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "jobless: 14.7%",
+     "x": 700,
+     "y": 300,
+     "at": 0.8,
+     "size": 60,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 468.35,
+   "t_end": 472
+  },
+  {
+   "id": "s092",
+   "strip_x": 16,
+   "vo": "In mid-March, the Federal Reserve cut interest rates to nearly zero.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "fed funds ~0%",
+     "x": 700,
+     "y": 400,
+     "at": 1.4,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "think"
+    }
+   ],
+   "t_start": 472,
+   "t_end": 476.85
+  },
+  {
+   "id": "s093",
+   "strip_x": 16,
+   "vo": "That same April, Ruth turned one hundred, and her family sang to her over a video call.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "phone",
+     "x": 1300,
+     "y": 520,
+     "at": 1.6,
+     "scale": 1.4,
+     "text": ":)"
+    },
+    {
+     "type": "note",
+     "text": "happy 100th",
+     "x": 1250,
+     "y": 300,
+     "at": 3,
+     "size": 66,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0.6,
+     "pose": "celebrate",
+     "mood": "happy"
+    }
+   ],
+   "counter2": "100",
+   "t_start": 476.85,
+   "t_end": 484.1
+  },
+  {
+   "id": "s094",
+   "strip_x": 17,
+   "vo": "And then came the fastest comeback ever recorded.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "a"
+    },
+    {
+     "type": "linechart",
+     "points": [
+      {
+       "v": 3386,
+       "label": "Feb 19"
+      },
+      {
+       "v": 2900
+      },
+      {
+       "v": 2237,
+       "label": "Mar 23",
+       "tag": "bottom"
+      },
+      {
+       "v": 2800
+      },
+      {
+       "v": 3100
+      },
+      {
+       "v": 3390,
+       "label": "Aug 18",
+       "tag": "record"
+      }
+     ],
+     "x": 420,
+     "y": 300,
+     "w": 1000,
+     "h": 420,
+     "at": 0.3,
+     "side": "a",
+     "draw": 70,
+     "title": "S&P 500 in 2020",
+     "min": 0,
+     "max": 3800
+    }
+   ],
+   "cues": [],
+   "t_start": 484.1,
+   "t_end": 487.75
+  },
+  {
+   "id": "s095",
+   "strip_x": 17,
+   "vo": "Huge government relief and the Federal Reserve's rescue programs were a big reason why.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "relief + the Fed",
+     "x": 640,
+     "y": 960,
+     "at": 1.4,
+     "size": 58,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 487.75,
+   "t_end": 493.8
+  },
+  {
+   "id": "s096",
+   "strip_x": 17,
+   "vo": "By August eighteenth, the S and P five hundred was back at a record high.",
+   "elements": [],
+   "cues": [],
+   "hold": true,
+   "t_start": 493.8,
+   "t_end": 500.25
+  },
+  {
+   "id": "s097",
+   "strip_x": 17,
+   "vo": "The whole fall, from top to bottom, had lasted just thirty-three days.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "fastest ever",
+     "x": 1100,
+     "y": 960,
+     "at": 1.2,
+     "size": 56,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 500.25,
+   "t_end": 505.5
+  },
+  {
+   "id": "s098",
+   "strip_x": 18,
+   "vo": "So what did a hundred years of crashes teach Ruth?",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "ruthold",
+     "x": 1450,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#E4E0D8",
+      "hairStyle": "bun",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "think",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.5,
+     "face": -1
+    }
+   ],
+   "cues": [],
+   "transition_in": "ink_flood",
+   "t_start": 505.5,
+   "t_end": 509.95
+  },
+  {
+   "id": "s099",
+   "strip_x": 18,
+   "vo": "First, what counts as a crash?",
+   "elements": [],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "point_up"
+    }
+   ],
+   "t_start": 509.95,
+   "t_end": 512.8
+  },
+  {
+   "id": "s100",
+   "strip_x": 18,
+   "vo": "Wall Street calls a drop of twenty percent or more from a peak a bear market.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "from the top: -20%",
+     "x": 620,
+     "y": 900,
+     "at": 2,
+     "size": 62,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "explain"
+    },
+    {
+     "who": "ruthold",
+     "at": 4.43,
+     "look": 1
+    }
+   ],
+   "t_start": 512.8,
+   "t_end": 519.65
+  },
+  {
+   "id": "s101",
+   "strip_x": 18,
+   "vo": "Here's every crash she lived through, side by side.",
+   "elements": [
+    {
+     "type": "bars",
+     "rows": [
+      {
+       "label": "1929",
+       "value": 89,
+       "display": "-89%",
+       "side": "b"
+      },
+      {
+       "label": "1973",
+       "value": 48,
+       "display": "-48%",
+       "side": "b"
+      },
+      {
+       "label": "1987 (1 day)",
+       "value": 22.6,
+       "display": "-22.6%",
+       "side": "b"
+      },
+      {
+       "label": "2000 Nasdaq",
+       "value": 78,
+       "display": "-78%",
+       "side": "b"
+      },
+      {
+       "label": "2008",
+       "value": 57,
+       "display": "-57%",
+       "side": "b"
+      },
+      {
+       "label": "2020",
+       "value": 34,
+       "display": "-34%",
+       "side": "b"
+      }
+     ],
+     "x": 620,
+     "y": 230,
+     "at": 0.6,
+     "width": 460,
+     "scale": 0.75
+    },
+    {
+     "type": "note",
+     "text": "how far it fell",
+     "x": 620,
+     "y": 200,
+     "at": 0.3,
+     "size": 54,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 519.65,
+   "t_end": 523.7
+  },
+  {
+   "id": "s102",
+   "strip_x": 18,
+   "vo": "Every one of them eventually recovered here in the U S.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "all came back",
+     "x": 460,
+     "y": 900,
+     "at": 0.6,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "point",
+     "face": -1
+    }
+   ],
+   "t_start": 523.7,
+   "t_end": 528.55
+  },
+  {
+   "id": "s103",
+   "strip_x": 18,
+   "vo": "But eventually meant anything from six months to twenty-five years.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "0.5 to 25 yrs",
+     "x": 460,
+     "y": 960,
+     "at": 1.4,
+     "size": 58,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "open_hands"
+    }
+   ],
+   "t_start": 528.55,
+   "t_end": 533
+  },
+  {
+   "id": "s104",
+   "strip_x": 18,
+   "vo": "And not every market comes back on a human timescale.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "think",
+     "mood": "worried"
+    },
+    {
+     "who": "ruthold",
+     "at": 2.23,
+     "look": -1
+    }
+   ],
+   "t_start": 533,
+   "t_end": 537.45
+  },
+  {
+   "id": "s105",
+   "strip_x": 18,
+   "vo": "Japan's Nikkei index peaked in nineteen eighty-nine and didn't top that high again until twenty twenty-four, almost thirty-five years later.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "Tokyo: 1989 -> 2024",
+     "x": 460,
+     "y": 960,
+     "at": 2.6,
+     "size": 56,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 5.52,
+     "look": -1
+    }
+   ],
+   "t_start": 537.45,
+   "t_end": 545.9
+  },
+  {
+   "id": "s106",
+   "strip_x": 20,
+   "vo": "Timing mattered too.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "a"
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "ruthold",
+     "x": 1450,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#E4E0D8",
+      "hairStyle": "bun",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "think",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.45,
+     "face": -1
+    },
+    {
+     "type": "bars",
+     "rows": [
+      {
+       "label": "sell in 1932",
+       "value": 89,
+       "display": "lose ~89%",
+       "side": "b"
+      },
+      {
+       "label": "sell in 1954",
+       "value": 0.5,
+       "display": "about even",
+       "side": "a"
+      }
+     ],
+     "x": 520,
+     "y": 320,
+     "at": 0.8,
+     "width": 480
+    }
+   ],
+   "cues": [],
+   "t_start": 545.9,
+   "t_end": 548.9
+  },
+  {
+   "id": "s107",
+   "strip_x": 20,
+   "vo": "If Ruth had needed her money in nineteen thirty-two, nineteen seventy-four, two thousand two or two thousand nine, she'd have had to sell near the bottom.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "bad years to need cash",
+     "x": 520,
+     "y": 560,
+     "at": 3.4,
+     "size": 58,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "open_hands"
+    },
+    {
+     "who": "ruthold",
+     "at": 7.12,
+     "look": 1
+    }
+   ],
+   "t_start": 548.9,
+   "t_end": 559.75
+  },
+  {
+   "id": "s108",
+   "strip_x": 20,
+   "vo": "That's why people often move money they'll need soon into safer places, like savings accounts or bonds.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "need it soon? keep it safe",
+     "x": 520,
+     "y": 660,
+     "at": 2.4,
+     "size": 58,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "point",
+     "face": -1
+    },
+    {
+     "who": "ruthold",
+     "at": 4.83,
+     "look": 1
+    }
+   ],
+   "t_start": 559.75,
+   "t_end": 567
+  },
+  {
+   "id": "s109",
+   "strip_x": 21,
+   "vo": "The people who got hurt worst usually did one of three things.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "b"
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "father",
+     "x": 360,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#3A2A1E",
+      "hairStyle": "cap",
+      "shirt": "#5F6B3A",
+      "pants": "#3B4A5A"
+     },
+     "pose": "slump",
+     "mood": "sad",
+     "at": 0.2,
+     "scale": 1.3,
+     "face": 1
+    },
+    {
+     "type": "actor",
+     "who": "danny",
+     "x": 760,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#3A2A1E",
+      "hairStyle": "short",
+      "shirt": "#D9672B",
+      "pants": "#2F3B52"
+     },
+     "pose": "slump",
+     "mood": "sad",
+     "at": 0.5,
+     "scale": 1.3,
+     "face": 1
+    },
+    {
+     "type": "actor",
+     "who": "neighbor",
+     "x": 1160,
+     "y": 900,
+     "look": {
+      "skin": "#D4A27A",
+      "hair": "#6B6B6B",
+      "hairStyle": "bald",
+      "shirt": "#34495E",
+      "pants": "#2B2B2B"
+     },
+     "pose": "slump",
+     "mood": "sad",
+     "at": 0.8,
+     "scale": 1.3,
+     "face": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "father",
+     "at": 3.02,
+     "look": -1
+    }
+   ],
+   "t_start": 567,
+   "t_end": 572.25
+  },
+  {
+   "id": "s110",
+   "strip_x": 21,
+   "vo": "They kept everything in one place, like Ruth's father's bank.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "one basket",
+     "x": 360,
+     "y": 420,
+     "at": 0.6,
+     "size": 58,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "father",
+     "at": 0,
+     "pose": "head_hands"
+    }
+   ],
+   "t_start": 572.25,
+   "t_end": 576.7
+  },
+  {
+   "id": "s111",
+   "strip_x": 21,
+   "vo": "They bet everything on one hot idea, like Danny.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "all-in on tech",
+     "x": 760,
+     "y": 420,
+     "at": 0.4,
+     "size": 58,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "danny",
+     "at": 0,
+     "pose": "head_hands"
+    }
+   ],
+   "t_start": 576.7,
+   "t_end": 580.75
+  },
+  {
+   "id": "s112",
+   "strip_x": 21,
+   "vo": "Or they sold at the bottom and locked in the loss, like her neighbor.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "panic sale",
+     "x": 1160,
+     "y": 420,
+     "at": 0.6,
+     "size": 58,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "neighbor",
+     "at": 0,
+     "pose": "head_hands"
+    },
+    {
+     "who": "father",
+     "at": 3.33,
+     "look": 1
+    }
+   ],
+   "t_start": 580.75,
+   "t_end": 586.8
+  },
+  {
+   "id": "s113",
+   "strip_x": 21,
+   "vo": "Ruth spread her money out, kept cash for emergencies, and kept going.",
+   "elements": [
+    {
+     "type": "actor",
+     "who": "ruthold",
+     "x": 1550,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#E4E0D8",
+      "hairStyle": "bun",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "hands_hips",
+     "mood": "happy",
+     "at": 0.2,
+     "scale": 1.3,
+     "face": -1
+    },
+    {
+     "type": "note",
+     "text": "steady",
+     "x": 1550,
+     "y": 420,
+     "at": 1.8,
+     "size": 58,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 586.8,
+   "t_end": 592.05
+  },
+  {
+   "id": "s114",
+   "strip_x": 22,
+   "vo": "It was never painless, and none of this means the next crash will end the same way.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "ruthold",
+     "x": 760,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#E4E0D8",
+      "hairStyle": "bun",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "relaxed",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.6,
+     "face": 1
+    },
+    {
+     "type": "note",
+     "text": "not financial advice",
+     "x": 1250,
+     "y": 960,
+     "at": 2.4,
+     "size": 50,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 4.83,
+     "look": 1
+    }
+   ],
+   "transition_in": "ink_flood",
+   "t_start": 592.05,
+   "t_end": 599.3
+  },
+  {
+   "id": "s115",
+   "strip_x": 22,
+   "vo": "But Ruth lived long enough to watch the market come back from every crash she saw.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "point_up",
+     "mood": "happy"
+    },
+    {
+     "who": "ruthold",
+     "at": 3.43,
+     "look": -1
+    }
+   ],
+   "t_start": 599.3,
+   "t_end": 606.15
+  },
+  {
+   "id": "s116",
+   "strip_x": 22,
+   "vo": "Most of us only get to see a few of them.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "you: maybe 4 or 5",
+     "x": 1250,
+     "y": 380,
+     "at": 1,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "open_hands"
+    }
+   ],
+   "t_start": 606.15,
+   "t_end": 611
+  },
+  {
+   "id": "s117",
+   "strip_x": 22,
+   "vo": "At her hundredth birthday, a great-grandkid on the video call asked Ruth for one piece of advice.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "phone",
+     "x": 1300,
+     "y": 560,
+     "at": 0.8,
+     "scale": 1.3,
+     "text": ":)"
+    }
+   ],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "relaxed",
+     "mood": "happy"
+    },
+    {
+     "who": "ruthold",
+     "at": 4.03,
+     "look": 1
+    }
+   ],
+   "t_start": 611,
+   "t_end": 618.25
+  },
+  {
+   "id": "s118",
+   "strip_x": 22,
+   "vo": "She said: don't put it all in one basket, and don't panic when the basket drops.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "ruthold",
+     "at": 0,
+     "pose": "explain",
+     "mood": "happy"
+    },
+    {
+     "who": "ruthold",
+     "at": 3,
+     "pose": "wave",
+     "mood": "happy"
+    }
+   ],
+   "hold": true,
+   "camera": {
+    "zoom": 1.25,
+    "focus": [
+     900,
+     520
+    ]
+   },
+   "t_start": 618.25,
+   "t_end": 625.1
+  }
+ ]
+}

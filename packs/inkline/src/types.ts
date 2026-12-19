@@ -98,7 +98,7 @@ export type Film = {
   vo_file?: string | null; // file in public/
   music_file?: string | null;
   sfx?: boolean;
-  counter?: {label: string; value: string; at?: number; icon?: 'pizza' | 'calendar' | 'note'; labelSize?: number}; // tag fixed in the top-right corner
-  counter2?: {label: string; value: string; icon?: 'pizza' | 'calendar' | 'note'; labelSize?: number}; // second tag under it
+  counter?: {label: string; value: string; at?: number; icon?: 'pizza' | 'calendar' | 'note' | 'face'; labelSize?: number}; // tag fixed in the top-right corner
+  counter2?: {label: string; value: string; icon?: 'pizza' | 'calendar' | 'note' | 'face'; labelSize?: number}; // second tag under it
   scenes: Scene[];
 };
