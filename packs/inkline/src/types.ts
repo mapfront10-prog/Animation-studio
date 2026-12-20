@@ -29,7 +29,7 @@ export type BarsEl = ElementBase & {
   width?: number;
 };
 export type CheckGridEl = ElementBase & {type: 'checkgrid'; total: number; filled: number; cols?: number};
-export type PropEl = ElementBase & {type: 'prop'; kind: 'building' | 'desk' | 'coin' | 'phone' | 'calendar' | 'sheet' | 'ground' | 'bus' | 'server' | 'chair' | 'pizza' | 'car' | 'house' | 'oven' | 'cash' | 'gold' | 'box' | 'pump' | 'counter' | 'banknote' | 'booklet' | 'sack' | 'beads' | 'leaf'; text?: string; w?: number; h?: number; rotate?: number};
+export type PropEl = ElementBase & {type: 'prop'; kind: 'building' | 'desk' | 'coin' | 'phone' | 'calendar' | 'sheet' | 'ground' | 'bus' | 'server' | 'chair' | 'pizza' | 'car' | 'house' | 'oven' | 'cash' | 'gold' | 'box' | 'pump' | 'counter' | 'tablet' | 'tally' | 'rai' | 'jar' | 'bread' | 'banknote' | 'booklet' | 'sack' | 'beads' | 'leaf'; text?: string; w?: number; h?: number; rotate?: number};
 
 export type ClippingEl = ElementBase & {
   type: 'clipping';

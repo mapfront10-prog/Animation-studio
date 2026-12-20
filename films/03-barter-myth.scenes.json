@@ -1,0 +1,3446 @@
+{
+ "format": "inkline",
+ "title": "The Barter Myth: How Money Was Really Invented",
+ "fps": 30,
+ "palette": {
+  "paper": "#F3EEE3",
+  "ink": "#1E1B18",
+  "a": "#2E6B3F",
+  "b": "#9C3D2E"
+ },
+ "spine": "none",
+ "voices": {
+  "narrator": "aura-2-zeus-en"
+ },
+ "vo_file": null,
+ "music_file": null,
+ "sfx": true,
+ "counter": {
+  "label": "the year",
+  "value": "1776",
+  "at": 0.4,
+  "icon": "calendar"
+ },
+ "sources": [
+  {
+   "outlet": "Adam Smith, The Wealth of Nations (1776)",
+   "finding": "Butcher, brewer and baker barter example"
+  },
+  {
+   "outlet": "Caroline Humphrey (1985), via The Atlantic / Cato",
+   "finding": "No example of a pure barter economy has ever been described"
+  },
+  {
+   "outlet": "David Graeber, Debt: The First 5,000 Years (2011)",
+   "finding": "Credit came before coins"
+  },
+  {
+   "outlet": "Michael Hudson; Garfinkle (JESHO 2004); Cripps (CDLJ 2017)",
+   "finding": "Mesopotamian temple and palace credit; silver shekel (~8 g) and barley as units of account; barley loans at 33 1/3%"
+  },
+  {
+   "outlet": "British Museum / Sardis Expedition / World History Encyclopedia",
+   "finding": "Earliest coins: Lydia, electrum, late 7th century BC"
+  },
+  {
+   "outlet": "NPR Planet Money; Milton Friedman, The Island of Stone Money (1991)",
+   "finding": "Yap rai stones; the sunken stone still counted as money"
+  },
+  {
+   "outlet": "UK Parliament; Wikipedia: Burning of Parliament",
+   "finding": "Exchequer tallies used until 1826; burned Oct 16, 1834, destroying most of the Palace of Westminster"
+  },
+  {
+   "outlet": "R. A. Radford, Economica (1945)",
+   "finding": "Cigarettes became currency in a POW camp"
+  },
+  {
+   "outlet": "Bank of England Quarterly Bulletin 2014 Q1",
+   "finding": "Most money is bank deposits, mostly created when commercial banks make loans"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s001",
+   "strip_x": 0,
+   "vo": "You've probably heard how money was invented.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "prop",
+     "kind": "bread",
+     "x": 960,
+     "y": 560,
+     "at": 0.4,
+     "scale": 1.4,
+     "life": 2
+    },
+    {
+     "type": "note",
+     "text": "how it started?",
+     "x": 960,
+     "y": 300,
+     "at": 1.2,
+     "size": 72,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "transition_in": "none",
+   "t_start": 0,
+   "t_end": 3.25
+  },
+  {
+   "id": "s002",
+   "strip_x": 0,
+   "vo": "It goes something like this.",
+   "elements": [],
+   "cues": [],
+   "hold": true,
+   "t_start": 3.25,
+   "t_end": 5.7
+  },
+  {
+   "id": "s003",
+   "strip_x": 0,
+   "vo": "Long ago, before money, people traded things directly.",
+   "elements": [
+    {
+     "type": "actor",
+     "who": "baker",
+     "x": 380,
+     "y": 900,
+     "look": {
+      "skin": "#F0C8A0",
+      "hair": "#C9A24B",
+      "hairStyle": "cap",
+      "shirt": "#FBF8F1",
+      "pants": "#3B4A5A"
+     },
+     "pose": "relaxed",
+     "mood": "neutral",
+     "at": 0.3,
+     "scale": 1.5,
+     "face": 1
+    },
+    {
+     "type": "actor",
+     "who": "butcher",
+     "x": 1500,
+     "y": 900,
+     "look": {
+      "skin": "#D4A27A",
+      "hair": "#3A2A1E",
+      "hairStyle": "bald",
+      "shirt": "#9C3D2E",
+      "pants": "#2B2B2B"
+     },
+     "pose": "relaxed",
+     "mood": "neutral",
+     "at": 0.6,
+     "scale": 1.5,
+     "face": -1
+    }
+   ],
+   "cues": [],
+   "t_start": 5.7,
+   "t_end": 9.35,
+   "hold": true
+  },
+  {
+   "id": "s004",
+   "strip_x": 0,
+   "vo": "A baker has bread and wants meat.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "craving: steak",
+     "x": 380,
+     "y": 300,
+     "at": 0.6,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "baker",
+     "at": 0,
+     "pose": "point",
+     "face": 1
+    }
+   ],
+   "t_start": 9.35,
+   "t_end": 12.6,
+   "hold": true
+  },
+  {
+   "id": "s005",
+   "strip_x": 0,
+   "vo": "So he walks over to the butcher and offers a trade.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "baker",
+     "at": 0,
+     "walkTo": 760,
+     "walkDur": 1.6
+    },
+    {
+     "who": "baker",
+     "at": 1.8,
+     "pose": "open_hands"
+    }
+   ],
+   "counter": "1776",
+   "t_start": 12.6,
+   "t_end": 17.45,
+   "hold": true
+  },
+  {
+   "id": "s006",
+   "strip_x": 0,
+   "vo": "But the butcher already has plenty of bread.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "loaves: 12",
+     "x": 1500,
+     "y": 300,
+     "at": 0.6,
+     "size": 60,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "butcher",
+     "at": 0,
+     "pose": "arms_crossed"
+    }
+   ],
+   "t_start": 17.45,
+   "t_end": 21.1
+  },
+  {
+   "id": "s007",
+   "strip_x": 0,
+   "vo": "What he wants is beer.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "jar",
+     "x": 1720,
+     "y": 900,
+     "at": 0.4,
+     "scale": 0.6
+    }
+   ],
+   "cues": [
+    {
+     "who": "butcher",
+     "at": 0,
+     "pose": "point",
+     "face": 1
+    }
+   ],
+   "t_start": 21.1,
+   "t_end": 23.55
+  },
+  {
+   "id": "s008",
+   "strip_x": 0,
+   "vo": "Now the baker has to find a brewer who wants bread, trade for beer, and come back.",
+   "elements": [
+    {
+     "type": "actor",
+     "who": "brewer",
+     "x": 1150,
+     "y": 900,
+     "look": {
+      "skin": "#8D5A3B",
+      "hair": "#1B1410",
+      "hairStyle": "short",
+      "shirt": "#5F6B3A",
+      "pants": "#4A3B2F"
+     },
+     "pose": "shrug",
+     "mood": "neutral",
+     "at": 0.6,
+     "scale": 1.4,
+     "face": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "baker",
+     "at": 2,
+     "pose": "head_hands",
+     "mood": "worried"
+    }
+   ],
+   "t_start": 23.55,
+   "t_end": 30.8,
+   "hold": true
+  },
+  {
+   "id": "s009",
+   "strip_x": 0,
+   "vo": "Economists call this the problem of the double coincidence of wants.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "both sides must want",
+     "x": 960,
+     "y": 260,
+     "at": 1.6,
+     "size": 58,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 30.8,
+   "t_end": 35.65,
+   "hold": true
+  },
+  {
+   "id": "s010",
+   "strip_x": 0,
+   "vo": "Trade only works if each of you happens to want exactly what the other one has.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "butcher",
+     "at": 0,
+     "pose": "shrug"
+    },
+    {
+     "who": "brewer",
+     "at": 1.6,
+     "pose": "arms_crossed"
+    }
+   ],
+   "t_start": 35.65,
+   "t_end": 42.5
+  },
+  {
+   "id": "s011",
+   "strip_x": 1,
+   "vo": "And so, the story goes, people started using one thing everyone would accept.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "a"
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "prop",
+     "kind": "coin",
+     "x": 960,
+     "y": 560,
+     "at": 0.8,
+     "scale": 1.8
+    },
+    {
+     "type": "note",
+     "text": "one thing for everything",
+     "x": 960,
+     "y": 300,
+     "at": 2.4,
+     "size": 62,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 42.5,
+   "t_end": 48.15
+  },
+  {
+   "id": "s012",
+   "strip_x": 1,
+   "vo": "Shells, salt, cattle, and finally gold and silver coins.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "beads",
+     "x": 480,
+     "y": 560,
+     "at": 0.2,
+     "scale": 0.6
+    },
+    {
+     "type": "prop",
+     "kind": "gold",
+     "x": 1450,
+     "y": 620,
+     "at": 1.6,
+     "scale": 0.8
+    }
+   ],
+   "cues": [],
+   "t_start": 48.15,
+   "t_end": 52.2
+  },
+  {
+   "id": "s013",
+   "strip_x": 1,
+   "vo": "Barter first, then money, then banks and credit.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "1. swap  2. coins  3. loans",
+     "x": 960,
+     "y": 860,
+     "at": 0.6,
+     "size": 58,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 52.2,
+   "t_end": 55.85
+  },
+  {
+   "id": "s014",
+   "strip_x": 1,
+   "vo": "Adam Smith wrote a version of this in seventeen seventy-six, in The Wealth of Nations, with a butcher, a brewer and a baker.",
+   "elements": [
+    {
+     "type": "clipping",
+     "source": "Adam Smith, The Wealth of Nations",
+     "date": "1776",
+     "lines": [
+      "The butcher has more meat in his shop",
+      "than he himself can consume..."
+     ],
+     "hl": [
+      0
+     ],
+     "x": 960,
+     "y": 560,
+     "at": 2.6,
+     "size": 50,
+     "w": 920,
+     "rotate": -1.5
+    }
+   ],
+   "cues": [],
+   "counter": "1776",
+   "t_start": 55.85,
+   "t_end": 65.5,
+   "hold": true
+  },
+  {
+   "id": "s015",
+   "strip_x": 1,
+   "vo": "It's been in economics textbooks ever since.",
+   "elements": [],
+   "cues": [],
+   "hold": true,
+   "t_start": 65.5,
+   "t_end": 68.75
+  },
+  {
+   "id": "s016",
+   "strip_x": 1,
+   "vo": "There's just one problem.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "?",
+     "x": 1450,
+     "y": 300,
+     "at": 0.3,
+     "side": "b",
+     "rotate": 8
+    }
+   ],
+   "cues": [],
+   "t_start": 68.75,
+   "t_end": 70.8
+  },
+  {
+   "id": "s017",
+   "strip_x": 2,
+   "vo": "Nobody has ever found that barter economy.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "b"
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "c3",
+     "x": 380,
+     "y": 900,
+     "look": {
+      "skin": "#D4A27A",
+      "hair": "#6B6B6B",
+      "hairStyle": "short",
+      "shirt": "#5E8C61",
+      "pants": "#4A3B2F"
+     },
+     "pose": "think",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.5,
+     "face": 1
+    },
+    {
+     "type": "note",
+     "text": "not found",
+     "x": 1150,
+     "y": 330,
+     "at": 0.8,
+     "size": 70,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "transition_in": "ink_flood",
+   "counter": "1985",
+   "t_start": 70.8,
+   "t_end": 74.05
+  },
+  {
+   "id": "s018",
+   "strip_x": 2,
+   "vo": "Anthropologists have spent well over a century studying societies that used little or no money.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "booklet",
+     "x": 1250,
+     "y": 560,
+     "at": 1,
+     "scale": 0.9,
+     "text": "field notes",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "c3",
+     "at": 0.4,
+     "pose": "explain"
+    },
+    {
+     "who": "c3",
+     "at": 3.73,
+     "look": 1
+    }
+   ],
+   "t_start": 74.05,
+   "t_end": 80.5
+  },
+  {
+   "id": "s019",
+   "strip_x": 2,
+   "vo": "In nineteen eighty-five, the Cambridge anthropologist Caroline Humphrey summed up what they found.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "c3",
+     "at": 0,
+     "pose": "point_up"
+    },
+    {
+     "who": "c3",
+     "at": 2.83,
+     "look": -1
+    }
+   ],
+   "t_start": 80.5,
+   "t_end": 86.15
+  },
+  {
+   "id": "s020",
+   "strip_x": 2,
+   "vo": "No example of a barter economy, pure and simple, had ever been described.",
+   "elements": [
+    {
+     "type": "clipping",
+     "source": "Caroline Humphrey",
+     "date": "1985",
+     "lines": [
+      "No example of a barter economy,",
+      "pure and simple, has ever been described"
+     ],
+     "hl": [
+      0
+     ],
+     "x": 1150,
+     "y": 360,
+     "at": 0.6,
+     "size": 46,
+     "w": 760,
+     "rotate": 1.5,
+     "life": 2
+    }
+   ],
+   "cues": [
+    {
+     "who": "c3",
+     "at": 3.12,
+     "look": -1
+    }
+   ],
+   "t_start": 86.15,
+   "t_end": 91.8
+  },
+  {
+   "id": "s021",
+   "strip_x": 2,
+   "vo": "And the evidence suggested there never had been such a thing.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "c3",
+     "at": 0,
+     "pose": "shrug"
+    },
+    {
+     "who": "c3",
+     "at": 2.43,
+     "look": -1
+    }
+   ],
+   "hold": true,
+   "t_start": 91.8,
+   "t_end": 96.65
+  },
+  {
+   "id": "s022",
+   "strip_x": 2,
+   "vo": "The anthropologist David Graeber made the same case at book length in twenty eleven, in Debt: The First Five Thousand Years.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "booklet",
+     "x": 1150,
+     "y": 600,
+     "at": 1.8,
+     "scale": 0.8,
+     "text": "DEBT",
+     "side": "b"
+    }
+   ],
+   "cues": [
+    {
+     "who": "c3",
+     "at": 0,
+     "pose": "point",
+     "face": -1
+    },
+    {
+     "who": "c3",
+     "at": 5.33,
+     "look": 1
+    }
+   ],
+   "counter": "2011",
+   "t_start": 96.65,
+   "t_end": 105.5
+  },
+  {
+   "id": "s023",
+   "strip_x": 3,
+   "vo": "So what did people in small communities actually do?",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "c0",
+     "x": 380,
+     "y": 900,
+     "look": {
+      "skin": "#F0C8A0",
+      "hair": "#9C3D2E",
+      "hairStyle": "cap",
+      "shirt": "#E3B341",
+      "pants": "#34495E"
+     },
+     "pose": "relaxed",
+     "mood": "happy",
+     "at": 0,
+     "scale": 1.35,
+     "face": 1
+    },
+    {
+     "type": "actor",
+     "who": "c1",
+     "x": 760,
+     "y": 900,
+     "look": {
+      "skin": "#8D5A3B",
+      "hair": "#1B1410",
+      "hairStyle": "short",
+      "shirt": "#A44A3F",
+      "pants": "#2B2B2B"
+     },
+     "pose": "relaxed",
+     "mood": "happy",
+     "at": 0.3,
+     "scale": 1.35,
+     "face": 1
+    },
+    {
+     "type": "actor",
+     "who": "c2",
+     "x": 1140,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#C9A24B",
+      "hairStyle": "long",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "relaxed",
+     "mood": "happy",
+     "at": 0.6,
+     "scale": 1.35,
+     "face": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 105.5,
+   "t_end": 109.55
+  },
+  {
+   "id": "s024",
+   "strip_x": 3,
+   "vo": "Mostly, they kept track.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "who owes whom",
+     "x": 760,
+     "y": 300,
+     "at": 0.4,
+     "size": 64,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 109.55,
+   "t_end": 111.6
+  },
+  {
+   "id": "s025",
+   "strip_x": 3,
+   "vo": "If your neighbor gives you meat today, you don't hand over a loaf on the spot.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "c1",
+     "at": 0,
+     "pose": "open_hands",
+     "mood": "happy"
+    },
+    {
+     "who": "c0",
+     "at": 3.43,
+     "look": -1
+    }
+   ],
+   "t_start": 111.6,
+   "t_end": 118.45
+  },
+  {
+   "id": "s026",
+   "strip_x": 3,
+   "vo": "You owe her one.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "IOU",
+     "x": 600,
+     "y": 420,
+     "at": 0.3,
+     "size": 80,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "c0",
+     "at": 0,
+     "pose": "point",
+     "face": 1
+    }
+   ],
+   "t_start": 118.45,
+   "t_end": 120.5
+  },
+  {
+   "id": "s027",
+   "strip_x": 3,
+   "vo": "Maybe you help with her harvest next month, or bring a gift to her daughter's wedding.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sack",
+     "x": 1500,
+     "y": 900,
+     "at": 1.6,
+     "scale": 0.6
+    }
+   ],
+   "cues": [
+    {
+     "who": "c2",
+     "at": 0,
+     "pose": "celebrate",
+     "mood": "happy"
+    },
+    {
+     "who": "c0",
+     "at": 4.23,
+     "look": 1
+    }
+   ],
+   "t_start": 120.5,
+   "t_end": 127.35
+  },
+  {
+   "id": "s028",
+   "strip_x": 3,
+   "vo": "Among people who know each other, trade ran on trust and memory, not on instant swaps.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "nobody writes it down",
+     "x": 760,
+     "y": 860,
+     "at": 1.8,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "c0",
+     "at": 4.33,
+     "look": -1
+    }
+   ],
+   "t_start": 127.35,
+   "t_end": 134.2
+  },
+  {
+   "id": "s029",
+   "strip_x": 3,
+   "vo": "In other words, credit came first.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "TAB",
+     "x": 1450,
+     "y": 560,
+     "at": 0.4,
+     "side": "a",
+     "rotate": -6
+    }
+   ],
+   "cues": [],
+   "t_start": 134.2,
+   "t_end": 137.05
+  },
+  {
+   "id": "s030",
+   "strip_x": 4,
+   "vo": "To see it on a big scale, go back about four thousand years, to the city of Ur, in what's now southern Iraq.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "b"
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "prop",
+     "kind": "building",
+     "x": 1400,
+     "y": 900,
+     "at": 0.4,
+     "scale": 0.85
+    },
+    {
+     "type": "note",
+     "text": "Sumer, ~2000 BC",
+     "x": 560,
+     "y": 280,
+     "at": 2.4,
+     "size": 62,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "transition_in": "fold",
+   "counter": "2000 BC",
+   "t_start": 137.05,
+   "t_end": 146.7,
+   "hold": true
+  },
+  {
+   "id": "s031",
+   "strip_x": 4,
+   "vo": "Meet Belet.",
+   "elements": [
+    {
+     "type": "actor",
+     "who": "belet",
+     "x": 640,
+     "y": 900,
+     "look": {
+      "skin": "#B9805A",
+      "hair": "#1B1410",
+      "hairStyle": "long",
+      "shirt": "#C9A06B",
+      "pants": "#7A4A2E"
+     },
+     "pose": "wave",
+     "mood": "happy",
+     "at": 0.2,
+     "scale": 1.6,
+     "face": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 146.7,
+   "t_end": 148.3
+  },
+  {
+   "id": "s032",
+   "strip_x": 4,
+   "vo": "She brews beer, and she's made up, but her paperwork is real.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "jar",
+     "x": 960,
+     "y": 900,
+     "at": 0.4,
+     "scale": 0.8
+    },
+    {
+     "type": "prop",
+     "kind": "jar",
+     "x": 1080,
+     "y": 900,
+     "at": 0.8,
+     "scale": 0.6
+    }
+   ],
+   "cues": [
+    {
+     "who": "belet",
+     "at": 0,
+     "pose": "point",
+     "face": 1
+    }
+   ],
+   "t_start": 148.3,
+   "t_end": 153.55
+  },
+  {
+   "id": "s033",
+   "strip_x": 4,
+   "vo": "Farmers drink at her tavern all season and don't pay a thing.",
+   "elements": [
+    {
+     "type": "actor",
+     "who": "farmer2",
+     "x": 1150,
+     "y": 900,
+     "look": {
+      "skin": "#A8724E",
+      "hair": "#2B1D16",
+      "hairStyle": "short",
+      "shirt": "#B5643C",
+      "pants": "#7A4A2E"
+     },
+     "pose": "relaxed",
+     "mood": "happy",
+     "at": 0.3,
+     "scale": 1.3,
+     "face": -1
+    }
+   ],
+   "cues": [
+    {
+     "who": "belet",
+     "at": 0.6,
+     "pose": "hands_hips"
+    }
+   ],
+   "t_start": 153.55,
+   "t_end": 158.8
+  },
+  {
+   "id": "s034",
+   "strip_x": 4,
+   "vo": "Instead, she keeps a tab.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "tablet",
+     "x": 340,
+     "y": 520,
+     "at": 0.3,
+     "scale": 0.8
+    }
+   ],
+   "cues": [
+    {
+     "who": "belet",
+     "at": 0,
+     "pose": "point",
+     "face": -1
+    }
+   ],
+   "t_start": 158.8,
+   "t_end": 161.25
+  },
+  {
+   "id": "s035",
+   "strip_x": 4,
+   "vo": "At harvest time, they pay what they owe in barley.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sack",
+     "x": 1350,
+     "y": 900,
+     "at": 0.4,
+     "scale": 0.65
+    }
+   ],
+   "cues": [
+    {
+     "who": "farmer2",
+     "at": 0,
+     "pose": "open_hands"
+    }
+   ],
+   "t_start": 161.25,
+   "t_end": 165.7
+  },
+  {
+   "id": "s036",
+   "strip_x": 4,
+   "vo": "No coins change hands, because coins haven't been invented yet.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "coins: 1,400 years away",
+     "x": 560,
+     "y": 300,
+     "at": 1.4,
+     "size": 58,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "belet",
+     "at": 0,
+     "pose": "shrug"
+    }
+   ],
+   "t_start": 165.7,
+   "t_end": 170.15
+  },
+  {
+   "id": "s037",
+   "strip_x": 5,
+   "vo": "What Mesopotamia did have was a unit of account.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "a"
+    },
+    {
+     "type": "prop",
+     "kind": "tablet",
+     "x": 560,
+     "y": 500,
+     "at": 0.3,
+     "scale": 1.4
+    },
+    {
+     "type": "note",
+     "text": "silver shekel",
+     "x": 1150,
+     "y": 300,
+     "at": 1.6,
+     "size": 72,
+     "side": "a"
+    }
+   ],
+   "cues": [],
+   "t_start": 170.15,
+   "t_end": 174.2
+  },
+  {
+   "id": "s038",
+   "strip_x": 5,
+   "vo": "Temples and palaces, the biggest employers of the day, set official values for things in silver by weight.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "about 8 grams",
+     "x": 1150,
+     "y": 400,
+     "at": 2.4,
+     "size": 62
+    }
+   ],
+   "cues": [],
+   "t_start": 174.2,
+   "t_end": 181.85
+  },
+  {
+   "id": "s039",
+   "strip_x": 5,
+   "vo": "The basic unit was the shekel, about eight grams of silver, alongside a standard measure of barley.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sack",
+     "x": 1550,
+     "y": 900,
+     "at": 1.6,
+     "scale": 0.55
+    },
+    {
+     "type": "note",
+     "text": "+ grain",
+     "x": 1150,
+     "y": 500,
+     "at": 2.8,
+     "size": 62,
+     "side": "b"
+    }
+   ],
+   "cues": [],
+   "t_start": 181.85,
+   "t_end": 189.1
+  },
+  {
+   "id": "s040",
+   "strip_x": 5,
+   "vo": "Most of that silver never moved.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "STAYS PUT",
+     "x": 1150,
+     "y": 820,
+     "at": 0.4,
+     "side": "a",
+     "rotate": -5
+    }
+   ],
+   "cues": [],
+   "t_start": 189.1,
+   "t_end": 191.95
+  },
+  {
+   "id": "s041",
+   "strip_x": 5,
+   "vo": "It was a way of measuring debts and writing them down.",
+   "elements": [],
+   "cues": [],
+   "hold": true,
+   "t_start": 191.95,
+   "t_end": 196.8
+  },
+  {
+   "id": "s042",
+   "strip_x": 5,
+   "vo": "Scribes recorded rents, wages and loans on clay tablets, and many of the tablets that survive are exactly that: accounts.",
+   "elements": [
+    {
+     "type": "actor",
+     "who": "scribe",
+     "x": 1600,
+     "y": 900,
+     "look": {
+      "skin": "#B9805A",
+      "hair": "#1B1410",
+      "hairStyle": "bald",
+      "shirt": "#E9DFC8",
+      "pants": "#B9B2A3"
+     },
+     "pose": "explain",
+     "mood": "neutral",
+     "at": 0.6,
+     "scale": 1.2,
+     "face": -1
+    },
+    {
+     "type": "note",
+     "text": "rent, wages, IOUs",
+     "x": 560,
+     "y": 900,
+     "at": 3.8,
+     "size": 56,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 196.8,
+   "t_end": 205.25
+  },
+  {
+   "id": "s043",
+   "strip_x": 6,
+   "vo": "Loans were everywhere.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "farmer2",
+     "x": 1450,
+     "y": 900,
+     "look": {
+      "skin": "#A8724E",
+      "hair": "#2B1D16",
+      "hairStyle": "short",
+      "shirt": "#B5643C",
+      "pants": "#7A4A2E"
+     },
+     "pose": "think",
+     "mood": "worried",
+     "at": 0,
+     "scale": 1.5,
+     "face": -1
+    },
+    {
+     "type": "prop",
+     "kind": "tablet",
+     "x": 1150,
+     "y": 720,
+     "at": 0.3,
+     "scale": 0.6
+    }
+   ],
+   "cues": [],
+   "t_start": 205.25,
+   "t_end": 206.9
+  },
+  {
+   "id": "s044",
+   "strip_x": 6,
+   "vo": "Farmers borrowed barley before planting and paid it back with interest after the harvest.",
+   "elements": [
+    {
+     "type": "bars",
+     "rows": [
+      {
+       "label": "borrow",
+       "value": 300,
+       "display": "300 measures",
+       "side": "a"
+      },
+      {
+       "label": "repay",
+       "value": 400,
+       "display": "400 measures",
+       "side": "b"
+      }
+     ],
+     "x": 620,
+     "y": 240,
+     "at": 1.2,
+     "width": 520,
+     "scale": 0.8
+    },
+    {
+     "type": "note",
+     "text": "illustration: a one-third rate",
+     "x": 620,
+     "y": 500,
+     "at": 3.4,
+     "size": 50,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "farmer2",
+     "at": 0.6,
+     "pose": "point",
+     "face": -1
+    }
+   ],
+   "t_start": 206.9,
+   "t_end": 212.95
+  },
+  {
+   "id": "s045",
+   "strip_x": 6,
+   "vo": "Barley loans commonly charged a third.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "33 1/3%",
+     "x": 640,
+     "y": 620,
+     "at": 0.4,
+     "size": 80,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "farmer2",
+     "at": 0,
+     "pose": "head_hands",
+     "mood": "worried"
+    }
+   ],
+   "t_start": 212.95,
+   "t_end": 215.8
+  },
+  {
+   "id": "s046",
+   "strip_x": 6,
+   "vo": "And when a bad harvest left too many people unable to pay, some kings did something remarkable.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "farmer2",
+     "at": 0,
+     "pose": "slump",
+     "mood": "sad"
+    },
+    {
+     "who": "farmer2",
+     "at": 3.62,
+     "look": -1
+    }
+   ],
+   "t_start": 215.8,
+   "t_end": 223.05
+  },
+  {
+   "id": "s047",
+   "strip_x": 6,
+   "vo": "They cancelled the debts and started everyone over with a clean slate.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "WIPED",
+     "x": 860,
+     "y": 680,
+     "at": 1,
+     "side": "a",
+     "rotate": -7
+    }
+   ],
+   "cues": [
+    {
+     "who": "farmer2",
+     "at": 1.4,
+     "pose": "celebrate",
+     "mood": "happy"
+    }
+   ],
+   "t_start": 223.05,
+   "t_end": 228.3
+  },
+  {
+   "id": "s048",
+   "strip_x": 6,
+   "vo": "So the oldest written money we know of isn't a coin.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "farmer2",
+     "at": 2.43,
+     "look": 1
+    }
+   ],
+   "hold": true,
+   "t_start": 228.3,
+   "t_end": 233.15
+  },
+  {
+   "id": "s049",
+   "strip_x": 6,
+   "vo": "It's a record of who owes what.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "a ledger",
+     "x": 560,
+     "y": 860,
+     "at": 0.4,
+     "size": 66,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 233.15,
+   "t_end": 236.4
+  },
+  {
+   "id": "s050",
+   "strip_x": 7,
+   "vo": "So what is money actually for?",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "c0",
+     "x": 1450,
+     "y": 900,
+     "look": {
+      "skin": "#F0C8A0",
+      "hair": "#9C3D2E",
+      "hairStyle": "cap",
+      "shirt": "#E3B341",
+      "pants": "#34495E"
+     },
+     "pose": "think",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.45,
+     "face": -1
+    }
+   ],
+   "cues": [],
+   "transition_in": "fold",
+   "t_start": 236.4,
+   "t_end": 239.25
+  },
+  {
+   "id": "s051",
+   "strip_x": 7,
+   "vo": "Economists usually give it three jobs.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "the list",
+     "x": 520,
+     "y": 260,
+     "at": 0.4,
+     "size": 80,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 239.25,
+   "t_end": 242.1
+  },
+  {
+   "id": "s052",
+   "strip_x": 7,
+   "vo": "First, a unit of account: a common yardstick for what things are worth, like Belet's silver shekel.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "1. measure",
+     "x": 520,
+     "y": 400,
+     "at": 0.6,
+     "size": 64,
+     "side": "a",
+     "life": 1
+    },
+    {
+     "type": "prop",
+     "kind": "tablet",
+     "x": 980,
+     "y": 460,
+     "at": 1.8,
+     "scale": 0.5
+    }
+   ],
+   "cues": [
+    {
+     "who": "c0",
+     "at": 0,
+     "pose": "point",
+     "face": -1
+    },
+    {
+     "who": "c0",
+     "at": 4.53,
+     "look": -1
+    }
+   ],
+   "t_start": 242.1,
+   "t_end": 249.35
+  },
+  {
+   "id": "s053",
+   "strip_x": 7,
+   "vo": "Second, a way to pay.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "2. spend",
+     "x": 520,
+     "y": 520,
+     "at": 0.3,
+     "size": 64,
+     "side": "a",
+     "life": 1
+    },
+    {
+     "type": "prop",
+     "kind": "coin",
+     "x": 980,
+     "y": 580,
+     "at": 0.8,
+     "scale": 0.6
+    }
+   ],
+   "cues": [],
+   "t_start": 249.35,
+   "t_end": 251.8
+  },
+  {
+   "id": "s054",
+   "strip_x": 7,
+   "vo": "Third, a way to store value for later.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "3. save",
+     "x": 520,
+     "y": 640,
+     "at": 0.3,
+     "size": 64,
+     "side": "a",
+     "life": 1
+    },
+    {
+     "type": "prop",
+     "kind": "cash",
+     "x": 980,
+     "y": 900,
+     "at": 0.8,
+     "scale": 1,
+     "h": 120,
+     "w": 160
+    }
+   ],
+   "cues": [],
+   "t_start": 251.8,
+   "t_end": 255.45
+  },
+  {
+   "id": "s055",
+   "strip_x": 7,
+   "vo": "Notice that the first job came first in history.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "c0",
+     "at": 0,
+     "pose": "point_up"
+    }
+   ],
+   "t_start": 255.45,
+   "t_end": 259.5
+  },
+  {
+   "id": "s056",
+   "strip_x": 7,
+   "vo": "People measured and recorded debts long before they had anything to hand over.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "measure first",
+     "x": 520,
+     "y": 860,
+     "at": 1.6,
+     "size": 58,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "c0",
+     "at": 0,
+     "pose": "explain"
+    }
+   ],
+   "t_start": 259.5,
+   "t_end": 265.15
+  },
+  {
+   "id": "s057",
+   "strip_x": 8,
+   "vo": "Coins show up much later.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "b"
+    },
+    {
+     "type": "prop",
+     "kind": "coin",
+     "x": 960,
+     "y": 520,
+     "at": 0.4,
+     "scale": 2.2
+    }
+   ],
+   "cues": [],
+   "transition_in": "ink_flood",
+   "counter": "630 BC",
+   "t_start": 265.15,
+   "t_end": 267.6
+  },
+  {
+   "id": "s058",
+   "strip_x": 8,
+   "vo": "The earliest known coins were made in Lydia, in what's now western Turkey, in the late six hundreds B C.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "Sardis area",
+     "x": 560,
+     "y": 280,
+     "at": 1.4,
+     "size": 72,
+     "side": "b",
+     "life": 1
+    },
+    {
+     "type": "note",
+     "text": "electrum: gold + silver",
+     "x": 1300,
+     "y": 860,
+     "at": 3.6,
+     "size": 56,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 267.6,
+   "t_end": 276.05
+  },
+  {
+   "id": "s059",
+   "strip_x": 8,
+   "vo": "That's well over a thousand years after Belet's clay tab.",
+   "elements": [
+    {
+     "type": "bars",
+     "rows": [
+      {
+       "label": "clay tabs",
+       "value": 2000,
+       "display": "~2000 BC",
+       "side": "a"
+      },
+      {
+       "label": "first coins",
+       "value": 630,
+       "display": "~630 BC",
+       "side": "b"
+      }
+     ],
+     "x": 600,
+     "y": 680,
+     "at": 0.6,
+     "width": 480,
+     "scale": 0.7
+    }
+   ],
+   "cues": [],
+   "t_start": 276.05,
+   "t_end": 280.5
+  },
+  {
+   "id": "s060",
+   "strip_x": 8,
+   "vo": "Coins were handy for paying strangers, travelers and, especially, soldiers.",
+   "elements": [
+    {
+     "type": "actor",
+     "who": "c1",
+     "x": 1600,
+     "y": 900,
+     "look": {
+      "skin": "#F0C8A0",
+      "hair": "#9C3D2E",
+      "hairStyle": "cap",
+      "shirt": "#9C3D2E",
+      "pants": "#3B4A5A"
+     },
+     "pose": "point",
+     "mood": "neutral",
+     "at": 0.6,
+     "scale": 1.1,
+     "face": -1
+    }
+   ],
+   "cues": [],
+   "t_start": 280.5,
+   "t_end": 284.95
+  },
+  {
+   "id": "s061",
+   "strip_x": 8,
+   "vo": "Someone you'll never see again can't carry a tab.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "strangers pay cash",
+     "x": 1300,
+     "y": 330,
+     "at": 0.6,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 284.95,
+   "t_end": 289
+  },
+  {
+   "id": "s062",
+   "strip_x": 9,
+   "vo": "Paper money came later still, and it started as a receipt.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "a"
+    },
+    {
+     "type": "prop",
+     "kind": "banknote",
+     "x": 960,
+     "y": 480,
+     "at": 0.4,
+     "scale": 1.4,
+     "text": "jiaozi",
+     "side": "b"
+    },
+    {
+     "type": "note",
+     "text": "Sichuan, China",
+     "x": 400,
+     "y": 280,
+     "at": 1.6,
+     "size": 62,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "counter": "1024",
+   "t_start": 289,
+   "t_end": 293.85
+  },
+  {
+   "id": "s063",
+   "strip_x": 9,
+   "vo": "About a thousand years ago, in Sichuan, in western China, the local coins were made of iron, and they were heavy.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "coin",
+     "x": 400,
+     "y": 760,
+     "at": 1.8,
+     "scale": 0.6
+    },
+    {
+     "type": "prop",
+     "kind": "coin",
+     "x": 520,
+     "y": 800,
+     "at": 2.2,
+     "scale": 0.6
+    },
+    {
+     "type": "prop",
+     "kind": "coin",
+     "x": 460,
+     "y": 860,
+     "at": 2.6,
+     "scale": 0.6
+    },
+    {
+     "type": "note",
+     "text": "11 kg a string",
+     "x": 1350,
+     "y": 860,
+     "at": 3.6,
+     "size": 56,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 293.85,
+   "t_end": 302.7
+  },
+  {
+   "id": "s064",
+   "strip_x": 9,
+   "vo": "Merchants started leaving their coins with deposit shops and carrying paper slips instead.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "deposit slip",
+     "x": 1350,
+     "y": 300,
+     "at": 1.8,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 302.7,
+   "t_end": 308.35
+  },
+  {
+   "id": "s065",
+   "strip_x": 9,
+   "vo": "In ten twenty-four, the Song government took over and issued the first official paper money, called jiaozi.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "STATE ISSUE",
+     "x": 1350,
+     "y": 640,
+     "at": 2.4,
+     "side": "a",
+     "rotate": -6
+    }
+   ],
+   "cues": [],
+   "t_start": 308.35,
+   "t_end": 315.6
+  },
+  {
+   "id": "s066",
+   "strip_x": 9,
+   "vo": "A banknote, in other words, began as an IOU for coins sitting somewhere else.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "a promise",
+     "x": 960,
+     "y": 860,
+     "at": 1.6,
+     "size": 66,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "hold": true,
+   "t_start": 315.6,
+   "t_end": 321.65
+  },
+  {
+   "id": "s067",
+   "strip_x": 10,
+   "vo": "Here's how little money depends on the object itself.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "prop",
+     "kind": "rai",
+     "x": 1150,
+     "y": 900,
+     "at": 0.4,
+     "scale": 1.3
+    },
+    {
+     "type": "note",
+     "text": "Yap, Micronesia",
+     "x": 400,
+     "y": 280,
+     "at": 0.8,
+     "size": 62,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "transition_in": "fold",
+   "counter": "1900s",
+   "t_start": 321.65,
+   "t_end": 325.7
+  },
+  {
+   "id": "s068",
+   "strip_x": 10,
+   "vo": "On the Pacific island of Yap, people used giant stone discs called rai.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "limestone",
+     "x": 1150,
+     "y": 260,
+     "at": 1.6,
+     "size": 80,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 325.7,
+   "t_end": 331.35
+  },
+  {
+   "id": "s069",
+   "strip_x": 10,
+   "vo": "The stone was quarried on islands hundreds of miles away and brought back by canoe.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "Palau -> Yap",
+     "x": 400,
+     "y": 400,
+     "at": 2,
+     "size": 60,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 331.35,
+   "t_end": 337.8
+  },
+  {
+   "id": "s070",
+   "strip_x": 10,
+   "vo": "Some were so big that nobody ever moved them.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "too heavy to move",
+     "x": 400,
+     "y": 520,
+     "at": 0.6,
+     "size": 58,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 337.8,
+   "t_end": 341.85
+  },
+  {
+   "id": "s071",
+   "strip_x": 10,
+   "vo": "When one changed owners, it stayed exactly where it was.",
+   "elements": [],
+   "cues": [],
+   "hold": true,
+   "t_start": 341.85,
+   "t_end": 346.3
+  },
+  {
+   "id": "s072",
+   "strip_x": 10,
+   "vo": "Everyone just remembered that it now belonged to someone else.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "everyone remembers",
+     "x": 400,
+     "y": 640,
+     "at": 1.4,
+     "size": 58,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 346.3,
+   "t_end": 350.75
+  },
+  {
+   "id": "s073",
+   "strip_x": 11,
+   "vo": "One story goes that a stone was lost at sea in a storm on the way to the island.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "a"
+    },
+    {
+     "type": "prop",
+     "kind": "rai",
+     "x": 960,
+     "y": 1100,
+     "at": 0.3,
+     "scale": 0.9
+    },
+    {
+     "type": "note",
+     "text": "sank",
+     "x": 400,
+     "y": 300,
+     "at": 2.4,
+     "size": 62,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 350.75,
+   "t_end": 358.8,
+   "hold": true
+  },
+  {
+   "id": "s074",
+   "strip_x": 11,
+   "vo": "Nobody ever saw it again, and everyone agreed it was still good money.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "STILL VALID",
+     "x": 1300,
+     "y": 600,
+     "at": 2.2,
+     "side": "a",
+     "rotate": -6
+    }
+   ],
+   "cues": [],
+   "t_start": 358.8,
+   "t_end": 364.45
+  },
+  {
+   "id": "s075",
+   "strip_x": 11,
+   "vo": "Its owner stayed rich.",
+   "elements": [],
+   "cues": [],
+   "hold": true,
+   "t_start": 364.45,
+   "t_end": 366.5
+  },
+  {
+   "id": "s076",
+   "strip_x": 11,
+   "vo": "Milton Friedman, one of the twentieth century's most famous economists, wrote about Yap for exactly this reason.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "Hoover essay, 1991",
+     "x": 400,
+     "y": 860,
+     "at": 2.2,
+     "size": 58,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 366.5,
+   "t_end": 373.75
+  },
+  {
+   "id": "s077",
+   "strip_x": 11,
+   "vo": "Money is less a thing than a shared record of who owns what.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "a shared ledger",
+     "x": 960,
+     "y": 300,
+     "at": 1,
+     "size": 70,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 373.75,
+   "t_end": 379.4
+  },
+  {
+   "id": "s078",
+   "strip_x": 12,
+   "vo": "England ran part of its government on the same idea.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "b"
+    },
+    {
+     "type": "prop",
+     "kind": "tally",
+     "x": 960,
+     "y": 480,
+     "at": 0.4,
+     "scale": 1.6,
+     "side": "a"
+    },
+    {
+     "type": "note",
+     "text": "Exchequer tally",
+     "x": 960,
+     "y": 260,
+     "at": 1.6,
+     "size": 66,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "transition_in": "ink_flood",
+   "counter": "1100s",
+   "t_start": 379.4,
+   "t_end": 383.85
+  },
+  {
+   "id": "s079",
+   "strip_x": 12,
+   "vo": "From at least the twelfth century, the royal Exchequer recorded debts and payments on notched willow sticks called tallies.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "notches = pounds, shillings, pence",
+     "x": 960,
+     "y": 760,
+     "at": 3.6,
+     "size": 56,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 383.85,
+   "t_end": 391.9
+  },
+  {
+   "id": "s080",
+   "strip_x": 12,
+   "vo": "The stick was split down the middle, and each side kept a half.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "two halves",
+     "x": 520,
+     "y": 860,
+     "at": 0.8,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 391.9,
+   "t_end": 397.55
+  },
+  {
+   "id": "s081",
+   "strip_x": 12,
+   "vo": "To prove a debt, you fit the halves back together.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "MATCH",
+     "x": 1400,
+     "y": 860,
+     "at": 1.4,
+     "side": "a",
+     "rotate": -6
+    }
+   ],
+   "cues": [],
+   "t_start": 397.55,
+   "t_end": 402
+  },
+  {
+   "id": "s082",
+   "strip_x": 12,
+   "vo": "The system wasn't retired until eighteen twenty-six.",
+   "elements": [],
+   "cues": [],
+   "counter": "1826",
+   "t_start": 402,
+   "t_end": 405.25
+  },
+  {
+   "id": "s083",
+   "strip_x": 13,
+   "vo": "Then, in October eighteen thirty-four, officials ordered two cartloads of old tally sticks burned in the stoves under the House of Lords.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "prop",
+     "kind": "building",
+     "x": 960,
+     "y": 900,
+     "at": 0.3,
+     "scale": 1
+    },
+    {
+     "type": "prop",
+     "kind": "tally",
+     "x": 520,
+     "y": 860,
+     "at": 1.4,
+     "scale": 0.6
+    },
+    {
+     "type": "prop",
+     "kind": "tally",
+     "x": 560,
+     "y": 820,
+     "at": 1.8,
+     "scale": 0.6
+    },
+    {
+     "type": "note",
+     "text": "willow sticks",
+     "x": 400,
+     "y": 500,
+     "at": 3.4,
+     "size": 62,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "counter": "1834",
+   "t_start": 405.25,
+   "t_end": 414.5,
+   "hold": true
+  },
+  {
+   "id": "s084",
+   "strip_x": 13,
+   "vo": "The fire got out of control and destroyed most of the old Houses of Parliament.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "BLAZE",
+     "x": 960,
+     "y": 380,
+     "at": 0.6,
+     "side": "b",
+     "rotate": -6
+    },
+    {
+     "type": "note",
+     "text": "16 Oct. 1834",
+     "x": 1400,
+     "y": 330,
+     "at": 2.4,
+     "size": 58,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 414.5,
+   "t_end": 420.95
+  },
+  {
+   "id": "s085",
+   "strip_x": 13,
+   "vo": "Westminster Hall survived.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "one hall saved",
+     "x": 1400,
+     "y": 330,
+     "at": 0.6,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 420.95,
+   "t_end": 422.65
+  },
+  {
+   "id": "s086",
+   "strip_x": 13,
+   "vo": "Debt records, once again, turned out to be the heart of the system.",
+   "elements": [],
+   "cues": [],
+   "hold": true,
+   "t_start": 422.65,
+   "t_end": 428.3
+  },
+  {
+   "id": "s087",
+   "strip_x": 14,
+   "vo": "To be fair to Adam Smith, barter does happen.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "prisoner",
+     "x": 560,
+     "y": 900,
+     "look": {
+      "skin": "#F0C8A0",
+      "hair": "#6B4A32",
+      "hairStyle": "short",
+      "shirt": "#5E6B5A",
+      "pants": "#4A4F45"
+     },
+     "pose": "think",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.5,
+     "face": 1
+    },
+    {
+     "type": "note",
+     "text": "in fairness",
+     "x": 1150,
+     "y": 300,
+     "at": 0.8,
+     "size": 62,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "transition_in": "fold",
+   "counter": "1944",
+   "t_start": 428.3,
+   "t_end": 432.35
+  },
+  {
+   "id": "s088",
+   "strip_x": 14,
+   "vo": "It shows up between strangers who don't trust each other, and when the usual money breaks down.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "prisoner",
+     "at": 0,
+     "pose": "explain"
+    },
+    {
+     "who": "prisoner",
+     "at": 3.62,
+     "look": -1
+    }
+   ],
+   "t_start": 432.35,
+   "t_end": 439.6
+  },
+  {
+   "id": "s089",
+   "strip_x": 14,
+   "vo": "During the Second World War, an economist named R. A. Radford was held in a prisoner of war camp.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "POW camp, WWII",
+     "x": 1150,
+     "y": 400,
+     "at": 2.2,
+     "size": 60,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "prisoner",
+     "at": 5.12,
+     "look": -1
+    }
+   ],
+   "t_start": 439.6,
+   "t_end": 447.65
+  },
+  {
+   "id": "s090",
+   "strip_x": 14,
+   "vo": "The prisoners got Red Cross parcels with food and cigarettes, and they started trading.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "box",
+     "x": 1250,
+     "y": 900,
+     "at": 0.8,
+     "scale": 0.6
+    },
+    {
+     "type": "actor",
+     "who": "prisoner2",
+     "x": 1550,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#1B1410",
+      "hairStyle": "short",
+      "shirt": "#5E6B5A",
+      "pants": "#4A4F45"
+     },
+     "pose": "relaxed",
+     "mood": "neutral",
+     "at": 1.4,
+     "scale": 1.4,
+     "face": -1
+    }
+   ],
+   "cues": [
+    {
+     "who": "prisoner",
+     "at": 2.6,
+     "pose": "point",
+     "face": 1
+    }
+   ],
+   "t_start": 447.65,
+   "t_end": 453.7
+  },
+  {
+   "id": "s091",
+   "strip_x": 14,
+   "vo": "Cheese for jam, chocolate for biscuits.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "swap swap swap",
+     "x": 1150,
+     "y": 330,
+     "at": 0.4,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "prisoner2",
+     "at": 0,
+     "pose": "open_hands"
+    }
+   ],
+   "t_start": 453.7,
+   "t_end": 456.55
+  },
+  {
+   "id": "s092",
+   "strip_x": 14,
+   "vo": "But almost immediately, cigarettes became money.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "CURRENCY",
+     "x": 980,
+     "y": 640,
+     "at": 0.6,
+     "side": "b",
+     "rotate": -6
+    }
+   ],
+   "cues": [
+    {
+     "who": "prisoner",
+     "at": 0,
+     "pose": "point_up"
+    }
+   ],
+   "t_start": 456.55,
+   "t_end": 459.4
+  },
+  {
+   "id": "s093",
+   "strip_x": 14,
+   "vo": "Prices were quoted in cigarettes, and the camp's prices rose and fell with the cigarette supply.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "cheese: 7 cigs",
+     "x": 1150,
+     "y": 420,
+     "at": 1.2,
+     "size": 60,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "prisoner2",
+     "at": 0,
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "prisoner",
+     "at": 4.03,
+     "look": 1
+    }
+   ],
+   "t_start": 459.4,
+   "t_end": 466.25
+  },
+  {
+   "id": "s094",
+   "strip_x": 14,
+   "vo": "Radford published what he saw in nineteen forty-five, and it's still taught in economics classes.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "Economica, 1945",
+     "x": 400,
+     "y": 960,
+     "at": 2,
+     "size": 54,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "prisoner",
+     "at": 4.22,
+     "look": -1
+    }
+   ],
+   "t_start": 466.25,
+   "t_end": 472.7
+  },
+  {
+   "id": "s095",
+   "strip_x": 14,
+   "vo": "Notice what happened, though.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "prisoner",
+     "at": 0,
+     "pose": "think"
+    }
+   ],
+   "t_start": 472.7,
+   "t_end": 474.75
+  },
+  {
+   "id": "s096",
+   "strip_x": 14,
+   "vo": "Even here, people who knew how money worked reached for it almost right away.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "prisoner",
+     "at": 0,
+     "pose": "point",
+     "face": 1
+    },
+    {
+     "who": "prisoner",
+     "at": 3.03,
+     "look": -1
+    }
+   ],
+   "t_start": 474.75,
+   "t_end": 480.8
+  },
+  {
+   "id": "s097",
+   "strip_x": 14,
+   "vo": "Barter wasn't a stage that humanity passed through.",
+   "elements": [],
+   "cues": [],
+   "hold": true,
+   "t_start": 480.8,
+   "t_end": 484.45
+  },
+  {
+   "id": "s098",
+   "strip_x": 14,
+   "vo": "It's what people fall back on when money fails, and they get back to money fast.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "fallback, not origin",
+     "x": 700,
+     "y": 960,
+     "at": 1.6,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "prisoner",
+     "at": 4.23,
+     "look": -1
+    }
+   ],
+   "t_start": 484.45,
+   "t_end": 491.3
+  },
+  {
+   "id": "s099",
+   "strip_x": 15,
+   "vo": "It happened on a huge scale in Russia in the nineteen nineties.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "b"
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "prop",
+     "kind": "building",
+     "x": 420,
+     "y": 900,
+     "at": 0.2,
+     "scale": 0.75
+    },
+    {
+     "type": "prop",
+     "kind": "building",
+     "x": 1450,
+     "y": 900,
+     "at": 0.5,
+     "scale": 0.75
+    },
+    {
+     "type": "note",
+     "text": "post-Soviet",
+     "x": 960,
+     "y": 260,
+     "at": 0.8,
+     "size": 66,
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "counter": "1998",
+   "t_start": 491.3,
+   "t_end": 496.55
+  },
+  {
+   "id": "s100",
+   "strip_x": 15,
+   "vo": "After the Soviet Union collapsed, cash was scarce and inflation was high, so companies started paying each other in goods.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "box",
+     "x": 820,
+     "y": 900,
+     "at": 2,
+     "scale": 0.7
+    },
+    {
+     "type": "prop",
+     "kind": "box",
+     "x": 1060,
+     "y": 900,
+     "at": 2.6,
+     "scale": 0.7
+    },
+    {
+     "type": "note",
+     "text": "pay in products",
+     "x": 960,
+     "y": 400,
+     "at": 3.4,
+     "size": 60,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 496.55,
+   "t_end": 505
+  },
+  {
+   "id": "s101",
+   "strip_x": 15,
+   "vo": "Barter rose from about five percent of industrial sales in nineteen ninety-two to nearly fifty-five percent by nineteen ninety-eight.",
+   "elements": [
+    {
+     "type": "bars",
+     "rows": [
+      {
+       "label": "1992",
+       "value": 5,
+       "display": "~5%",
+       "side": "a"
+      },
+      {
+       "label": "1998",
+       "value": 55,
+       "display": "~55%",
+       "side": "b"
+      }
+     ],
+     "x": 620,
+     "y": 480,
+     "at": 1.4,
+     "width": 520,
+     "scale": 0.8
+    }
+   ],
+   "cues": [],
+   "t_start": 505,
+   "t_end": 513.05,
+   "hold": true
+  },
+  {
+   "id": "s102",
+   "strip_x": 15,
+   "vo": "Some factory workers were even handed the things their factory made instead of wages.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "paid in goods",
+     "x": 960,
+     "y": 860,
+     "at": 1.4,
+     "size": 60,
+     "side": "b",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 513.05,
+   "t_end": 519.1
+  },
+  {
+   "id": "s103",
+   "strip_x": 15,
+   "vo": "It was slow, messy and hard to tax, and it shrank again once money became reliable.",
+   "elements": [],
+   "cues": [],
+   "hold": true,
+   "t_start": 519.1,
+   "t_end": 525.95
+  },
+  {
+   "id": "s104",
+   "strip_x": 16,
+   "vo": "Defenders of the textbook story make a fair point too.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "a"
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "c3",
+     "x": 560,
+     "y": 900,
+     "look": {
+      "skin": "#D4A27A",
+      "hair": "#6B6B6B",
+      "hairStyle": "short",
+      "shirt": "#5E8C61",
+      "pants": "#4A3B2F"
+     },
+     "pose": "arms_crossed",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.45,
+     "face": 1
+    },
+    {
+     "type": "actor",
+     "who": "c2",
+     "x": 1350,
+     "y": 900,
+     "look": {
+      "skin": "#E8B98F",
+      "hair": "#C9A24B",
+      "hairStyle": "long",
+      "shirt": "#7A6FAE",
+      "pants": "#3B4A5A"
+     },
+     "pose": "arms_crossed",
+     "mood": "neutral",
+     "at": 0.3,
+     "scale": 1.45,
+     "face": -1
+    }
+   ],
+   "cues": [],
+   "t_start": 525.95,
+   "t_end": 530.4
+  },
+  {
+   "id": "s105",
+   "strip_x": 16,
+   "vo": "Smith's tale explains why money is useful, even if it doesn't describe how money actually started.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "why, not how",
+     "x": 960,
+     "y": 300,
+     "at": 2,
+     "size": 66,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "c3",
+     "at": 0,
+     "pose": "explain"
+    },
+    {
+     "who": "c3",
+     "at": 4.43,
+     "look": 1
+    }
+   ],
+   "t_start": 530.4,
+   "t_end": 537.25
+  },
+  {
+   "id": "s106",
+   "strip_x": 16,
+   "vo": "Both things can be true: barter is clumsy, and that's exactly why people rarely relied on it.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "c2",
+     "at": 0,
+     "pose": "point",
+     "face": -1
+    },
+    {
+     "who": "c3",
+     "at": 2.6,
+     "pose": "shrug"
+    },
+    {
+     "who": "c3",
+     "at": 4.92,
+     "look": 1
+    }
+   ],
+   "t_start": 537.25,
+   "t_end": 544.5
+  },
+  {
+   "id": "s107",
+   "strip_x": 17,
+   "vo": "Which brings us to your own money.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "actor",
+     "who": "saver",
+     "x": 560,
+     "y": 900,
+     "look": {
+      "skin": "#8D5A3B",
+      "hair": "#1B1410",
+      "hairStyle": "bun",
+      "shirt": "#3E7C7B",
+      "pants": "#2F3B52"
+     },
+     "pose": "phone",
+     "mood": "neutral",
+     "at": 0,
+     "scale": 1.55,
+     "face": 1,
+     "holding": "phone"
+    },
+    {
+     "type": "prop",
+     "kind": "phone",
+     "x": 1050,
+     "y": 500,
+     "at": 0.4,
+     "scale": 1.4,
+     "text": "$2,400"
+    }
+   ],
+   "cues": [],
+   "transition_in": "ink_flood",
+   "counter": "2026",
+   "t_start": 544.5,
+   "t_end": 547.75
+  },
+  {
+   "id": "s108",
+   "strip_x": 17,
+   "vo": "Most of it probably isn't cash.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "not paper",
+     "x": 1350,
+     "y": 300,
+     "at": 0.6,
+     "size": 62,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "saver",
+     "at": 0,
+     "pose": "point",
+     "face": 1
+    }
+   ],
+   "t_start": 547.75,
+   "t_end": 550.6
+  },
+  {
+   "id": "s109",
+   "strip_x": 17,
+   "vo": "It's a number in a bank's records.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "digits",
+     "x": 1350,
+     "y": 400,
+     "at": 0.4,
+     "size": 62,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 550.6,
+   "t_end": 553.85
+  },
+  {
+   "id": "s110",
+   "strip_x": 17,
+   "vo": "In twenty fourteen, the Bank of England explained that most money in the modern economy takes the form of bank deposits.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "Quarterly Bulletin",
+     "x": 1100,
+     "y": 860,
+     "at": 2.4,
+     "size": 56,
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "saver",
+     "at": 0,
+     "pose": "think"
+    },
+    {
+     "who": "saver",
+     "at": 5.62,
+     "look": 1
+    }
+   ],
+   "counter": "2014",
+   "t_start": 553.85,
+   "t_end": 562.7
+  },
+  {
+   "id": "s111",
+   "strip_x": 17,
+   "vo": "And most of those deposits are created when commercial banks make loans.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "NEW MONEY",
+     "x": 1050,
+     "y": 820,
+     "at": 1.4,
+     "side": "b",
+     "rotate": -6
+    }
+   ],
+   "cues": [],
+   "t_start": 562.7,
+   "t_end": 567.95
+  },
+  {
+   "id": "s112",
+   "strip_x": 17,
+   "vo": "When a bank lends you money, it simply types a new balance into your account.",
+   "elements": [
+    {
+     "type": "note",
+     "text": "+$10,000",
+     "x": 1450,
+     "y": 560,
+     "at": 1.6,
+     "size": 60,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [
+    {
+     "who": "saver",
+     "at": 0,
+     "pose": "phone_shock",
+     "mood": "surprised"
+    },
+    {
+     "who": "saver",
+     "at": 4.03,
+     "look": 1
+    }
+   ],
+   "counter": "2026",
+   "t_start": 567.95,
+   "t_end": 574.4
+  },
+  {
+   "id": "s113",
+   "strip_x": 17,
+   "vo": "So money today works a lot like it did in Belet's tavern.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "saver",
+     "at": 0,
+     "pose": "relaxed",
+     "mood": "happy"
+    },
+    {
+     "who": "saver",
+     "at": 2.62,
+     "look": -1
+    }
+   ],
+   "t_start": 574.4,
+   "t_end": 579.65
+  },
+  {
+   "id": "s114",
+   "strip_x": 18,
+   "vo": "It isn't really a shiny coin that you swap for bread.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "sheet",
+     "x": 960,
+     "y": 540,
+     "w": 1720,
+     "h": 880,
+     "rotate": -1,
+     "at": 0,
+     "side": "b"
+    },
+    {
+     "type": "prop",
+     "kind": "ground",
+     "x": 960,
+     "y": 900,
+     "w": 1640,
+     "at": 0.1
+    },
+    {
+     "type": "prop",
+     "kind": "bread",
+     "x": 560,
+     "y": 560,
+     "at": 0.3,
+     "scale": 1
+    },
+    {
+     "type": "prop",
+     "kind": "coin",
+     "x": 820,
+     "y": 560,
+     "at": 0.8,
+     "scale": 0.8
+    }
+   ],
+   "cues": [],
+   "transition_in": "fold",
+   "t_start": 579.65,
+   "t_end": 584.5
+  },
+  {
+   "id": "s115",
+   "strip_x": 18,
+   "vo": "It's a record of who owes what, kept by someone everyone trusts.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "tablet",
+     "x": 1350,
+     "y": 520,
+     "at": 0.6,
+     "scale": 0.9
+    },
+    {
+     "type": "note",
+     "text": "a ledger",
+     "x": 1350,
+     "y": 280,
+     "at": 1.6,
+     "size": 66,
+     "side": "a",
+     "life": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 584.5,
+   "t_end": 589.75
+  },
+  {
+   "id": "s116",
+   "strip_x": 18,
+   "vo": "The clay became paper, then digits.",
+   "elements": [
+    {
+     "type": "prop",
+     "kind": "phone",
+     "x": 1650,
+     "y": 560,
+     "at": 0.6,
+     "scale": 0.8,
+     "text": "$"
+    }
+   ],
+   "cues": [],
+   "t_start": 589.75,
+   "t_end": 592.6
+  },
+  {
+   "id": "s117",
+   "strip_x": 18,
+   "vo": "The baker swapping bread for meat makes a nice story.",
+   "elements": [
+    {
+     "type": "actor",
+     "who": "baker",
+     "x": 760,
+     "y": 900,
+     "look": {
+      "skin": "#F0C8A0",
+      "hair": "#C9A24B",
+      "hairStyle": "cap",
+      "shirt": "#FBF8F1",
+      "pants": "#3B4A5A"
+     },
+     "pose": "relaxed",
+     "mood": "neutral",
+     "at": 0.3,
+     "scale": 1.3,
+     "face": 1
+    }
+   ],
+   "cues": [],
+   "t_start": 592.6,
+   "t_end": 597.05
+  },
+  {
+   "id": "s118",
+   "strip_x": 18,
+   "vo": "But the first money wasn't a trade at all.",
+   "elements": [],
+   "cues": [
+    {
+     "who": "baker",
+     "at": 0,
+     "pose": "shrug"
+    }
+   ],
+   "hold": true,
+   "t_start": 597.05,
+   "t_end": 601.1
+  },
+  {
+   "id": "s119",
+   "strip_x": 18,
+   "vo": "It was a tab.",
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "IOU",
+     "x": 1150,
+     "y": 800,
+     "at": 0.4,
+     "side": "a",
+     "rotate": -6
+    }
+   ],
+   "cues": [
+    {
+     "who": "baker",
+     "at": 0,
+     "pose": "point",
+     "face": 1
+    }
+   ],
+   "hold": true,
+   "camera": {
+    "zoom": 1.2,
+    "focus": [
+     1100,
+     600
+    ]
+   },
+   "t_start": 601.1,
+   "t_end": 603.15
+  }
+ ]
+}

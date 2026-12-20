@@ -314,6 +314,58 @@ export const Prop: React.FC<P<PropEl>> = ({el, f, pal}) => {
         <InkPath d="M-140,-236 V-12 M0,-236 V-12 M140,-236 V-12" p={prog(f, 8, 10)} ink={pal.ink} w={2.5} />
       </>
     );
+  } else if (el.kind === 'tablet') {
+    // a clay cuneiform tablet, centred; wedge marks in rows
+    shapes = (
+      <>
+        <InkPath d="M-120,-150 Q-130,0 -120,150 Q0,162 120,150 Q130,0 120,-150 Q0,-162 -120,-150 Z" p={p} ink={pal.ink} fill="#C9A06B" fillP={fill} />
+        {Array.from({length: 7}, (_, r) => (
+          <g key={r} opacity={prog(f, 6 + r * 2, 6)}>
+            {Array.from({length: 6}, (__, c) => (
+              <path key={c} d={`M${-88 + c * 32 + ((r * 7) % 9)},${-112 + r * 36} l14,6 l-14,6 Z`} fill={pal.ink} opacity={0.7} />
+            ))}
+          </g>
+        ))}
+      </>
+    );
+  } else if (el.kind === 'tally') {
+    // a notched willow tally stick, split into stock and foil
+    const split = prog(f, 20, 16, Easing.inOut(Easing.cubic)) * (el.side ? 40 : 0);
+    shapes = (
+      <>
+        <InkPath d={`M-260,${-28 - split} H220 L260,${-14 - split} L220,${0 - split} H-260 Z`} p={p} ink={pal.ink} fill="#D9C08A" fillP={fill} />
+        <InkPath d={`M-260,${4 + split} H120 V${32 + split} H-260 Z`} p={prog(f, 6, 10)} ink={pal.ink} fill="#CDB07A" fillP={fill} />
+        {[-200, -160, -120, -60, -20, 40].map((x, i) => (
+          <path key={i} d={`M${x},${-28 - split} l10,${i % 3 === 0 ? 30 : 18} l10,${i % 3 === 0 ? -30 : -18}`} fill="none" stroke={pal.ink} strokeWidth={3} opacity={prog(f, 10 + i * 2, 5)} />
+        ))}
+      </>
+    );
+  } else if (el.kind === 'rai') {
+    // Yap stone money: a big limestone disc with a hole, base on the ground line
+    shapes = (
+      <>
+        <InkPath d={`${circle(0, -230, 230)} ${circle(0, -230, 48)}`} p={p} ink={pal.ink} fill="#D8D2C2" fillP={fill} />
+        <circle cx={0} cy={-230} r={48} fill="#F3EEE3" opacity={fill} />
+        <InkPath d={circle(0, -230, 48)} p={prog(f, 8, 8)} ink={pal.ink} w={3} />
+        <path d="M-150,-330 q30,-20 60,-10 M90,-120 q30,10 50,-10" stroke={pal.ink} strokeWidth={2.5} fill="none" opacity={0.45 * fill} />
+      </>
+    );
+  } else if (el.kind === 'jar') {
+    // a clay beer jar, base on the ground line
+    shapes = (
+      <>
+        <InkPath d="M-60,0 Q-110,-90 -80,-170 Q-60,-200 -40,-206 V-240 H40 V-206 Q60,-200 80,-170 Q110,-90 60,0 Z" p={p} ink={pal.ink} fill="#B5643C" fillP={fill} />
+        <InkPath d="M-90,-120 Q0,-104 90,-120" p={prog(f, 8, 6)} ink={pal.ink} w={3} />
+      </>
+    );
+  } else if (el.kind === 'bread') {
+    // a round loaf, centred
+    shapes = (
+      <>
+        <InkPath d="M-130,40 Q-140,-70 0,-80 Q140,-70 130,40 Z" p={p} ink={pal.ink} fill="#D9A45B" fillP={fill} />
+        <InkPath d="M-70,-40 l30,30 M-10,-50 l30,30 M50,-40 l30,30" p={prog(f, 8, 8)} ink={pal.ink} w={3} />
+      </>
+    );
   } else if (el.kind === 'banknote') {
     // a paper note centred on its middle; side 'a' = greenback green, 'b' = red bank note, none = cream
     const paper = el.side === 'a' ? '#A9C29A' : el.side === 'b' ? '#E2B8A6' : '#EFE3C6';
