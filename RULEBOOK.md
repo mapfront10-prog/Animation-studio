@@ -100,6 +100,8 @@ Every video uses this cast: Zara (host), Dex (reporter) and Scout (drone). Don't
    - a rising whir for zoom
 5. **Sound mix:** soft background music under the voice, with light sound effects on pops and counts. The voice always stays on top.
 
+**Current setup (Dec 20, 2026):** voices come from Deepgram. Zara and Dex each get their own Aura-2 voice. Deepgram can't act emotion, so for now the emotion tags are carried by the faces, the captions and how the lines are written. Switching to an emotional voice service such as ElevenLabs would close this gap.
+
 ## 5. Captions
 
 1. **Burned-in captions on every spoken line.**
