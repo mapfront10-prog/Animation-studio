@@ -3,6 +3,8 @@ name: animation-studio
 description: Direct a full animated video (60 s to 15 min) from a topic, script or voiceover using this repo's pipeline and style packs. Use when asked to make an animated video, explainer, or animation in any of the repo's styles.
 ---
 
+> **Read `RULEBOOK.md` first.** Since Dec 20, 2026 every Map Front video follows it (cast: Zara, Dex, Scout; no jointed puppets, no paper-card slides, two acted voices, captions, real sources). Where this file or a pack guide disagrees, the rulebook wins.
+
 # Animation Studio: director skill
 
 You are the director. This repo turns a topic, a script, or a finished voiceover into a rendered MP4. One shared pipeline, one style pack per look. Read this file first, then the SKILL.md of the pack you choose.
