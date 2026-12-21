@@ -1,0 +1,4779 @@
+{
+  "format": "mapfront",
+  "composition": "MapFront",
+  "title": "Warren Buffett's Whole Life on One Line",
+  "fps": 30,
+  "voices": {
+    "zara": "aura-2-thalia-en",
+    "dex": "aura-2-apollo-en"
+  },
+  "gap": 0.28,
+  "music_file": "music/mapfront-bed.mp3",
+  "music_volume": 0.07,
+  "scenes": [
+    {
+      "id": "L001",
+      "speaker": "zara",
+      "emotion": "curious",
+      "vo": "This line is one man's money, from the day he was born to age ninety-six.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 96,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0.1,
+              "draw": 3.2,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "from": 0,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$157.5B",
+              "markSide": "left"
+            }
+          ]
+        },
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.07
+            ],
+            "to": [
+              960,
+              560,
+              1.1
+            ]
+          },
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 96,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0,
+              "draw": 3.2,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "from": 96,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$157.5B",
+              "markSide": "left",
+              "instant": true
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 0,
+      "t_end": 6.09
+    },
+    {
+      "id": "L002",
+      "speaker": "zara",
+      "emotion": "serious",
+      "vo": "For his first fifty years, it looks almost flat.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1
+            ],
+            "to": [
+              700,
+              700,
+              1.25
+            ]
+          },
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 96,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0.1,
+              "draw": 2,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "band": [
+                0,
+                50
+              ],
+              "bandLabel": "FIRST 50 YEARS"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 6.09,
+      "t_end": 9.85
+    },
+    {
+      "id": "L003",
+      "speaker": "dex",
+      "emotion": "skeptical",
+      "vo": "Wait. The most famous investor in history was barely rich until fifty?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 9.85,
+      "t_end": 14.78
+    },
+    {
+      "id": "L004",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "He was rich. But about ninety-nine percent of his fortune came after his fiftieth birthday.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "AFTER AGE 50",
+              "num": "99%",
+              "x": 1250,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#556B2F"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: MORGAN HOUSEL, THE PSYCHOLOGY OF MONEY · 2020",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              1130,
+              470,
+              1.14
+            ],
+            "to": [
+              1130,
+              470,
+              1.18
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "AFTER AGE 50",
+              "num": "99%",
+              "x": 1250,
+              "y": 430,
+              "at": 0,
+              "align": "left",
+              "color": "#556B2F",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: MORGAN HOUSEL, THE PSYCHOLOGY OF MONEY · 2020",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 14.78,
+      "t_end": 20.86
+    },
+    {
+      "id": "L005",
+      "speaker": "zara",
+      "emotion": "warm",
+      "vo": "This is Warren Buffett's line. He died on December first, 2026, at ninety-six.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "map-us",
+          "cam": "push",
+          "focus": [
+            760,
+            460
+          ],
+          "opts": {
+            "highlight": {
+              "Nebraska": "#A9B97C"
+            }
+          },
+          "cast": [
+            {
+              "who": "scout",
+              "x": 1500,
+              "y": 260,
+              "state": "patrol",
+              "scale": 1,
+              "to": [
+                1250,
+                330
+              ]
+            }
+          ],
+          "items": [
+            {
+              "kind": "pin",
+              "lon": -95.94,
+              "lat": 41.26,
+              "at": 0.4,
+              "side": "right",
+              "label": "OMAHA"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: BERKSHIRE HATHAWAY · DEC 1, 2026",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 5.03,
+      "t_start": 20.86,
+      "t_end": 26.17
+    },
+    {
+      "id": "L006",
+      "speaker": "zara",
+      "emotion": "warm",
+      "vo": "I'm Zara. This is Dex. And today we follow that line, one age at a time.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 620,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "dex",
+              "x": 1300,
+              "y": 905,
+              "scale": 1
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.15
+            ],
+            "to": [
+              960,
+              560,
+              1.2
+            ]
+          },
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 620,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "dex",
+              "x": 1300,
+              "y": 905,
+              "scale": 1
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 26.17,
+      "t_end": 32.65
+    },
+    {
+      "id": "L007",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "One line, one life. Let's find out where it bends.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "pull",
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 620,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "dex",
+              "x": 1300,
+              "y": 905,
+              "scale": 1,
+              "face": "asking"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 32.65,
+      "t_end": 36.8
+    },
+    {
+      "id": "L008",
+      "speaker": "zara",
+      "emotion": "warm",
+      "vo": "Let's go to the map.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "briefing"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.94,
+      "t_start": 36.8,
+      "t_end": 39.01
+    },
+    {
+      "id": "L009",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "Omaha, Nebraska. Buffett is born here in 1930.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "map-us",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1
+            ],
+            "to": [
+              880,
+              470,
+              1.6
+            ]
+          },
+          "opts": {
+            "highlight": {
+              "Nebraska": "#A9B97C"
+            }
+          },
+          "cast": [
+            {
+              "who": "scout",
+              "x": 1700,
+              "y": 200,
+              "state": "zoom",
+              "scale": 1,
+              "to": [
+                1180,
+                300
+              ]
+            }
+          ],
+          "items": [
+            {
+              "kind": "pin",
+              "lon": -95.94,
+              "lat": 41.26,
+              "at": 0.3,
+              "side": "right",
+              "label": "OMAHA · 1930"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 39.01,
+      "t_end": 42.39
+    },
+    {
+      "id": "L010",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "At six, he buys packs of gum from his grandfather's grocery store and sells them door to door.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "store",
+          "cam": "push",
+          "opts": {
+            "sign": "BUFFETT & SON"
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "gum",
+              "x": 960,
+              "y": 700,
+              "at": 0.8,
+              "scale": 1.3,
+              "anim": "drop"
+            },
+            {
+              "kind": "chip",
+              "text": "BUFFETT & SON · OMAHA",
+              "x": 48,
+              "y": 44,
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "store",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "opts": {
+            "sign": "BUFFETT & SON"
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "gum",
+              "x": 960,
+              "y": 700,
+              "at": 0,
+              "scale": 1.3,
+              "anim": "drop",
+              "instant": true
+            },
+            {
+              "kind": "chip",
+              "text": "BUFFETT & SON · OMAHA",
+              "x": 48,
+              "y": 44,
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3.6
+        }
+      ],
+      "vo_len": 6.97,
+      "t_start": 42.39,
+      "t_end": 49.64
+    },
+    {
+      "id": "L011",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "Six years old, and already running a side business?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 49.64,
+      "t_end": 53.4
+    },
+    {
+      "id": "L012",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "And saving. By eleven, he has a hundred and fourteen dollars and seventy-five cents.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coins",
+              "x": 740,
+              "y": 560,
+              "at": 0.2,
+              "scale": 1.8,
+              "anim": "pop"
+            },
+            {
+              "kind": "label",
+              "tag": "SAVED BY AGE 11",
+              "num": "",
+              "x": 1150,
+              "y": 480,
+              "at": 0.6,
+              "align": "left",
+              "color": "#556B2F",
+              "count": {
+                "to": 114.75,
+                "prefix": "$",
+                "decimals": 2,
+                "dur": 1.4
+              },
+              "size": 150
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: BUFFETT, 2018 SHAREHOLDER LETTER",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coins",
+              "x": 740,
+              "y": 560,
+              "at": 0,
+              "scale": 1.8,
+              "anim": "pop",
+              "instant": true
+            },
+            {
+              "kind": "label",
+              "tag": "SAVED BY AGE 11",
+              "num": "",
+              "x": 1150,
+              "y": 480,
+              "at": 0,
+              "align": "left",
+              "color": "#556B2F",
+              "count": {
+                "to": 114.75,
+                "prefix": "$",
+                "decimals": 2,
+                "dur": 1.4
+              },
+              "size": 150,
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: BUFFETT, 2018 SHAREHOLDER LETTER",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 2.8
+        }
+      ],
+      "vo_len": 5.42,
+      "t_start": 53.4,
+      "t_end": 59.1
+    },
+    {
+      "id": "L013",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "In 1942, he puts all of it into one stock.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "certificate",
+              "x": 960,
+              "y": 520,
+              "at": 0.2,
+              "scale": 1.6,
+              "anim": "slide",
+              "from": -1400
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 59.1,
+      "t_end": 63.25
+    },
+    {
+      "id": "L014",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "Three shares of Cities Service preferred, at thirty-eight dollars each.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "still",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "certificate",
+              "x": 700,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.3,
+              "anim": "pop",
+              "text": "3 SHARES"
+            },
+            {
+              "kind": "label",
+              "tag": "PRICE",
+              "num": "$38",
+              "x": 1230,
+              "y": 520,
+              "at": 0.3,
+              "align": "left",
+              "color": "#1D6FB8"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 63.25,
+      "t_end": 67.4
+    },
+    {
+      "id": "L015",
+      "speaker": "zara",
+      "emotion": "serious",
+      "vo": "Then the price falls to twenty-seven.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "pull",
+          "cast": [
+            {
+              "who": "scout",
+              "x": 1500,
+              "y": 300,
+              "state": "alert",
+              "scale": 1
+            }
+          ],
+          "items": [
+            {
+              "kind": "prop",
+              "name": "certificate",
+              "x": 700,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.3,
+              "anim": "pop",
+              "text": "3 SHARES",
+              "rot": -6
+            },
+            {
+              "kind": "label",
+              "tag": "PRICE",
+              "num": "$27",
+              "x": 1180,
+              "y": 600,
+              "at": 0.3,
+              "align": "left",
+              "color": "#D62828"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: THE MOTLEY FOOL · 2013",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.32,
+      "t_start": 67.4,
+      "t_end": 70.01
+    },
+    {
+      "id": "L016",
+      "speaker": "dex",
+      "emotion": "alarmed",
+      "vo": "He lost almost a third of his savings? At eleven?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "alarmed"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 70.01,
+      "t_end": 74.16
+    },
+    {
+      "id": "L017",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "Only on paper. He waits, and sells when it climbs back to forty.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "SOLD AT",
+              "num": "$40",
+              "x": 1250,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#3BA55C"
+            }
+          ]
+        }
+      ],
+      "vo_len": 5.03,
+      "t_start": 74.16,
+      "t_end": 79.47
+    },
+    {
+      "id": "L018",
+      "speaker": "zara",
+      "emotion": "skeptical",
+      "vo": "Then the stock keeps going, to about two hundred dollars a share.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "pull",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "LATER",
+              "num": "~$200",
+              "x": 1250,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#F29E1F"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: TIME · 2015",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 79.47,
+      "t_end": 84.39
+    },
+    {
+      "id": "L019",
+      "speaker": "dex",
+      "emotion": "laughing",
+      "vo": "Ouch. Lesson one: don't sell too early.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "laughing"
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 84.39,
+      "t_end": 87.38
+    },
+    {
+      "id": "L020",
+      "speaker": "zara",
+      "emotion": "warm",
+      "vo": "He later called it an early lesson in patience.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 620,
+              "y": 905,
+              "scale": 1,
+              "face": "briefing"
+            },
+            {
+              "who": "dex",
+              "x": 1300,
+              "y": 905,
+              "scale": 1,
+              "face": "asking"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 87.38,
+      "t_end": 91.15
+    },
+    {
+      "id": "L021",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "On our line, age eleven is a dot you can't even see.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 11,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0.1,
+              "draw": 1.2,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "from": 0,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "AGE 11"
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 91.15,
+      "t_end": 96.07
+    },
+    {
+      "id": "L022",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "Scout, can you zoom in for us?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "pull",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 96.07,
+      "t_end": 99.06
+    },
+    {
+      "id": "L023",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "Here are his first twenty-six years, zoomed in about a million times.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "cast": [
+            {
+              "who": "scout",
+              "x": 420,
+              "y": 260,
+              "state": "zoom",
+              "scale": 0.8
+            }
+          ],
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 26,
+              "ymax": 0.00016,
+              "amax": 30,
+              "at": 0.1,
+              "draw": 2.4,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "from": 0,
+              "yticks": [
+                0,
+                0.00004,
+                0.00008,
+                0.00012,
+                0.00016
+              ],
+              "markLabel": "$140K",
+              "markSide": "left"
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 99.06,
+      "t_end": 103.99
+    },
+    {
+      "id": "L024",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "In 1942, his father wins a seat in Congress, and the family moves to Washington.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "map-us",
+          "cam": {
+            "from": [
+              1150,
+              500,
+              1.3
+            ],
+            "to": [
+              1350,
+              470,
+              1.45
+            ]
+          },
+          "cast": [
+            {
+              "who": "scout",
+              "x": 1300,
+              "y": 250,
+              "state": "patrol",
+              "scale": 1,
+              "to": [
+                1450,
+                330
+              ]
+            }
+          ],
+          "items": [
+            {
+              "kind": "pin",
+              "lon": -95.94,
+              "lat": 41.26,
+              "at": 0.2,
+              "side": "left",
+              "label": "OMAHA"
+            },
+            {
+              "kind": "pin",
+              "lon": -77.04,
+              "lat": 38.9,
+              "at": 1.4,
+              "side": "right",
+              "label": "WASHINGTON"
+            }
+          ]
+        },
+        {
+          "set": "map-us",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "cast": [
+            {
+              "who": "scout",
+              "x": 1450,
+              "y": 330,
+              "state": "patrol",
+              "scale": 1
+            }
+          ],
+          "items": [
+            {
+              "kind": "pin",
+              "lon": -95.94,
+              "lat": 41.26,
+              "at": 0,
+              "side": "left",
+              "label": "OMAHA",
+              "instant": true
+            },
+            {
+              "kind": "pin",
+              "lon": -77.04,
+              "lat": 38.9,
+              "at": 0,
+              "side": "right",
+              "label": "WASHINGTON",
+              "instant": true
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 103.99,
+      "t_end": 110.07
+    },
+    {
+      "id": "L025",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "There, Warren delivers newspapers.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "street",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "newspaper",
+              "x": 960,
+              "y": 905,
+              "at": 0.3,
+              "scale": 1.4,
+              "anim": "drop"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.55,
+      "t_start": 110.07,
+      "t_end": 111.9
+    },
+    {
+      "id": "L026",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "At thirteen, he files his first tax return. He deducts his bike as a work expense.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "street",
+          "cam": "pan-r",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "bike",
+              "x": 760,
+              "y": 780,
+              "at": 0.2,
+              "scale": 1.2,
+              "anim": "slide",
+              "from": -1300
+            },
+            {
+              "kind": "label",
+              "tag": "TAX DEDUCTION",
+              "num": "$35",
+              "x": 1180,
+              "y": 500,
+              "at": 1.4,
+              "align": "left",
+              "color": "#1D6FB8"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: BIOGRAPHY.COM",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "street",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "bike",
+              "x": 760,
+              "y": 780,
+              "at": 0,
+              "scale": 1.2,
+              "anim": "slide",
+              "from": -1300,
+              "instant": true
+            },
+            {
+              "kind": "label",
+              "tag": "TAX DEDUCTION",
+              "num": "$35",
+              "x": 1180,
+              "y": 500,
+              "at": 0,
+              "align": "left",
+              "color": "#1D6FB8",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: BIOGRAPHY.COM",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 111.9,
+      "t_end": 118.38
+    },
+    {
+      "id": "L027",
+      "speaker": "dex",
+      "emotion": "laughing",
+      "vo": "Thirteen, and already writing off the bike!",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "laughing"
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 118.38,
+      "t_end": 121.37
+    },
+    {
+      "id": "L028",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "In high school, he and a friend buy a pinball machine and put it in a barbershop.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "barbershop",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "pinball",
+              "x": 960,
+              "y": 640,
+              "at": 0.2,
+              "scale": 1.5,
+              "anim": "drop"
+            }
+          ]
+        },
+        {
+          "set": "barbershop",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "pinball",
+              "x": 960,
+              "y": 640,
+              "at": 0,
+              "scale": 1.5,
+              "anim": "drop",
+              "instant": true
+            }
+          ],
+          "at": 3.4
+        }
+      ],
+      "vo_len": 6.58,
+      "t_start": 121.37,
+      "t_end": 128.23
+    },
+    {
+      "id": "L029",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "Soon they run three machines. They sell the business for twelve hundred dollars.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "barbershop",
+          "cam": "pull",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "pinball",
+              "x": 620,
+              "y": 660,
+              "at": 0.2,
+              "scale": 1.2,
+              "anim": "pop"
+            },
+            {
+              "kind": "label",
+              "tag": "SOLD FOR",
+              "num": "$1,200",
+              "x": 1060,
+              "y": 520,
+              "at": 0.3,
+              "align": "left",
+              "color": "#3BA55C"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: BIOGRAPHY.COM",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 5.03,
+      "t_start": 128.23,
+      "t_end": 133.54
+    },
+    {
+      "id": "L030",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "By twenty-one, his savings come to about twenty thousand dollars.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 21,
+              "ymax": 0.00016,
+              "amax": 30,
+              "at": 0.1,
+              "draw": 1.6,
+              "from": 13,
+              "yticks": [
+                0,
+                0.00004,
+                0.00008,
+                0.00012,
+                0.00016
+              ],
+              "markLabel": "$20K"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: BENZINGA · 2024",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 133.54,
+      "t_end": 137.69
+    },
+    {
+      "id": "L031",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "That's a lot for a young guy in 1951. But it's not famous rich.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 620,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "dex",
+              "x": 1300,
+              "y": 905,
+              "scale": 1,
+              "face": "skeptical"
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.15
+            ],
+            "to": [
+              960,
+              560,
+              1.2
+            ]
+          },
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 620,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "dex",
+              "x": 1300,
+              "y": 905,
+              "scale": 1,
+              "face": "skeptical"
+            }
+          ],
+          "at": 2.8
+        }
+      ],
+      "vo_len": 5.42,
+      "t_start": 137.69,
+      "t_end": 143.39
+    },
+    {
+      "id": "L032",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "Right. Around nineteen, he reads a book that changes how he invests.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "book",
+              "x": 960,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.5,
+              "anim": "drop",
+              "lines": [
+                "THE",
+                "INTELLIGENT",
+                "INVESTOR"
+              ],
+              "color": "#1D6FB8"
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 143.39,
+      "t_end": 148.31
+    },
+    {
+      "id": "L033",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "The Intelligent Investor, by Benjamin Graham. Then he studies under Graham at Columbia.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "classroom",
+          "cam": "push",
+          "opts": {
+            "board": [
+              "MARGIN OF",
+              "SAFETY"
+            ]
+          },
+          "items": [
+            {
+              "kind": "chip",
+              "text": "COLUMBIA UNIVERSITY · NEW YORK",
+              "x": 48,
+              "y": 44,
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "vo_len": 5.03,
+      "t_start": 148.31,
+      "t_end": 153.63
+    },
+    {
+      "id": "L034",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "What did Graham teach that was so special?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 153.63,
+      "t_end": 157
+    },
+    {
+      "id": "L035",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "Buy a business for less than it's worth. Leave a margin of safety in case you're wrong.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "THE IDEA",
+              "num": "$1 for 50¢",
+              "x": 1230,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#556B2F",
+              "size": 96,
+              "sub": "ILLUSTRATION"
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              1120,
+              470,
+              1.14
+            ],
+            "to": [
+              1120,
+              470,
+              1.18
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "THE IDEA",
+              "num": "$1 for 50¢",
+              "x": 1230,
+              "y": 430,
+              "at": 0,
+              "align": "left",
+              "color": "#556B2F",
+              "size": 96,
+              "sub": "ILLUSTRATION",
+              "instant": true
+            }
+          ],
+          "at": 3.4
+        }
+      ],
+      "vo_len": 6.58,
+      "t_start": 157,
+      "t_end": 163.86
+    },
+    {
+      "id": "L036",
+      "speaker": "dex",
+      "emotion": "skeptical",
+      "vo": "Sounds simple.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "pull",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 0.77,
+      "t_start": 163.86,
+      "t_end": 164.92
+    },
+    {
+      "id": "L037",
+      "speaker": "zara",
+      "emotion": "skeptical",
+      "vo": "Simple to say. Very hard to wait for.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 164.92,
+      "t_end": 168.3
+    },
+    {
+      "id": "L038",
+      "speaker": "zara",
+      "emotion": "warm",
+      "vo": "Let's go back to the map.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 620,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "dex",
+              "x": 1300,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "scout",
+              "x": 960,
+              "y": 300,
+              "state": "patrol",
+              "scale": 0.8
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.32,
+      "t_start": 168.3,
+      "t_end": 170.9
+    },
+    {
+      "id": "L039",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "In 1956, he leaves New York and moves home to Omaha.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "map-us",
+          "cam": "push",
+          "opts": {
+            "highlight": {
+              "Nebraska": "#A9B97C"
+            }
+          },
+          "cast": [
+            {
+              "who": "scout",
+              "x": 1550,
+              "y": 240,
+              "state": "patrol",
+              "scale": 1,
+              "to": [
+                1150,
+                280
+              ]
+            }
+          ],
+          "items": [
+            {
+              "kind": "pin",
+              "lon": -74,
+              "lat": 40.71,
+              "at": 0.2,
+              "side": "right",
+              "label": "NEW YORK"
+            },
+            {
+              "kind": "pin",
+              "lon": -95.94,
+              "lat": 41.26,
+              "at": 1.6,
+              "side": "left",
+              "label": "OMAHA · 1956"
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.26,
+      "t_start": 170.9,
+      "t_end": 175.44
+    },
+    {
+      "id": "L040",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "At twenty-five, he starts an investment partnership with seven partners, mostly family and friends.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "office",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "label",
+              "tag": "LIMITED PARTNERS",
+              "num": "7",
+              "x": 960,
+              "y": 500,
+              "at": 0.3,
+              "align": "center",
+              "color": "#556B2F"
+            }
+          ]
+        },
+        {
+          "set": "office",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "label",
+              "tag": "LIMITED PARTNERS",
+              "num": "7",
+              "x": 960,
+              "y": 500,
+              "at": 0,
+              "align": "center",
+              "color": "#556B2F",
+              "instant": true
+            }
+          ],
+          "at": 2.8
+        }
+      ],
+      "vo_len": 5.42,
+      "t_start": 175.44,
+      "t_end": 181.14
+    },
+    {
+      "id": "L041",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "They put in a hundred and five thousand dollars.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "cash",
+              "x": 700,
+              "y": 560,
+              "at": 0.2,
+              "scale": 1.4,
+              "anim": "pop"
+            },
+            {
+              "kind": "label",
+              "tag": "THEIR MONEY",
+              "num": "$105,000",
+              "x": 1080,
+              "y": 520,
+              "at": 0.3,
+              "align": "left",
+              "color": "#1D6FB8"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: BUFFETT PARTNERSHIP LETTER · 1969",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 181.14,
+      "t_end": 184.9
+    },
+    {
+      "id": "L042",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "And how much did Buffett put in?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 184.9,
+      "t_end": 187.89
+    },
+    {
+      "id": "L043",
+      "speaker": "zara",
+      "emotion": "laughing",
+      "vo": "One hundred dollars.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "laughing"
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "HIS MONEY",
+              "num": "$100",
+              "x": 1250,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#D62828"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.16,
+      "t_start": 187.89,
+      "t_end": 189.33
+    },
+    {
+      "id": "L044",
+      "speaker": "dex",
+      "emotion": "laughing",
+      "vo": "A hundred bucks? That's less than his first stock!",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "pull",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "laughing"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 189.33,
+      "t_end": 193.09
+    },
+    {
+      "id": "L045",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "But above a four percent yearly return, he keeps half the profits. So his share grows fast.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "office",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "ledger",
+              "x": 960,
+              "y": 700,
+              "at": 0.2,
+              "scale": 1.3,
+              "anim": "pop"
+            }
+          ]
+        },
+        {
+          "set": "office",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "ledger",
+              "x": 960,
+              "y": 700,
+              "at": 0,
+              "scale": 1.3,
+              "anim": "pop",
+              "instant": true
+            }
+          ],
+          "at": 3.4
+        }
+      ],
+      "vo_len": 6.58,
+      "t_start": 193.09,
+      "t_end": 199.95
+    },
+    {
+      "id": "L046",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "From 1957 to 1968, the partnership gains about thirty-one percent a year. The Dow, about nine.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "still",
+          "items": [
+            {
+              "kind": "bars",
+              "rows": [
+                {
+                  "label": "BUFFETT PARTNERSHIP",
+                  "value": 31.6,
+                  "text": "31.6% / yr",
+                  "color": "#556B2F"
+                },
+                {
+                  "label": "DOW JONES",
+                  "value": 9.1,
+                  "text": "9.1% / yr",
+                  "color": "#8A9199"
+                }
+              ],
+              "x": 300,
+              "y": 380,
+              "at": 0.3,
+              "w": 1150,
+              "h": 130,
+              "source": "SOURCE: BUFFETT PARTNERSHIP LETTER · JAN 1969"
+            }
+          ]
+        },
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.07
+            ],
+            "to": [
+              960,
+              560,
+              1.1
+            ]
+          },
+          "items": [
+            {
+              "kind": "bars",
+              "rows": [
+                {
+                  "label": "BUFFETT PARTNERSHIP",
+                  "value": 31.6,
+                  "text": "31.6% / yr",
+                  "color": "#556B2F"
+                },
+                {
+                  "label": "DOW JONES",
+                  "value": 9.1,
+                  "text": "9.1% / yr",
+                  "color": "#8A9199"
+                }
+              ],
+              "x": 300,
+              "y": 380,
+              "at": 0,
+              "w": 1150,
+              "h": 130,
+              "source": "SOURCE: BUFFETT PARTNERSHIP LETTER · JAN 1969",
+              "instant": true
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 199.95,
+      "t_end": 206.43
+    },
+    {
+      "id": "L047",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "By around thirty, Buffett is a millionaire.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 30,
+              "ymax": 0.002,
+              "amax": 40,
+              "at": 0.1,
+              "draw": 1.6,
+              "from": 21,
+              "yticks": [
+                0,
+                0.0005,
+                0.001,
+                0.0015,
+                0.002
+              ],
+              "markLabel": "$1M",
+              "markSide": "left"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: BENZINGA · 2024",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 206.43,
+      "t_end": 209.42
+    },
+    {
+      "id": "L048",
+      "speaker": "dex",
+      "emotion": "alarmed",
+      "vo": "A millionaire by thirty! So that's the steep part, right?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "alarmed"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 209.42,
+      "t_end": 213.57
+    },
+    {
+      "id": "L049",
+      "speaker": "zara",
+      "emotion": "skeptical",
+      "vo": "Look at the real scale.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1
+            ],
+            "to": [
+              560,
+              760,
+              1.4
+            ]
+          },
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 30,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0.1,
+              "draw": 2,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$1M"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.94,
+      "t_start": 213.57,
+      "t_end": 215.78
+    },
+    {
+      "id": "L050",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "On a line that ends at a hundred fifty-seven billion, one million is still flat.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "pull",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 30,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0.1,
+              "draw": 2,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$1M"
+            }
+          ]
+        },
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.07
+            ],
+            "to": [
+              960,
+              560,
+              1.1
+            ]
+          },
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 30,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0,
+              "draw": 2,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$1M",
+              "instant": true,
+              "from": 30
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 215.78,
+      "t_end": 221.87
+    },
+    {
+      "id": "L051",
+      "speaker": "dex",
+      "emotion": "alarmed",
+      "vo": "A million dollars doesn't even show up?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "alarmed"
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 221.87,
+      "t_end": 224.86
+    },
+    {
+      "id": "L052",
+      "speaker": "zara",
+      "emotion": "laughing",
+      "vo": "Not even a pixel.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "laughing"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.55,
+      "t_start": 224.86,
+      "t_end": 226.69
+    },
+    {
+      "id": "L053",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "In 1965, at thirty-four, he takes control of a struggling textile company: Berkshire Hathaway.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "mill",
+          "cam": "pan-r",
+          "items": [
+            {
+              "kind": "chip",
+              "text": "NEW BEDFORD, MASSACHUSETTS · 1965",
+              "x": 48,
+              "y": 44,
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "set": "mill",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "chip",
+              "text": "NEW BEDFORD, MASSACHUSETTS · 1965",
+              "x": 48,
+              "y": 44,
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 2.8
+        }
+      ],
+      "vo_len": 5.42,
+      "t_start": 226.69,
+      "t_end": 232.39
+    },
+    {
+      "id": "L054",
+      "speaker": "dex",
+      "emotion": "skeptical",
+      "vo": "A textile mill? That's the famous investment?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 232.39,
+      "t_end": 235.38
+    },
+    {
+      "id": "L055",
+      "speaker": "zara",
+      "emotion": "laughing",
+      "vo": "He later called buying it a big mistake. But he turned it into a company that buys other companies.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "mill",
+          "cam": "pull",
+          "cast": [
+            {
+              "who": "scout",
+              "x": 1500,
+              "y": 240,
+              "state": "watch",
+              "scale": 1
+            }
+          ]
+        },
+        {
+          "set": "map-us",
+          "cam": {
+            "from": [
+              1500,
+              420,
+              1.5
+            ],
+            "to": [
+              1580,
+              400,
+              1.7
+            ]
+          },
+          "at": 3.2,
+          "items": [
+            {
+              "kind": "pin",
+              "lon": -70.93,
+              "lat": 41.64,
+              "at": 0.2,
+              "side": "left",
+              "label": "NEW BEDFORD"
+            }
+          ]
+        }
+      ],
+      "vo_len": 7.35,
+      "t_start": 235.38,
+      "t_end": 243.01
+    },
+    {
+      "id": "L056",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "Insurance first. Insurers hold customers' money before claims are paid, and he could invest it.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "office",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "reports",
+              "x": 960,
+              "y": 735,
+              "at": 0.2,
+              "scale": 1.1,
+              "anim": "pop"
+            }
+          ]
+        },
+        {
+          "set": "office",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "reports",
+              "x": 960,
+              "y": 735,
+              "at": 0,
+              "scale": 1.1,
+              "anim": "pop",
+              "instant": true
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 243.01,
+      "t_end": 249.1
+    },
+    {
+      "id": "L057",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "So when does the line finally take off?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 620,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "dex",
+              "x": 1300,
+              "y": 905,
+              "scale": 1,
+              "face": "asking"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 249.1,
+      "t_end": 252.48
+    },
+    {
+      "id": "L058",
+      "speaker": "zara",
+      "emotion": "serious",
+      "vo": "Not yet. In the mid-seventies, the market falls hard.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "map-us",
+          "cam": "pull",
+          "opts": {
+            "dim": true
+          },
+          "cast": [
+            {
+              "who": "scout",
+              "x": 960,
+              "y": 300,
+              "state": "alert",
+              "scale": 1
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 252.48,
+      "t_end": 256.24
+    },
+    {
+      "id": "L059",
+      "speaker": "zara",
+      "emotion": "serious",
+      "vo": "His fortune drops from about thirty-four million to nineteen million.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 44,
+              "ymax": 0.12,
+              "amax": 60,
+              "at": 0.1,
+              "draw": 2,
+              "from": 38,
+              "yticks": [
+                0,
+                0.03,
+                0.06,
+                0.09,
+                0.12
+              ],
+              "markLabel": "$19M"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: GOBANKINGRATES",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 256.24,
+      "t_end": 260.39
+    },
+    {
+      "id": "L060",
+      "speaker": "dex",
+      "emotion": "alarmed",
+      "vo": "He loses almost half!",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "alarmed"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.55,
+      "t_start": 260.39,
+      "t_end": 262.22
+    },
+    {
+      "id": "L061",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "He doesn't panic. He keeps buying while prices are low.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 262.22,
+      "t_end": 266.37
+    },
+    {
+      "id": "L062",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "At forty-eight, he's worth a hundred million. At fifty-two, about two hundred fifty million.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 52,
+              "ymax": 0.3,
+              "amax": 60,
+              "at": 0.1,
+              "draw": 2.4,
+              "from": 44,
+              "yticks": [
+                0,
+                0.1,
+                0.2,
+                0.3
+              ],
+              "markLabel": "$250M",
+              "markSide": "left"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: FORBES 400 · 1982",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.07
+            ],
+            "to": [
+              960,
+              560,
+              1.1
+            ]
+          },
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 52,
+              "ymax": 0.3,
+              "amax": 60,
+              "at": 0,
+              "draw": 2.4,
+              "from": 52,
+              "yticks": [
+                0,
+                0.1,
+                0.2,
+                0.3
+              ],
+              "markLabel": "$250M",
+              "markSide": "left",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: FORBES 400 · 1982",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 2.8
+        }
+      ],
+      "vo_len": 5.42,
+      "t_start": 266.37,
+      "t_end": 272.07
+    },
+    {
+      "id": "L063",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "Two hundred fifty million. Now he's seriously rich.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 272.07,
+      "t_end": 275.45
+    },
+    {
+      "id": "L064",
+      "speaker": "zara",
+      "emotion": "skeptical",
+      "vo": "Now watch the full scale again.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1
+            ],
+            "to": [
+              900,
+              700,
+              1.2
+            ]
+          },
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 52,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0.1,
+              "draw": 2,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$250M"
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.32,
+      "t_start": 275.45,
+      "t_end": 278.05
+    },
+    {
+      "id": "L065",
+      "speaker": "dex",
+      "emotion": "alarmed",
+      "vo": "It's still flat!",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "pull",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "alarmed"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.16,
+      "t_start": 278.05,
+      "t_end": 279.49
+    },
+    {
+      "id": "L066",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "At fifty-six, in 1986, he becomes a billionaire.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 56,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0.1,
+              "draw": 1.2,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "from": 52,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$1B"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 279.49,
+      "t_end": 282.87
+    },
+    {
+      "id": "L067",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "Every spring, thousands of shareholders come to Omaha for Berkshire's annual meeting.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "arena",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "chip",
+              "text": "BERKSHIRE ANNUAL MEETING · OMAHA",
+              "x": 48,
+              "y": 44,
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 282.87,
+      "t_end": 287.79
+    },
+    {
+      "id": "L068",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "They travel to a company meeting? On purpose?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 287.79,
+      "t_end": 291.17
+    },
+    {
+      "id": "L069",
+      "speaker": "zara",
+      "emotion": "laughing",
+      "vo": "Buffett called it Woodstock for capitalists.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "arena",
+          "cam": "pull",
+          "items": [
+            {
+              "kind": "source",
+              "text": "SOURCE: ASSOCIATED PRESS · DEC 1, 2026",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.32,
+      "t_start": 291.17,
+      "t_end": 293.77
+    },
+    {
+      "id": "L070",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "He answered their questions for hours. And every year he wrote them a long, plain-spoken letter.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "office",
+          "cam": "pan-l",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "reports",
+              "x": 960,
+              "y": 735,
+              "at": 0.2,
+              "scale": 1.1,
+              "anim": "pop"
+            }
+          ]
+        },
+        {
+          "set": "office",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "reports",
+              "x": 960,
+              "y": 735,
+              "at": 0,
+              "scale": 1.1,
+              "anim": "pop",
+              "instant": true
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 293.77,
+      "t_end": 300.25
+    },
+    {
+      "id": "L071",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "At seventy-seven, Forbes names him the richest person in the world, at sixty-two billion dollars.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 77,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0.1,
+              "draw": 2.6,
+              "from": 56,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$62B",
+              "markSide": "left"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: FORBES · MARCH 2008",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.07
+            ],
+            "to": [
+              960,
+              560,
+              1.1
+            ]
+          },
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 77,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0,
+              "draw": 2.6,
+              "from": 77,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$62B",
+              "markSide": "left",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: FORBES · MARCH 2008",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 300.25,
+      "t_end": 306.33
+    },
+    {
+      "id": "L072",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "At ninety, about eighty-five billion. At ninety-five, almost a hundred and fifty.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 95,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0.1,
+              "draw": 2.6,
+              "from": 77,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$148B",
+              "markSide": "left"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: FORBES",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 306.33,
+      "t_end": 311.26
+    },
+    {
+      "id": "L073",
+      "speaker": "dex",
+      "emotion": "alarmed",
+      "vo": "So after fifty, the line goes almost straight up!",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "cast": [
+            {
+              "who": "scout",
+              "x": 560,
+              "y": 330,
+              "state": "zoom",
+              "scale": 0.8
+            }
+          ],
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 96,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0.1,
+              "draw": 2,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$157.5B",
+              "markSide": "left",
+              "band": [
+                50,
+                96
+              ],
+              "bandLabel": "AFTER HIS 50TH BIRTHDAY"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 311.26,
+      "t_end": 315.02
+    },
+    {
+      "id": "L074",
+      "speaker": "zara",
+      "emotion": "serious",
+      "vo": "That's the ninety-nine percent we started with.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "AFTER AGE 50",
+              "num": "99%",
+              "x": 1250,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#556B2F"
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 315.02,
+      "t_end": 318.01
+    },
+    {
+      "id": "L075",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "But why? Did he suddenly get smarter at fifty?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 318.01,
+      "t_end": 321.77
+    },
+    {
+      "id": "L076",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "No. His returns were strong the whole time. What changed was the size of the pile.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              760,
+              366,
+              1.32
+            ],
+            "to": [
+              760,
+              366,
+              1.4
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 321.77,
+      "t_end": 328.25
+    },
+    {
+      "id": "L077",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "From 1965 to 2025, Berkshire stock grew about twenty percent a year. The S&P 500, about ten.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "still",
+          "items": [
+            {
+              "kind": "bars",
+              "rows": [
+                {
+                  "label": "BERKSHIRE HATHAWAY STOCK",
+                  "value": 19.7,
+                  "text": "19.7% / yr",
+                  "color": "#556B2F"
+                },
+                {
+                  "label": "S&P 500, DIVIDENDS INCLUDED",
+                  "value": 10.5,
+                  "text": "10.5% / yr",
+                  "color": "#8A9199"
+                }
+              ],
+              "x": 300,
+              "y": 380,
+              "at": 0.3,
+              "w": 1150,
+              "h": 130,
+              "source": "SOURCE: BERKSHIRE HATHAWAY 2025 ANNUAL LETTER"
+            }
+          ]
+        },
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.07
+            ],
+            "to": [
+              960,
+              560,
+              1.1
+            ]
+          },
+          "items": [
+            {
+              "kind": "bars",
+              "rows": [
+                {
+                  "label": "BERKSHIRE HATHAWAY STOCK",
+                  "value": 19.7,
+                  "text": "19.7% / yr",
+                  "color": "#556B2F"
+                },
+                {
+                  "label": "S&P 500, DIVIDENDS INCLUDED",
+                  "value": 10.5,
+                  "text": "10.5% / yr",
+                  "color": "#8A9199"
+                }
+              ],
+              "x": 300,
+              "y": 380,
+              "at": 0,
+              "w": 1150,
+              "h": 130,
+              "source": "SOURCE: BERKSHIRE HATHAWAY 2025 ANNUAL LETTER",
+              "instant": true
+            }
+          ],
+          "at": 3.4
+        }
+      ],
+      "vo_len": 6.58,
+      "t_start": 328.25,
+      "t_end": 335.11
+    },
+    {
+      "id": "L078",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "Twenty percent of a thousand dollars is two hundred.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coins",
+              "x": 740,
+              "y": 560,
+              "at": 0.2,
+              "scale": 1.7,
+              "anim": "pop"
+            },
+            {
+              "kind": "label",
+              "tag": "+20%",
+              "num": "$200",
+              "x": 1150,
+              "y": 520,
+              "at": 0.3,
+              "align": "left",
+              "color": "#556B2F"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 335.11,
+      "t_end": 338.87
+    },
+    {
+      "id": "L079",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "Twenty percent of a billion is two hundred million.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "pull",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "cash",
+              "x": 700,
+              "y": 560,
+              "at": 0.2,
+              "scale": 1.5,
+              "anim": "pop"
+            },
+            {
+              "kind": "label",
+              "tag": "+20%",
+              "num": "$200M",
+              "x": 1120,
+              "y": 520,
+              "at": 0.3,
+              "align": "left",
+              "color": "#556B2F"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 338.87,
+      "t_end": 342.64
+    },
+    {
+      "id": "L080",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "Same percentage. A way bigger jump.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.32,
+      "t_start": 342.64,
+      "t_end": 345.24
+    },
+    {
+      "id": "L081",
+      "speaker": "zara",
+      "emotion": "warm",
+      "vo": "Buffett compared it to a snowball. You need wet snow, and a really long hill.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "hill",
+          "cam": {
+            "from": [
+              760,
+              480,
+              1.05
+            ],
+            "to": [
+              1300,
+              700,
+              1.1
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "snowball",
+              "x": 240,
+              "y": 250,
+              "at": 0.2,
+              "scale": 0.6,
+              "anim": "pop",
+              "roll": [
+                1300,
+                5.5,
+                560
+              ],
+              "grow": [
+                0.6,
+                1.5,
+                5.5
+              ]
+            }
+          ]
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 345.24,
+      "t_end": 351.33
+    },
+    {
+      "id": "L082",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "So what's the long hill?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "pull",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.94,
+      "t_start": 351.33,
+      "t_end": 353.54
+    },
+    {
+      "id": "L083",
+      "speaker": "zara",
+      "emotion": "serious",
+      "vo": "Time. He started at eleven and kept going into his nineties.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "hourglass",
+              "x": 960,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.5,
+              "anim": "pop"
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.26,
+      "t_start": 353.54,
+      "t_end": 358.08
+    },
+    {
+      "id": "L084",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "The writer Morgan Housel ran a thought experiment.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "source",
+              "text": "SOURCE: MORGAN HOUSEL, THE PSYCHOLOGY OF MONEY · 2020",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 358.08,
+      "t_end": 361.46
+    },
+    {
+      "id": "L085",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "Say Buffett starts at thirty with twenty-five thousand dollars, earns the same returns, and retires at sixty.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "calendar",
+              "x": 620,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.2,
+              "anim": "pop",
+              "top": "START",
+              "text": "30"
+            },
+            {
+              "kind": "prop",
+              "name": "calendar",
+              "x": 1300,
+              "y": 540,
+              "at": 1.6,
+              "scale": 1.2,
+              "anim": "pop",
+              "top": "STOP",
+              "text": "60"
+            }
+          ]
+        },
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "calendar",
+              "x": 620,
+              "y": 540,
+              "at": 0,
+              "scale": 1.2,
+              "anim": "pop",
+              "top": "START",
+              "text": "30",
+              "instant": true
+            },
+            {
+              "kind": "prop",
+              "name": "calendar",
+              "x": 1300,
+              "y": 540,
+              "at": 0,
+              "scale": 1.2,
+              "anim": "pop",
+              "top": "STOP",
+              "text": "60",
+              "instant": true
+            }
+          ],
+          "at": 3.4
+        }
+      ],
+      "vo_len": 6.58,
+      "t_start": 361.46,
+      "t_end": 368.32
+    },
+    {
+      "id": "L086",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "How rich would he be?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.94,
+      "t_start": 368.32,
+      "t_end": 370.53
+    },
+    {
+      "id": "L087",
+      "speaker": "zara",
+      "emotion": "serious",
+      "vo": "About twelve million dollars.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "HOUSEL'S ESTIMATE",
+              "num": "$11.9M",
+              "x": 1200,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#1D6FB8"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.55,
+      "t_start": 370.53,
+      "t_end": 372.36
+    },
+    {
+      "id": "L088",
+      "speaker": "dex",
+      "emotion": "alarmed",
+      "vo": "Twelve million? Instead of eighty billion?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "alarmed"
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.32,
+      "t_start": 372.36,
+      "t_end": 374.96
+    },
+    {
+      "id": "L089",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "That's about ninety-nine point nine percent less. Same skill. Fewer years on the hill.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "still",
+          "items": [
+            {
+              "kind": "bars",
+              "rows": [
+                {
+                  "label": "HIS REAL NET WORTH (2020)",
+                  "value": 80000,
+                  "text": "~$80B",
+                  "color": "#556B2F"
+                },
+                {
+                  "label": "START AT 30, STOP AT 60",
+                  "value": 11.9,
+                  "text": "$11.9M",
+                  "color": "#D62828"
+                }
+              ],
+              "x": 300,
+              "y": 380,
+              "at": 0.3,
+              "w": 1150,
+              "h": 130,
+              "source": "SOURCE: MORGAN HOUSEL · 2020"
+            }
+          ]
+        },
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.07
+            ],
+            "to": [
+              960,
+              560,
+              1.1
+            ]
+          },
+          "items": [
+            {
+              "kind": "bars",
+              "rows": [
+                {
+                  "label": "HIS REAL NET WORTH (2020)",
+                  "value": 80000,
+                  "text": "~$80B",
+                  "color": "#556B2F"
+                },
+                {
+                  "label": "START AT 30, STOP AT 60",
+                  "value": 11.9,
+                  "text": "$11.9M",
+                  "color": "#D62828"
+                }
+              ],
+              "x": 300,
+              "y": 380,
+              "at": 0,
+              "w": 1150,
+              "h": 130,
+              "source": "SOURCE: MORGAN HOUSEL · 2020",
+              "instant": true
+            }
+          ],
+          "at": 2.8
+        }
+      ],
+      "vo_len": 5.42,
+      "t_start": 374.96,
+      "t_end": 380.66
+    },
+    {
+      "id": "L090",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "So where did all that money go?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 620,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "dex",
+              "x": 1300,
+              "y": 905,
+              "scale": 1,
+              "face": "asking"
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 380.66,
+      "t_end": 383.65
+    },
+    {
+      "id": "L091",
+      "speaker": "zara",
+      "emotion": "warm",
+      "vo": "In 2010, he pledged that more than ninety-nine percent of his wealth would go to philanthropy.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "heart",
+              "x": 960,
+              "y": 520,
+              "at": 0.2,
+              "scale": 1.3,
+              "anim": "pop"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: THE GIVING PLEDGE · 2010",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "heart",
+              "x": 960,
+              "y": 520,
+              "at": 0,
+              "scale": 1.3,
+              "anim": "pop",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: THE GIVING PLEDGE · 2010",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 383.65,
+      "t_end": 390.13
+    },
+    {
+      "id": "L092",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "By the end of his life, he had given away more than seventy-six billion dollars.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "GIVEN AWAY",
+              "num": "$76B+",
+              "x": 1250,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#D62828"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: REUTERS · DEC 1, 2026",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              1130,
+              470,
+              1.14
+            ],
+            "to": [
+              1130,
+              470,
+              1.18
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "GIVEN AWAY",
+              "num": "$76B+",
+              "x": 1250,
+              "y": 430,
+              "at": 0,
+              "align": "left",
+              "color": "#D62828",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: REUTERS · DEC 1, 2026",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 390.13,
+      "t_end": 396.21
+    },
+    {
+      "id": "L093",
+      "speaker": "zara",
+      "emotion": "calm",
+      "vo": "And for decades, he lived in the same Omaha house he bought in 1958.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "house",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "chip",
+              "text": "OMAHA · BOUGHT 1958",
+              "x": 48,
+              "y": 44,
+              "at": 0.1
+            }
+          ]
+        },
+        {
+          "set": "house",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "chip",
+              "text": "OMAHA · BOUGHT 1958",
+              "x": 48,
+              "y": 44,
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 2.8
+        }
+      ],
+      "vo_len": 5.42,
+      "t_start": 396.21,
+      "t_end": 401.91
+    },
+    {
+      "id": "L094",
+      "speaker": "dex",
+      "emotion": "skeptical",
+      "vo": "All those billions, and the same house?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "dex",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 401.91,
+      "t_end": 404.9
+    },
+    {
+      "id": "L095",
+      "speaker": "zara",
+      "emotion": "laughing",
+      "vo": "The same house.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "laughing"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.16,
+      "t_start": 404.9,
+      "t_end": 406.34
+    },
+    {
+      "id": "L096",
+      "speaker": "dex",
+      "emotion": "curious",
+      "vo": "So what's the lesson? Start investing at eleven?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 620,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "dex",
+              "x": 1300,
+              "y": 905,
+              "scale": 1,
+              "face": "asking"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 406.34,
+      "t_end": 409.72
+    },
+    {
+      "id": "L097",
+      "speaker": "zara",
+      "emotion": "laughing",
+      "vo": "It wouldn't hurt.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "pull",
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 620,
+              "y": 905,
+              "scale": 1,
+              "face": "laughing"
+            },
+            {
+              "who": "dex",
+              "x": 1300,
+              "y": 905,
+              "scale": 1,
+              "face": "laughing"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.16,
+      "t_start": 409.72,
+      "t_end": 411.16
+    },
+    {
+      "id": "L098",
+      "speaker": "zara",
+      "emotion": "serious",
+      "vo": "But this isn't financial advice. His results were rare, and past returns never promise future ones.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              760,
+              366,
+              1.32
+            ],
+            "to": [
+              760,
+              366,
+              1.4
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "none"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 411.16,
+      "t_end": 417.63
+    },
+    {
+      "id": "L099",
+      "speaker": "zara",
+      "emotion": "warm",
+      "vo": "What his line shows is the shape of compounding. Slow, slow, slow, then fast.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 96,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0.1,
+              "draw": 3,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "from": 0,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$157.5B",
+              "markSide": "left"
+            }
+          ]
+        },
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.07
+            ],
+            "to": [
+              960,
+              560,
+              1.1
+            ]
+          },
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 96,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0,
+              "draw": 3,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "from": 96,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$157.5B",
+              "markSide": "left",
+              "instant": true
+            }
+          ],
+          "at": 2.8
+        }
+      ],
+      "vo_len": 5.42,
+      "t_start": 417.63,
+      "t_end": 423.33
+    },
+    {
+      "id": "L100",
+      "speaker": "zara",
+      "emotion": "warm",
+      "vo": "Remember the flat part at the start? That's where the long hill began.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1
+            ],
+            "to": [
+              700,
+              700,
+              1.25
+            ]
+          },
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 96,
+              "ymax": 160,
+              "amax": 100,
+              "at": 0.1,
+              "draw": 2,
+              "source": "SOURCE: FORBES AND PRESS ESTIMATES",
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "band": [
+                0,
+                50
+              ],
+              "bandLabel": "FIRST 50 YEARS"
+            }
+          ]
+        }
+      ],
+      "vo_len": 5.03,
+      "t_start": 423.33,
+      "t_end": 428.65
+    },
+    {
+      "id": "L101",
+      "speaker": "dex",
+      "emotion": "laughing",
+      "vo": "So the boring part was the important part. Scout, save that line!",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "zara",
+              "x": 620,
+              "y": 905,
+              "scale": 1,
+              "face": "laughing"
+            },
+            {
+              "who": "dex",
+              "x": 1300,
+              "y": 905,
+              "scale": 1,
+              "face": "laughing"
+            },
+            {
+              "who": "scout",
+              "x": 960,
+              "y": 280,
+              "state": "patrol",
+              "scale": 0.8
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 428.65,
+      "t_end": 433.57
+    }
+  ]
+}

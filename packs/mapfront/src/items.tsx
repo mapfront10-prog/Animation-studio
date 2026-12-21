@@ -258,7 +258,10 @@ export const Prop: React.FC<{it: any; c: ItemCtx}> = ({it, c}) => {
   if (anim === 'slide') { tx = interpolate(c.f, [0, 14], [it.from ?? -900, 0], {...clamp, easing: Easing.out(Easing.cubic)}); sc = 1; }
   if (anim === 'float') ty = Math.sin(c.t * 2) * 8;
   if (it.grow) sc *= interpolate(c.t, [0, it.grow[2] ?? 4], [it.grow[0], it.grow[1]], clamp);
-  if (it.roll) tx += interpolate(c.t, [0, it.roll[1] ?? 4], [0, it.roll[0]], clamp);
+  if (it.roll) {
+    tx += interpolate(c.t, [0, it.roll[1] ?? 4], [0, it.roll[0]], {...clamp, easing: Easing.inOut(Easing.sin)});
+    ty += interpolate(c.t, [0, it.roll[1] ?? 4], [0, it.roll[2] ?? 0], {...clamp, easing: Easing.inOut(Easing.sin)});
+  }
   return (
     <g transform={`translate(${tx} ${ty}) rotate(${rot}) scale(${sc})`}>
       <P it={it} t={c.t} />

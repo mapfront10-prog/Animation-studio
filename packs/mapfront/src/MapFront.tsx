@@ -98,7 +98,7 @@ const Caption: React.FC<{text: string; f: number}> = ({text, f}) => {
 const ItemView: React.FC<{it: Item; ts: number; fps: number}> = ({it, ts, fps}) => {
   const at = it.at ?? 0;
   if (ts < at) return null;
-  const c = {f: Math.round((ts - at) * fps), fps, t: ts - at};
+  const c = {f: Math.round((ts - at) * fps) + ((it as any).instant ? 900 : 0), fps, t: ts - at};
   const until = it.until as number | undefined;
   if (until !== undefined && ts > until) return null;
   const pos = `translate(${it.x ?? 0} ${it.y ?? 0}) scale(${it.scale ?? 1})`;
@@ -187,12 +187,12 @@ const Picture: React.FC<{film: Film; amp: number}> = ({film, amp: voiceAmp}) => 
             <Set.back opts={opts} t={ts} />
             {(sh.cast ?? []).filter((m) => m.who !== 'scout').map((m, i) => <CastView key={i} m={m} seed={i + k * 3} {...castProps} />)}
             {Set.front && <Set.front opts={opts} t={ts} />}
-            {(sh.items ?? []).filter((it) => it.kind !== 'source').map((it, i) => <ItemView key={i} it={it} ts={ts} fps={fps} />)}
+            {(sh.items ?? []).filter((it) => it.kind !== 'source' && it.kind !== 'chip').map((it, i) => <ItemView key={i} it={it} ts={ts} fps={fps} />)}
             {(sh.cast ?? []).filter((m) => m.who === 'scout').map((m, i) => <CastView key={`s${i}`} m={m} seed={i + k * 5} {...castProps} />)}
           </g>
           {/* source lines sit outside the camera so they stay sharp and put */}
-          {(sh.items ?? []).filter((it) => it.kind === 'source').map((it, i) => (
-            <g key={i} transform={`translate(${it.x ?? 48} ${it.y ?? 44})`}>
+          {(sh.items ?? []).filter((it) => it.kind === 'source' || it.kind === 'chip').map((it, i) => (
+            <g key={i} transform={`translate(48 ${44 + i * 64})`}>
               <ItemView it={{...it, x: 0, y: 0}} ts={ts} fps={fps} />
             </g>
           ))}
@@ -215,7 +215,7 @@ const Picture: React.FC<{film: Film; amp: number}> = ({film, amp: voiceAmp}) => 
         });
         (s.items ?? []).forEach((it, j) => {
           const file = it.kind === 'stamp' ? 'stamp.wav' : it.kind === 'networth' ? 'mf_draw.wav' : it.kind === 'bars' ? 'mf_draw.wav' : it.kind === 'source' ? null : (it as any).count ? 'ticks.wav' : 'mf_pop.wav';
-          if (!file || (it as any).quiet) return;
+          if (!file || (it as any).quiet || (it as any).instant) return;
           out.push(
             <Sequence key={`it${i}-${j}`} from={from(s.start + (it.at ?? 0))} durationInFrames={50}>
               <Audio src={staticFile(`sfx/${file}`)} volume={it.kind === 'stamp' ? 0.4 : 0.22} />
