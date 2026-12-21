@@ -3,6 +3,7 @@
 // usage: node core/scripts/validate.mjs <scenes.json>
 import fs from 'node:fs';
 const film = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+if (film.format === 'mapfront') { await import('./validate_mapfront.mjs').then((m) => m.run(film)); process.exit(0); }
 const errors = [], warns = [];
 const E = (id, m) => errors.push(`${id}: ${m}`), W = (id, m) => warns.push(`${id}: ${m}`);
 const BANNED = [/\bnot (just |only |because )?[^.,;]{1,40}[,;]? but\b/i, /\bit'?s not [^.]{1,40}, it'?s\b/i, /\b(delve|testament|tapestry|pivotal|showcase|underscore[sd]?|landscape of|realm|unleash|game.changer)\b/i];

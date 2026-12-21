@@ -17,7 +17,7 @@ const file = process.argv[2];
 const film = JSON.parse(fs.readFileSync(file, 'utf8'));
 const voices = {narrator: 'aura-2-zeus-en', ...(film.voices ?? {}), ...(narrator ? {narrator} : {})};
 const voiceFor = (s) => voices[s.speaker ?? 'narrator'] ?? voices.narrator;
-const gap = Number(arg('--gap', 0.35));
+const gap = Number(arg('--gap', film.gap ?? 0.35));
 const name = path.basename(file).replace(/\.scenes\.json$|\.json$/, '');
 const dir = `out/vo/${name}`;
 fs.mkdirSync(dir, {recursive: true}); fs.mkdirSync('public/vo', {recursive: true});
@@ -53,8 +53,10 @@ for (const s of film.scenes) {
   const key = crypto.createHash('sha1').update(voice + '|' + s.vo).digest('hex').slice(0, 10);
   const mp3 = `${dir}/${s.id}-${key}.mp3`;
   if (!fs.existsSync(mp3)) await speak(s.vo, mp3, voice); // cached by voice + text: re-runs cost nothing
-  const lastEl = Math.max(0, ...s.elements.map((e) => (e.at ?? 0) + 1));
-  const dur = Math.max(seconds(mp3) + (s.gap ?? gap), lastEl);
+  const lastEl = Math.max(0, ...(s.elements ?? []).map((e) => (e.at ?? 0) + 1), ...(s.shots ?? []).map((sh) => (sh.at ?? 0) + 1));
+  const speech = seconds(mp3);
+  const dur = Math.max(speech + (s.gap ?? gap), lastEl);
+  s.vo_len = +speech.toFixed(3); // actual speech, for captions and lip-sync
   s.t_start = +t.toFixed(3); s.t_end = +(t + dur).toFixed(3);
   parts.push({mp3, dur}); t += dur;
   console.log(s.id, dur.toFixed(2) + 's');
