@@ -1,4 +1,4 @@
-export type Who = 'zara' | 'dex' | 'scout';
+export type Who = 'vance' | 'nadia' | 'kael' | 'scout';
 export type Emotion = 'curious' | 'skeptical' | 'alarmed' | 'laughing' | 'calm' | 'serious' | 'warm';
 export type ZaraFace = 'briefing' | 'skeptical' | 'alarmed' | 'laughing';
 export type DexFace = 'asking' | 'skeptical' | 'alarmed' | 'laughing';
@@ -10,7 +10,7 @@ export type CastMember = {
   y: number; // bust: bottom y (usually 1080 or the desk line); scout: body centre
   scale?: number;
   flip?: boolean;
-  face?: ZaraFace | DexFace; // fixed face; otherwise from the line's emotion when speaking
+  face?: 'explaining' | 'skeptical' | 'shock' | 'smirk'; // fixed face; otherwise from the line's emotion when speaking
   state?: ScoutState;
   to?: [number, number]; // scout: fly to this point over the shot
   at?: number; // seconds into the shot it appears (default 0)

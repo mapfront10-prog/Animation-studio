@@ -3,14 +3,12 @@
 This is the style pack for every Map Front video. It follows `RULEBOOK.md`, so read that first.
 
 ## What it draws
-- **Cast** (`src/cast.tsx`): Zara, Dex and Scout, traced from `characters/*.jpg`.
-  - Busts are flat cut-out puppets. Head and body are separate layers, so the head nods and the faces swap whole. There are no jointed limbs.
-  - Zara has four faces: briefing, skeptical, alarmed, laughing.
-  - Dex has four faces: asking, skeptical, alarmed, laughing.
-  - Scout has four states: patrol, watch, alert, zoom. Each state has its own sound.
+- **Cast** (`src/cast.tsx`): Vance, Nadia and Kael, traced from `characters/*-sheet.jpg`.
+  - Busts are cut-out puppets in a comic-illustration style. Head and body are separate layers, so the head nods and the faces swap whole. There are no jointed limbs.
+  - Each has four faces: explaining, skeptical, shock, smirk.
   - Mouths move with the real voice track. Characters blink and breathe.
 - **Sets** (`src/sets.tsx`): full-screen illustrated backgrounds.
-  - `briefing` is the home set: the map room with a desk in front. Its `opts.board` is `us`, `world` or `none`; `none` shows the world map.
+  - `briefing` is the home set: the dark war room, with a wall screen and a glowing map table in front. Its `opts.board` is `us` or `world`.
   - `map-us`: a real US map with `opts.highlight` (state name to colour) and `opts.dim`.
   - `map-world`: a real world map.
   - Other sets: `street`, `store` (`opts.sign`), `barbershop`, `classroom` (`opts.board` lines), `mill`, `office`, `house`, `arena` (a crowd), `table` (props from above), `graph`, `hill`.
@@ -28,7 +26,6 @@ This is the style pack for every Map Front video. It follows `RULEBOOK.md`, so r
 - **Sound:**
   - the voice track
   - the music bed `public/music/mapfront-bed.mp3`
-  - Scout's beeps, played when Scout appears
   - a pop when labels and props appear
   - a whir when charts draw
 
@@ -37,24 +34,24 @@ This is the style pack for every Map Front video. It follows `RULEBOOK.md`, so r
 ## Scenes file
 ```json
 { "format": "mapfront", "composition": "MapFront", "title": "...", "gap": 0.28,
-  "voices": {"zara": "aura-2-thalia-en", "dex": "aura-2-apollo-en"},
+  "voices": {"vance": "aura-2-zeus-en", "nadia": "aura-2-thalia-en", "kael": "aura-2-apollo-en"}, "cast": ["vance", "nadia", "kael"],
   "music_file": "music/mapfront-bed.mp3",
   "scenes": [
-    { "id": "L001", "speaker": "zara", "emotion": "curious", "vo": "One spoken line.",
+    { "id": "L001", "speaker": "vance", "emotion": "curious", "vo": "One spoken line.",
       "shots": [ { "set": "briefing", "cam": "push", "opts": {"board": "us"},
-                   "cast": [ {"who": "zara", "x": 760, "y": 930, "scale": 1.2} ],
+                   "cast": [ {"who": "vance", "x": 760, "y": 930, "scale": 1.2} ],
                    "items": [ {"kind": "label", "tag": "AGE", "num": "11", "x": 1250, "y": 430, "at": 0.3} ] } ],
-      "react": {"dex": "alarmed"} }
+      "react": {"kael": "shock"} }
   ] }
 ```
 - One scene is one spoken line, with a `speaker` and an `emotion` tag (curious, skeptical, alarmed, laughing, calm, serious or warm).
 - The speaker's face follows the emotion. A listener's face comes from `react`, and `face` on a cast member fixes it.
 - A scene with no `shots` keeps the previous picture. A shot's `at` cuts in partway through the line.
-- Bust `x`/`y` is the bottom centre of the jacket. In `briefing`, use y 930 at scale 1.2 for close-ups, and y 905 at scale 1.0 for two-shots. Scout's `x`/`y` is its body centre, and `to` makes it fly.
+- Bust `x`/`y` is the bottom centre of the jacket. In `briefing`, use y 930 at scale 1.2 for close-ups, and y 905 at scale 1.0 for two-shots. Three-shots use x 480 / 960 / 1440 at scale 0.92.
 
 ## Make and check
 - Builders live outside the repo (for example `build_05_buffett.py` with `mf_common.py`).
-- `node core/scripts/timing.mjs film.json` estimates the timings, and `node core/scripts/validate.mjs film.json` runs the rulebook checks. These cover emotions, at most 2 characters, a new picture every 6 s or less, Dex speaking every minute, the runtime, at most 1 stamp, and labels that overlap.
+- `node core/scripts/timing.mjs film.json` estimates the timings, and `node core/scripts/validate.mjs film.json` runs the rulebook checks. These cover emotions, at most 3 characters, a new picture every 6 s or less, Kael speaking every minute, the host opening, the runtime, at most 1 stamp, and labels that overlap.
 - Look at stills of every shot before pushing.
 - The CI voice step (`vo_deepgram.mjs`) writes real timings and `vo_len`, which the captions and lip-sync use.
 

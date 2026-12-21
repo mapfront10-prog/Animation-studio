@@ -22,7 +22,7 @@ export function run(film) {
     for (const sh of s.shots ?? []) {
       shotStarts.push(s.t_start + (sh.at ?? 0));
       const cast = (sh.cast ?? []).filter((m) => m.who !== 'scout' && !m.crowd);
-      if (cast.length > 2) E(s.id, `${cast.length} characters in one shot (max 2)`);
+      if (cast.length > 3) E(s.id, `${cast.length} characters in one shot (max 3)`);
       const labels = (sh.items ?? []).filter((it) => it.kind === 'label');
       labels.sort((a, b) => (a.at ?? 0) - (b.at ?? 0)).forEach((a, j) => {
         const b = labels[j + 1];
@@ -42,9 +42,12 @@ export function run(film) {
       W(s?.id ?? 'film', `${g.toFixed(1)} s on one picture at ${shotStarts[i - 1].toFixed(0)} s (rule: a new picture every 3-6 s)`);
     }
   }
-  // Dex at least once a minute
-  const dexT = scenes.filter((s) => s.speaker === 'dex').map((s) => s.t_start);
-  [0, ...dexT, end].forEach((t, i, a) => i && a[i] - a[i - 1] > 62 && W('film', `Dex silent from ${a[i - 1].toFixed(0)} s to ${a[i].toFixed(0)} s (speak at least once a minute)`));
+  // the audience proxy (Kael) at least once a minute
+  const proxy = film.proxy ?? 'kael';
+  const pT = scenes.filter((s) => s.speaker === proxy).map((s) => s.t_start);
+  [0, ...pT, end].forEach((t, i, a) => i && a[i] - a[i - 1] > 62 && W('film', `${proxy} silent from ${a[i - 1].toFixed(0)} s to ${a[i].toFixed(0)} s (speak at least once a minute)`));
+  // the host opens and closes
+  if (film.cast && scenes[0].speaker !== film.cast[0]) W(scenes[0].id, `the host (${film.cast[0]}) should open the video`);
   if (end < 290 || end > 490) W('film', `runtime ${(end / 60).toFixed(1)} min (rule: 5-8 min)`);
   console.log(`${scenes.length} lines, ${shotStarts.length - 1} shots, ${end.toFixed(1)} s`);
   warns.forEach((w) => console.log('  warn  ' + w));

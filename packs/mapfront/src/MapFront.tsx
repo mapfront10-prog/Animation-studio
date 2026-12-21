@@ -1,5 +1,5 @@
 // Map Front film: full-screen illustrated shots with hard cuts and slow push-ins (RULEBOOK section 3),
-// Zara + Dex dialogue with lip-sync from the voice track, Scout beeps, burned-in captions (section 5).
+// Vance + Nadia + Kael dialogue with lip-sync from the voice track, burned-in captions (section 5).
 import React from 'react';
 import {AbsoluteFill, Audio, Easing, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {useAudioData, visualizeAudio} from '@remotion/media-utils';
@@ -9,11 +9,11 @@ import '@fontsource/inter/900.css';
 import '@fontsource/oswald/600.css';
 import '@fontsource/oswald/700.css';
 import '@fontsource/ibm-plex-mono/600.css';
-import {Dex, Scout, Zara} from './cast';
+import {PUPPETS, type Face} from './cast';
 import {SETS} from './sets';
 import {Bars, Chip, Label, MapPin, NetWorth, Prop, Stamp} from './items';
 import {C, FONT_CAPTION} from './theme';
-import type {CastMember, DexFace, Emotion, Film, Item, Scene, ScoutState, Shot, ZaraFace} from './types';
+import type {CastMember, Emotion, Film, Item, Scene, Shot} from './types';
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
@@ -29,8 +29,7 @@ export const buildShots = (film: Film): TShot[] => {
 const speechLen = (s: Scene) => s.vo_len ?? Math.max(0.8, (s.t_end - s.t_start) - 0.3);
 
 // ---------- faces from the line's emotion (only the four sheet expressions) ----------
-const zaraFace = (e: Emotion): ZaraFace => (e === 'skeptical' ? 'skeptical' : e === 'alarmed' ? 'alarmed' : e === 'laughing' ? 'laughing' : 'briefing');
-const dexFace = (e: Emotion): DexFace => (e === 'skeptical' ? 'skeptical' : e === 'alarmed' ? 'alarmed' : e === 'laughing' ? 'laughing' : 'asking');
+const faceFor = (e: Emotion): Face => (e === 'skeptical' ? 'skeptical' : e === 'alarmed' ? 'shock' : e === 'laughing' ? 'smirk' : 'explaining');
 
 // ---------- camera ----------
 const camAt = (sh: TShot, ts: number): [number, number, number] => {
@@ -119,30 +118,20 @@ const ItemView: React.FC<{it: Item; ts: number; fps: number}> = ({it, ts, fps}) 
 const CastView: React.FC<{m: CastMember; scene: Scene; ts: number; t: number; amp: number; frame: number; fps: number; shotD: number; seed: number}> = ({m, scene, ts, t, amp, frame, fps, shotD, seed}) => {
   if (ts < (m.at ?? 0)) return null;
   const s = m.scale ?? 1;
-  if (m.who === 'scout') {
-    const p = m.to ? interpolate(ts, [m.at ?? 0, Math.max((m.at ?? 0) + 0.5, shotD - 0.3)], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)}) : 0;
-    const x = m.x + ((m.to?.[0] ?? m.x) - m.x) * p;
-    const y = m.y + ((m.to?.[1] ?? m.y) - m.y) * p + Math.sin(t * 2.4 + seed) * 9;
-    const tilt = m.to ? Math.sin(p * Math.PI) * ((m.to[0] - m.x) > 0 ? 6 : -6) : Math.sin(t * 1.3) * 2;
-    return (
-      <g transform={`translate(${x} ${y}) rotate(${tilt}) scale(${s * 0.62})`}>
-        <Scout state={(m.state ?? 'patrol') as ScoutState} t={t} />
-      </g>
-    );
-  }
+  if (m.who === 'scout') return null;
   const speaking = scene.speaker === m.who;
   const inSpeech = speaking && t >= scene.t_start && t <= scene.t_start + speechLen(scene) + 0.05;
   const open = inSpeech ? amp : 0;
   const react = scene.react?.[m.who];
   const emo = speaking ? scene.emotion : 'calm';
-  const face = (m.face ?? react ?? (m.who === 'zara' ? zaraFace(emo) : dexFace(emo))) as any;
+  const face = (m.face ?? react ?? faceFor(emo)) as Face;
   const blink = (frame + seed * 41) % 113 < 4;
   const nod = inSpeech ? Math.sin(t * 5.2 + seed) * (0.4 + amp) : Math.sin(t * 0.9 + seed) * 0.25;
   const breathe = Math.sin(t * 1.7 + seed);
-  const tilt = face === 'skeptical' ? 2.5 : 0;
+  const tilt = face === 'skeptical' ? 2 : 0;
   return (
     <g transform={`translate(${m.x} ${m.y}) scale(${s}) rotate(${tilt})`}>
-      {m.who === 'zara' ? <Zara face={face} open={open} blink={blink} nod={nod} breathe={breathe} /> : <Dex face={face} open={open} blink={blink} nod={nod} breathe={breathe} />}
+      {React.createElement(PUPPETS[m.who as keyof typeof PUPPETS], {face, open, blink, nod, breathe})}
     </g>
   );
 };
@@ -205,14 +194,6 @@ const Picture: React.FC<{film: Film; amp: number}> = ({film, amp: voiceAmp}) => 
       {shots.flatMap((s, i) => {
         const out: React.ReactNode[] = [];
         const from = (sec: number) => Math.max(0, Math.round(sec * fps));
-        (s.cast ?? []).forEach((m, j) => {
-          if (m.who !== 'scout') return;
-          out.push(
-            <Sequence key={`sc${i}-${j}`} from={from(s.start + (m.at ?? 0) + 0.1)} durationInFrames={40}>
-              <Audio src={staticFile(`sfx/mf_${m.state ?? 'patrol'}.wav`)} volume={0.28} />
-            </Sequence>,
-          );
-        });
         (s.items ?? []).forEach((it, j) => {
           const file = it.kind === 'stamp' ? 'stamp.wav' : it.kind === 'networth' ? 'mf_draw.wav' : it.kind === 'bars' ? 'mf_draw.wav' : it.kind === 'source' ? null : (it as any).count ? 'ticks.wav' : 'mf_pop.wav';
           if (!file || (it as any).quiet || (it as any).instant) return;

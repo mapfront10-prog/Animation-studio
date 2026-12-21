@@ -1,11 +1,17 @@
 {
   "format": "mapfront",
   "composition": "MapFront",
+  "cast": [
+    "vance",
+    "nadia",
+    "kael"
+  ],
   "title": "Warren Buffett's Whole Life on One Line",
   "fps": 30,
   "voices": {
-    "zara": "aura-2-thalia-en",
-    "dex": "aura-2-apollo-en"
+    "vance": "aura-2-zeus-en",
+    "nadia": "aura-2-thalia-en",
+    "kael": "aura-2-apollo-en"
   },
   "gap": 0.28,
   "music_file": "music/mapfront-bed.mp3",
@@ -13,7 +19,7 @@
   "scenes": [
     {
       "id": "L001",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "curious",
       "vo": "This line is one man's money, from the day he was born to age ninety-six.",
       "elements": [],
@@ -88,7 +94,7 @@
     },
     {
       "id": "L002",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "serious",
       "vo": "For his first fifty years, it looks almost flat.",
       "elements": [],
@@ -138,7 +144,7 @@
     },
     {
       "id": "L003",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "skeptical",
       "vo": "Wait. The most famous investor in history was barely rich until fifty?",
       "elements": [],
@@ -155,7 +161,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
@@ -170,7 +176,7 @@
     },
     {
       "id": "L004",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "He was rich. But about ninety-nine percent of his fortune came after his fiftieth birthday.",
       "elements": [],
@@ -187,7 +193,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -234,7 +240,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -268,7 +274,7 @@
     },
     {
       "id": "L005",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "warm",
       "vo": "This is Warren Buffett's line. He died on December first, 2026, at ninety-six.",
       "elements": [],
@@ -282,22 +288,9 @@
           ],
           "opts": {
             "highlight": {
-              "Nebraska": "#A9B97C"
+              "Nebraska": "#B07A26"
             }
           },
-          "cast": [
-            {
-              "who": "scout",
-              "x": 1500,
-              "y": 260,
-              "state": "patrol",
-              "scale": 1,
-              "to": [
-                1250,
-                330
-              ]
-            }
-          ],
           "items": [
             {
               "kind": "pin",
@@ -321,29 +314,35 @@
     },
     {
       "id": "L006",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "warm",
-      "vo": "I'm Zara. This is Dex. And today we follow that line, one age at a time.",
+      "vo": "I'm Vance. With me are Nadia, our analyst, and Kael, our correspondent. Today we follow that line, one age at a time.",
       "elements": [],
       "shots": [
         {
           "set": "briefing",
           "cam": "push",
           "opts": {
-            "board": "us"
+            "board": "world"
           },
           "cast": [
             {
-              "who": "zara",
-              "x": 620,
+              "who": "vance",
+              "x": 480,
               "y": 905,
-              "scale": 1
+              "scale": 0.92
             },
             {
-              "who": "dex",
-              "x": 1300,
+              "who": "nadia",
+              "x": 960,
               "y": 905,
-              "scale": 1
+              "scale": 0.92
+            },
+            {
+              "who": "kael",
+              "x": 1440,
+              "y": 905,
+              "scale": 0.92
             }
           ]
         },
@@ -362,32 +361,38 @@
             ]
           },
           "opts": {
-            "board": "us"
+            "board": "world"
           },
           "cast": [
             {
-              "who": "zara",
-              "x": 620,
+              "who": "vance",
+              "x": 480,
               "y": 905,
-              "scale": 1
+              "scale": 0.92
             },
             {
-              "who": "dex",
-              "x": 1300,
+              "who": "nadia",
+              "x": 960,
               "y": 905,
-              "scale": 1
+              "scale": 0.92
+            },
+            {
+              "who": "kael",
+              "x": 1440,
+              "y": 905,
+              "scale": 0.92
             }
           ],
-          "at": 3.2
+          "at": 4.4
         }
       ],
-      "vo_len": 6.19,
+      "vo_len": 8.52,
       "t_start": 26.17,
-      "t_end": 32.65
+      "t_end": 34.97
     },
     {
       "id": "L007",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "One line, one life. Let's find out where it bends.",
       "elements": [],
@@ -400,30 +405,30 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 620,
               "y": 905,
               "scale": 1
             },
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1300,
               "y": 905,
               "scale": 1,
-              "face": "asking"
+              "face": "explaining"
             }
           ]
         }
       ],
       "vo_len": 3.87,
-      "t_start": 32.65,
-      "t_end": 36.8
+      "t_start": 34.97,
+      "t_end": 39.12
     },
     {
       "id": "L008",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "warm",
-      "vo": "Let's go to the map.",
+      "vo": "Let's start where he did.",
       "elements": [],
       "shots": [
         {
@@ -438,22 +443,22 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 760,
               "y": 930,
               "scale": 1.2,
-              "face": "briefing"
+              "face": "explaining"
             }
           ]
         }
       ],
       "vo_len": 1.94,
-      "t_start": 36.8,
-      "t_end": 39.01
+      "t_start": 39.12,
+      "t_end": 41.34
     },
     {
       "id": "L009",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "Omaha, Nebraska. Buffett is born here in 1930.",
       "elements": [],
@@ -474,22 +479,9 @@
           },
           "opts": {
             "highlight": {
-              "Nebraska": "#A9B97C"
+              "Nebraska": "#B07A26"
             }
           },
-          "cast": [
-            {
-              "who": "scout",
-              "x": 1700,
-              "y": 200,
-              "state": "zoom",
-              "scale": 1,
-              "to": [
-                1180,
-                300
-              ]
-            }
-          ],
           "items": [
             {
               "kind": "pin",
@@ -503,12 +495,12 @@
         }
       ],
       "vo_len": 3.1,
-      "t_start": 39.01,
-      "t_end": 42.39
+      "t_start": 41.34,
+      "t_end": 44.71
     },
     {
       "id": "L010",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "At six, he buys packs of gum from his grandfather's grocery store and sells them door to door.",
       "elements": [],
@@ -579,12 +571,12 @@
         }
       ],
       "vo_len": 6.97,
-      "t_start": 42.39,
-      "t_end": 49.64
+      "t_start": 44.71,
+      "t_end": 51.96
     },
     {
       "id": "L011",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "Six years old, and already running a side business?",
       "elements": [],
@@ -601,7 +593,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2
@@ -610,12 +602,12 @@
         }
       ],
       "vo_len": 3.48,
-      "t_start": 49.64,
-      "t_end": 53.4
+      "t_start": 51.96,
+      "t_end": 55.73
     },
     {
       "id": "L012",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "And saving. By eleven, he has a hundred and fourteen dollars and seventy-five cents.",
       "elements": [],
@@ -711,12 +703,12 @@
         }
       ],
       "vo_len": 5.42,
-      "t_start": 53.4,
-      "t_end": 59.1
+      "t_start": 55.73,
+      "t_end": 61.42
     },
     {
       "id": "L013",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "In 1942, he puts all of it into one stock.",
       "elements": [],
@@ -739,12 +731,12 @@
         }
       ],
       "vo_len": 3.87,
-      "t_start": 59.1,
-      "t_end": 63.25
+      "t_start": 61.42,
+      "t_end": 65.58
     },
     {
       "id": "L014",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "Three shares of Cities Service preferred, at thirty-eight dollars each.",
       "elements": [],
@@ -777,12 +769,12 @@
         }
       ],
       "vo_len": 3.87,
-      "t_start": 63.25,
-      "t_end": 67.4
+      "t_start": 65.58,
+      "t_end": 69.73
     },
     {
       "id": "L015",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "serious",
       "vo": "Then the price falls to twenty-seven.",
       "elements": [],
@@ -790,15 +782,6 @@
         {
           "set": "table",
           "cam": "pull",
-          "cast": [
-            {
-              "who": "scout",
-              "x": 1500,
-              "y": 300,
-              "state": "alert",
-              "scale": 1
-            }
-          ],
           "items": [
             {
               "kind": "prop",
@@ -830,12 +813,12 @@
         }
       ],
       "vo_len": 2.32,
-      "t_start": 67.4,
-      "t_end": 70.01
+      "t_start": 69.73,
+      "t_end": 72.33
     },
     {
       "id": "L016",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "alarmed",
       "vo": "He lost almost a third of his savings? At eleven?",
       "elements": [],
@@ -852,22 +835,22 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
-              "face": "alarmed"
+              "face": "shock"
             }
           ]
         }
       ],
       "vo_len": 3.87,
-      "t_start": 70.01,
-      "t_end": 74.16
+      "t_start": 72.33,
+      "t_end": 76.48
     },
     {
       "id": "L017",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "Only on paper. He waits, and sells when it climbs back to forty.",
       "elements": [],
@@ -884,7 +867,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -905,12 +888,12 @@
         }
       ],
       "vo_len": 5.03,
-      "t_start": 74.16,
-      "t_end": 79.47
+      "t_start": 76.48,
+      "t_end": 81.79
     },
     {
       "id": "L018",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "skeptical",
       "vo": "Then the stock keeps going, to about two hundred dollars a share.",
       "elements": [],
@@ -927,7 +910,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2,
@@ -954,12 +937,12 @@
         }
       ],
       "vo_len": 4.65,
-      "t_start": 79.47,
-      "t_end": 84.39
+      "t_start": 81.79,
+      "t_end": 86.72
     },
     {
       "id": "L019",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "laughing",
       "vo": "Ouch. Lesson one: don't sell too early.",
       "elements": [],
@@ -976,22 +959,22 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
-              "face": "laughing"
+              "face": "smirk"
             }
           ]
         }
       ],
       "vo_len": 2.71,
-      "t_start": 84.39,
-      "t_end": 87.38
+      "t_start": 86.72,
+      "t_end": 89.71
     },
     {
       "id": "L020",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "warm",
       "vo": "He later called it an early lesson in patience.",
       "elements": [],
@@ -1004,29 +987,29 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 620,
               "y": 905,
               "scale": 1,
-              "face": "briefing"
+              "face": "explaining"
             },
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1300,
               "y": 905,
               "scale": 1,
-              "face": "asking"
+              "face": "explaining"
             }
           ]
         }
       ],
       "vo_len": 3.48,
-      "t_start": 87.38,
-      "t_end": 91.15
+      "t_start": 89.71,
+      "t_end": 93.47
     },
     {
       "id": "L021",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "On our line, age eleven is a dot you can't even see.",
       "elements": [],
@@ -1057,14 +1040,14 @@
         }
       ],
       "vo_len": 4.65,
-      "t_start": 91.15,
-      "t_end": 96.07
+      "t_start": 93.47,
+      "t_end": 98.4
     },
     {
       "id": "L022",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
-      "vo": "Scout, can you zoom in for us?",
+      "vo": "Can we zoom in on that dot?",
       "elements": [],
       "shots": [
         {
@@ -1079,7 +1062,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2
@@ -1088,12 +1071,12 @@
         }
       ],
       "vo_len": 2.71,
-      "t_start": 96.07,
-      "t_end": 99.06
+      "t_start": 98.4,
+      "t_end": 101.39
     },
     {
       "id": "L023",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "Here are his first twenty-six years, zoomed in about a million times.",
       "elements": [],
@@ -1101,15 +1084,6 @@
         {
           "set": "graph",
           "cam": "push",
-          "cast": [
-            {
-              "who": "scout",
-              "x": 420,
-              "y": 260,
-              "state": "zoom",
-              "scale": 0.8
-            }
-          ],
           "items": [
             {
               "kind": "networth",
@@ -1134,12 +1108,12 @@
         }
       ],
       "vo_len": 4.65,
-      "t_start": 99.06,
-      "t_end": 103.99
+      "t_start": 101.39,
+      "t_end": 106.31
     },
     {
       "id": "L024",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "In 1942, his father wins a seat in Congress, and the family moves to Washington.",
       "elements": [],
@@ -1158,19 +1132,6 @@
               1.45
             ]
           },
-          "cast": [
-            {
-              "who": "scout",
-              "x": 1300,
-              "y": 250,
-              "state": "patrol",
-              "scale": 1,
-              "to": [
-                1450,
-                330
-              ]
-            }
-          ],
           "items": [
             {
               "kind": "pin",
@@ -1204,15 +1165,6 @@
               1.22
             ]
           },
-          "cast": [
-            {
-              "who": "scout",
-              "x": 1450,
-              "y": 330,
-              "state": "patrol",
-              "scale": 1
-            }
-          ],
           "items": [
             {
               "kind": "pin",
@@ -1237,12 +1189,12 @@
         }
       ],
       "vo_len": 5.81,
-      "t_start": 103.99,
-      "t_end": 110.07
+      "t_start": 106.31,
+      "t_end": 112.4
     },
     {
       "id": "L025",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "There, Warren delivers newspapers.",
       "elements": [],
@@ -1264,12 +1216,12 @@
         }
       ],
       "vo_len": 1.55,
-      "t_start": 110.07,
-      "t_end": 111.9
+      "t_start": 112.4,
+      "t_end": 114.23
     },
     {
       "id": "L026",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "At thirteen, he files his first tax return. He deducts his bike as a work expense.",
       "elements": [],
@@ -1353,12 +1305,12 @@
         }
       ],
       "vo_len": 6.19,
-      "t_start": 111.9,
-      "t_end": 118.38
+      "t_start": 114.23,
+      "t_end": 120.7
     },
     {
       "id": "L027",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "laughing",
       "vo": "Thirteen, and already writing off the bike!",
       "elements": [],
@@ -1375,22 +1327,22 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
-              "face": "laughing"
+              "face": "smirk"
             }
           ]
         }
       ],
       "vo_len": 2.71,
-      "t_start": 118.38,
-      "t_end": 121.37
+      "t_start": 120.7,
+      "t_end": 123.69
     },
     {
       "id": "L028",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "In high school, he and a friend buy a pinball machine and put it in a barbershop.",
       "elements": [],
@@ -1440,12 +1392,12 @@
         }
       ],
       "vo_len": 6.58,
-      "t_start": 121.37,
-      "t_end": 128.23
+      "t_start": 123.69,
+      "t_end": 130.55
     },
     {
       "id": "L029",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "Soon they run three machines. They sell the business for twelve hundred dollars.",
       "elements": [],
@@ -1482,12 +1434,12 @@
         }
       ],
       "vo_len": 5.03,
-      "t_start": 128.23,
-      "t_end": 133.54
+      "t_start": 130.55,
+      "t_end": 135.86
     },
     {
       "id": "L030",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "By twenty-one, his savings come to about twenty thousand dollars.",
       "elements": [],
@@ -1522,12 +1474,12 @@
         }
       ],
       "vo_len": 3.87,
-      "t_start": 133.54,
-      "t_end": 137.69
+      "t_start": 135.86,
+      "t_end": 140.01
     },
     {
       "id": "L031",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "That's a lot for a young guy in 1951. But it's not famous rich.",
       "elements": [],
@@ -1540,13 +1492,13 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 620,
               "y": 905,
               "scale": 1
             },
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1300,
               "y": 905,
               "scale": 1,
@@ -1573,13 +1525,13 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 620,
               "y": 905,
               "scale": 1
             },
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1300,
               "y": 905,
               "scale": 1,
@@ -1590,12 +1542,12 @@
         }
       ],
       "vo_len": 5.42,
-      "t_start": 137.69,
-      "t_end": 143.39
+      "t_start": 140.01,
+      "t_end": 145.71
     },
     {
       "id": "L032",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "Right. Around nineteen, he reads a book that changes how he invests.",
       "elements": [],
@@ -1623,12 +1575,12 @@
         }
       ],
       "vo_len": 4.65,
-      "t_start": 143.39,
-      "t_end": 148.31
+      "t_start": 145.71,
+      "t_end": 150.64
     },
     {
       "id": "L033",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "The Intelligent Investor, by Benjamin Graham. Then he studies under Graham at Columbia.",
       "elements": [],
@@ -1654,12 +1606,12 @@
         }
       ],
       "vo_len": 5.03,
-      "t_start": 148.31,
-      "t_end": 153.63
+      "t_start": 150.64,
+      "t_end": 155.95
     },
     {
       "id": "L034",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "What did Graham teach that was so special?",
       "elements": [],
@@ -1676,7 +1628,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2
@@ -1685,12 +1637,12 @@
         }
       ],
       "vo_len": 3.1,
-      "t_start": 153.63,
-      "t_end": 157
+      "t_start": 155.95,
+      "t_end": 159.33
     },
     {
       "id": "L035",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "Buy a business for less than it's worth. Leave a margin of safety in case you're wrong.",
       "elements": [],
@@ -1707,7 +1659,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -1751,7 +1703,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -1776,12 +1728,12 @@
         }
       ],
       "vo_len": 6.58,
-      "t_start": 157,
-      "t_end": 163.86
+      "t_start": 159.33,
+      "t_end": 166.19
     },
     {
       "id": "L036",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "skeptical",
       "vo": "Sounds simple.",
       "elements": [],
@@ -1798,7 +1750,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
@@ -1808,12 +1760,12 @@
         }
       ],
       "vo_len": 0.77,
-      "t_start": 163.86,
-      "t_end": 164.92
+      "t_start": 166.19,
+      "t_end": 167.24
     },
     {
       "id": "L037",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "skeptical",
       "vo": "Simple to say. Very hard to wait for.",
       "elements": [],
@@ -1830,7 +1782,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2,
@@ -1840,14 +1792,14 @@
         }
       ],
       "vo_len": 3.1,
-      "t_start": 164.92,
-      "t_end": 168.3
+      "t_start": 167.24,
+      "t_end": 170.62
     },
     {
       "id": "L038",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "warm",
-      "vo": "Let's go back to the map.",
+      "vo": "Back to the map.",
       "elements": [],
       "shots": [
         {
@@ -1858,34 +1810,27 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 620,
               "y": 905,
               "scale": 1
             },
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1300,
               "y": 905,
               "scale": 1
-            },
-            {
-              "who": "scout",
-              "x": 960,
-              "y": 300,
-              "state": "patrol",
-              "scale": 0.8
             }
           ]
         }
       ],
-      "vo_len": 2.32,
-      "t_start": 168.3,
-      "t_end": 170.9
+      "vo_len": 1.55,
+      "t_start": 170.62,
+      "t_end": 172.45
     },
     {
       "id": "L039",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "In 1956, he leaves New York and moves home to Omaha.",
       "elements": [],
@@ -1895,22 +1840,9 @@
           "cam": "push",
           "opts": {
             "highlight": {
-              "Nebraska": "#A9B97C"
+              "Nebraska": "#B07A26"
             }
           },
-          "cast": [
-            {
-              "who": "scout",
-              "x": 1550,
-              "y": 240,
-              "state": "patrol",
-              "scale": 1,
-              "to": [
-                1150,
-                280
-              ]
-            }
-          ],
           "items": [
             {
               "kind": "pin",
@@ -1932,12 +1864,12 @@
         }
       ],
       "vo_len": 4.26,
-      "t_start": 170.9,
-      "t_end": 175.44
+      "t_start": 172.45,
+      "t_end": 176.98
     },
     {
       "id": "L040",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "At twenty-five, he starts an investment partnership with seven partners, mostly family and friends.",
       "elements": [],
@@ -1989,12 +1921,12 @@
         }
       ],
       "vo_len": 5.42,
-      "t_start": 175.44,
-      "t_end": 181.14
+      "t_start": 176.98,
+      "t_end": 182.68
     },
     {
       "id": "L041",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "They put in a hundred and five thousand dollars.",
       "elements": [],
@@ -2031,12 +1963,12 @@
         }
       ],
       "vo_len": 3.48,
-      "t_start": 181.14,
-      "t_end": 184.9
+      "t_start": 182.68,
+      "t_end": 186.45
     },
     {
       "id": "L042",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "And how much did Buffett put in?",
       "elements": [],
@@ -2053,7 +1985,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2
@@ -2062,12 +1994,12 @@
         }
       ],
       "vo_len": 2.71,
-      "t_start": 184.9,
-      "t_end": 187.89
+      "t_start": 186.45,
+      "t_end": 189.44
     },
     {
       "id": "L043",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "laughing",
       "vo": "One hundred dollars.",
       "elements": [],
@@ -2084,11 +2016,11 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2,
-              "face": "laughing"
+              "face": "smirk"
             }
           ],
           "items": [
@@ -2106,12 +2038,12 @@
         }
       ],
       "vo_len": 1.16,
-      "t_start": 187.89,
-      "t_end": 189.33
+      "t_start": 189.44,
+      "t_end": 190.88
     },
     {
       "id": "L044",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "laughing",
       "vo": "A hundred bucks? That's less than his first stock!",
       "elements": [],
@@ -2128,22 +2060,22 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
-              "face": "laughing"
+              "face": "smirk"
             }
           ]
         }
       ],
       "vo_len": 3.48,
-      "t_start": 189.33,
-      "t_end": 193.09
+      "t_start": 190.88,
+      "t_end": 194.64
     },
     {
       "id": "L045",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "But above a four percent yearly return, he keeps half the profits. So his share grows fast.",
       "elements": [],
@@ -2193,12 +2125,12 @@
         }
       ],
       "vo_len": 6.58,
-      "t_start": 193.09,
-      "t_end": 199.95
+      "t_start": 194.64,
+      "t_end": 201.5
     },
     {
       "id": "L046",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "From 1957 to 1968, the partnership gains about thirty-one percent a year. The Dow, about nine.",
       "elements": [],
@@ -2214,13 +2146,13 @@
                   "label": "BUFFETT PARTNERSHIP",
                   "value": 31.6,
                   "text": "31.6% / yr",
-                  "color": "#556B2F"
+                  "color": "#F2B33D"
                 },
                 {
                   "label": "DOW JONES",
                   "value": 9.1,
                   "text": "9.1% / yr",
-                  "color": "#8A9199"
+                  "color": "#5C7A99"
                 }
               ],
               "x": 300,
@@ -2254,13 +2186,13 @@
                   "label": "BUFFETT PARTNERSHIP",
                   "value": 31.6,
                   "text": "31.6% / yr",
-                  "color": "#556B2F"
+                  "color": "#F2B33D"
                 },
                 {
                   "label": "DOW JONES",
                   "value": 9.1,
                   "text": "9.1% / yr",
-                  "color": "#8A9199"
+                  "color": "#5C7A99"
                 }
               ],
               "x": 300,
@@ -2276,12 +2208,12 @@
         }
       ],
       "vo_len": 6.19,
-      "t_start": 199.95,
-      "t_end": 206.43
+      "t_start": 201.5,
+      "t_end": 207.98
     },
     {
       "id": "L047",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "By around thirty, Buffett is a millionaire.",
       "elements": [],
@@ -2317,12 +2249,12 @@
         }
       ],
       "vo_len": 2.71,
-      "t_start": 206.43,
-      "t_end": 209.42
+      "t_start": 207.98,
+      "t_end": 210.97
     },
     {
       "id": "L048",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "alarmed",
       "vo": "A millionaire by thirty! So that's the steep part, right?",
       "elements": [],
@@ -2339,22 +2271,22 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
-              "face": "alarmed"
+              "face": "shock"
             }
           ]
         }
       ],
       "vo_len": 3.87,
-      "t_start": 209.42,
-      "t_end": 213.57
+      "t_start": 210.97,
+      "t_end": 215.12
     },
     {
       "id": "L049",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "skeptical",
       "vo": "Look at the real scale.",
       "elements": [],
@@ -2395,12 +2327,12 @@
         }
       ],
       "vo_len": 1.94,
-      "t_start": 213.57,
-      "t_end": 215.78
+      "t_start": 215.12,
+      "t_end": 217.33
     },
     {
       "id": "L050",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "On a line that ends at a hundred fifty-seven billion, one million is still flat.",
       "elements": [],
@@ -2467,12 +2399,12 @@
         }
       ],
       "vo_len": 5.81,
-      "t_start": 215.78,
-      "t_end": 221.87
+      "t_start": 217.33,
+      "t_end": 223.42
     },
     {
       "id": "L051",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "alarmed",
       "vo": "A million dollars doesn't even show up?",
       "elements": [],
@@ -2489,22 +2421,22 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
-              "face": "alarmed"
+              "face": "shock"
             }
           ]
         }
       ],
       "vo_len": 2.71,
-      "t_start": 221.87,
-      "t_end": 224.86
+      "t_start": 223.42,
+      "t_end": 226.41
     },
     {
       "id": "L052",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "laughing",
       "vo": "Not even a pixel.",
       "elements": [],
@@ -2521,22 +2453,22 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 760,
               "y": 930,
               "scale": 1.2,
-              "face": "laughing"
+              "face": "smirk"
             }
           ]
         }
       ],
       "vo_len": 1.55,
-      "t_start": 224.86,
-      "t_end": 226.69
+      "t_start": 226.41,
+      "t_end": 228.24
     },
     {
       "id": "L053",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "In 1965, at thirty-four, he takes control of a struggling textile company: Berkshire Hathaway.",
       "elements": [],
@@ -2582,12 +2514,12 @@
         }
       ],
       "vo_len": 5.42,
-      "t_start": 226.69,
-      "t_end": 232.39
+      "t_start": 228.24,
+      "t_end": 233.94
     },
     {
       "id": "L054",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "skeptical",
       "vo": "A textile mill? That's the famous investment?",
       "elements": [],
@@ -2604,7 +2536,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
@@ -2614,28 +2546,19 @@
         }
       ],
       "vo_len": 2.71,
-      "t_start": 232.39,
-      "t_end": 235.38
+      "t_start": 233.94,
+      "t_end": 236.93
     },
     {
       "id": "L055",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "laughing",
       "vo": "He later called buying it a big mistake. But he turned it into a company that buys other companies.",
       "elements": [],
       "shots": [
         {
           "set": "mill",
-          "cam": "pull",
-          "cast": [
-            {
-              "who": "scout",
-              "x": 1500,
-              "y": 240,
-              "state": "watch",
-              "scale": 1
-            }
-          ]
+          "cam": "pull"
         },
         {
           "set": "map-us",
@@ -2665,12 +2588,12 @@
         }
       ],
       "vo_len": 7.35,
-      "t_start": 235.38,
-      "t_end": 243.01
+      "t_start": 236.93,
+      "t_end": 244.56
     },
     {
       "id": "L056",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "Insurance first. Insurers hold customers' money before claims are paid, and he could invest it.",
       "elements": [],
@@ -2720,12 +2643,12 @@
         }
       ],
       "vo_len": 5.81,
-      "t_start": 243.01,
-      "t_end": 249.1
+      "t_start": 244.56,
+      "t_end": 250.65
     },
     {
       "id": "L057",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "So when does the line finally take off?",
       "elements": [],
@@ -2738,28 +2661,28 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 620,
               "y": 905,
               "scale": 1
             },
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1300,
               "y": 905,
               "scale": 1,
-              "face": "asking"
+              "face": "explaining"
             }
           ]
         }
       ],
       "vo_len": 3.1,
-      "t_start": 249.1,
-      "t_end": 252.48
+      "t_start": 250.65,
+      "t_end": 254.02
     },
     {
       "id": "L058",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "serious",
       "vo": "Not yet. In the mid-seventies, the market falls hard.",
       "elements": [],
@@ -2769,25 +2692,16 @@
           "cam": "pull",
           "opts": {
             "dim": true
-          },
-          "cast": [
-            {
-              "who": "scout",
-              "x": 960,
-              "y": 300,
-              "state": "alert",
-              "scale": 1
-            }
-          ]
+          }
         }
       ],
       "vo_len": 3.48,
-      "t_start": 252.48,
-      "t_end": 256.24
+      "t_start": 254.02,
+      "t_end": 257.79
     },
     {
       "id": "L059",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "serious",
       "vo": "His fortune drops from about thirty-four million to nineteen million.",
       "elements": [],
@@ -2822,12 +2736,12 @@
         }
       ],
       "vo_len": 3.87,
-      "t_start": 256.24,
-      "t_end": 260.39
+      "t_start": 257.79,
+      "t_end": 261.94
     },
     {
       "id": "L060",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "alarmed",
       "vo": "He loses almost half!",
       "elements": [],
@@ -2844,22 +2758,22 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
-              "face": "alarmed"
+              "face": "shock"
             }
           ]
         }
       ],
       "vo_len": 1.55,
-      "t_start": 260.39,
-      "t_end": 262.22
+      "t_start": 261.94,
+      "t_end": 263.77
     },
     {
       "id": "L061",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "He doesn't panic. He keeps buying while prices are low.",
       "elements": [],
@@ -2876,7 +2790,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -2885,12 +2799,12 @@
         }
       ],
       "vo_len": 3.87,
-      "t_start": 262.22,
-      "t_end": 266.37
+      "t_start": 263.77,
+      "t_end": 267.92
     },
     {
       "id": "L062",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "At forty-eight, he's worth a hundred million. At fifty-two, about two hundred fifty million.",
       "elements": [],
@@ -2967,12 +2881,12 @@
         }
       ],
       "vo_len": 5.42,
-      "t_start": 266.37,
-      "t_end": 272.07
+      "t_start": 267.92,
+      "t_end": 273.62
     },
     {
       "id": "L063",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "Two hundred fifty million. Now he's seriously rich.",
       "elements": [],
@@ -2989,7 +2903,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2
@@ -2998,12 +2912,12 @@
         }
       ],
       "vo_len": 3.1,
-      "t_start": 272.07,
-      "t_end": 275.45
+      "t_start": 273.62,
+      "t_end": 276.99
     },
     {
       "id": "L064",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "skeptical",
       "vo": "Now watch the full scale again.",
       "elements": [],
@@ -3044,12 +2958,12 @@
         }
       ],
       "vo_len": 2.32,
-      "t_start": 275.45,
-      "t_end": 278.05
+      "t_start": 276.99,
+      "t_end": 279.6
     },
     {
       "id": "L065",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "alarmed",
       "vo": "It's still flat!",
       "elements": [],
@@ -3066,22 +2980,22 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
-              "face": "alarmed"
+              "face": "shock"
             }
           ]
         }
       ],
       "vo_len": 1.16,
-      "t_start": 278.05,
-      "t_end": 279.49
+      "t_start": 279.6,
+      "t_end": 281.04
     },
     {
       "id": "L066",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "At fifty-six, in 1986, he becomes a billionaire.",
       "elements": [],
@@ -3112,12 +3026,12 @@
         }
       ],
       "vo_len": 3.1,
-      "t_start": 279.49,
-      "t_end": 282.87
+      "t_start": 281.04,
+      "t_end": 284.42
     },
     {
       "id": "L067",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "Every spring, thousands of shareholders come to Omaha for Berkshire's annual meeting.",
       "elements": [],
@@ -3137,12 +3051,12 @@
         }
       ],
       "vo_len": 4.65,
-      "t_start": 282.87,
-      "t_end": 287.79
+      "t_start": 284.42,
+      "t_end": 289.34
     },
     {
       "id": "L068",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "They travel to a company meeting? On purpose?",
       "elements": [],
@@ -3159,7 +3073,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
@@ -3169,12 +3083,12 @@
         }
       ],
       "vo_len": 3.1,
-      "t_start": 287.79,
-      "t_end": 291.17
+      "t_start": 289.34,
+      "t_end": 292.72
     },
     {
       "id": "L069",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "laughing",
       "vo": "Buffett called it Woodstock for capitalists.",
       "elements": [],
@@ -3192,12 +3106,12 @@
         }
       ],
       "vo_len": 2.32,
-      "t_start": 291.17,
-      "t_end": 293.77
+      "t_start": 292.72,
+      "t_end": 295.32
     },
     {
       "id": "L070",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "He answered their questions for hours. And every year he wrote them a long, plain-spoken letter.",
       "elements": [],
@@ -3247,12 +3161,12 @@
         }
       ],
       "vo_len": 6.19,
-      "t_start": 293.77,
-      "t_end": 300.25
+      "t_start": 295.32,
+      "t_end": 301.79
     },
     {
       "id": "L071",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "At seventy-seven, Forbes names him the richest person in the world, at sixty-two billion dollars.",
       "elements": [],
@@ -3331,12 +3245,12 @@
         }
       ],
       "vo_len": 5.81,
-      "t_start": 300.25,
-      "t_end": 306.33
+      "t_start": 301.79,
+      "t_end": 307.88
     },
     {
       "id": "L072",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "At ninety, about eighty-five billion. At ninety-five, almost a hundred and fifty.",
       "elements": [],
@@ -3372,12 +3286,12 @@
         }
       ],
       "vo_len": 4.65,
-      "t_start": 306.33,
-      "t_end": 311.26
+      "t_start": 307.88,
+      "t_end": 312.81
     },
     {
       "id": "L073",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "alarmed",
       "vo": "So after fifty, the line goes almost straight up!",
       "elements": [],
@@ -3385,15 +3299,6 @@
         {
           "set": "graph",
           "cam": "push",
-          "cast": [
-            {
-              "who": "scout",
-              "x": 560,
-              "y": 330,
-              "state": "zoom",
-              "scale": 0.8
-            }
-          ],
           "items": [
             {
               "kind": "networth",
@@ -3422,12 +3327,12 @@
         }
       ],
       "vo_len": 3.48,
-      "t_start": 311.26,
-      "t_end": 315.02
+      "t_start": 312.81,
+      "t_end": 316.57
     },
     {
       "id": "L074",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "serious",
       "vo": "That's the ninety-nine percent we started with.",
       "elements": [],
@@ -3444,7 +3349,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -3465,12 +3370,12 @@
         }
       ],
       "vo_len": 2.71,
-      "t_start": 315.02,
-      "t_end": 318.01
+      "t_start": 316.57,
+      "t_end": 319.56
     },
     {
       "id": "L075",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "But why? Did he suddenly get smarter at fifty?",
       "elements": [],
@@ -3487,7 +3392,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2
@@ -3496,12 +3401,12 @@
         }
       ],
       "vo_len": 3.48,
-      "t_start": 318.01,
-      "t_end": 321.77
+      "t_start": 319.56,
+      "t_end": 323.32
     },
     {
       "id": "L076",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "No. His returns were strong the whole time. What changed was the size of the pile.",
       "elements": [],
@@ -3518,7 +3423,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -3548,7 +3453,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -3558,12 +3463,12 @@
         }
       ],
       "vo_len": 6.19,
-      "t_start": 321.77,
-      "t_end": 328.25
+      "t_start": 323.32,
+      "t_end": 329.8
     },
     {
       "id": "L077",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "From 1965 to 2025, Berkshire stock grew about twenty percent a year. The S&P 500, about ten.",
       "elements": [],
@@ -3579,13 +3484,13 @@
                   "label": "BERKSHIRE HATHAWAY STOCK",
                   "value": 19.7,
                   "text": "19.7% / yr",
-                  "color": "#556B2F"
+                  "color": "#F2B33D"
                 },
                 {
                   "label": "S&P 500, DIVIDENDS INCLUDED",
                   "value": 10.5,
                   "text": "10.5% / yr",
-                  "color": "#8A9199"
+                  "color": "#5C7A99"
                 }
               ],
               "x": 300,
@@ -3619,13 +3524,13 @@
                   "label": "BERKSHIRE HATHAWAY STOCK",
                   "value": 19.7,
                   "text": "19.7% / yr",
-                  "color": "#556B2F"
+                  "color": "#F2B33D"
                 },
                 {
                   "label": "S&P 500, DIVIDENDS INCLUDED",
                   "value": 10.5,
                   "text": "10.5% / yr",
-                  "color": "#8A9199"
+                  "color": "#5C7A99"
                 }
               ],
               "x": 300,
@@ -3641,12 +3546,12 @@
         }
       ],
       "vo_len": 6.58,
-      "t_start": 328.25,
-      "t_end": 335.11
+      "t_start": 329.8,
+      "t_end": 336.66
     },
     {
       "id": "L078",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "Twenty percent of a thousand dollars is two hundred.",
       "elements": [],
@@ -3678,12 +3583,12 @@
         }
       ],
       "vo_len": 3.48,
-      "t_start": 335.11,
-      "t_end": 338.87
+      "t_start": 336.66,
+      "t_end": 340.42
     },
     {
       "id": "L079",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "Twenty percent of a billion is two hundred million.",
       "elements": [],
@@ -3715,12 +3620,12 @@
         }
       ],
       "vo_len": 3.48,
-      "t_start": 338.87,
-      "t_end": 342.64
+      "t_start": 340.42,
+      "t_end": 344.18
     },
     {
       "id": "L080",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "Same percentage. A way bigger jump.",
       "elements": [],
@@ -3737,7 +3642,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2
@@ -3746,12 +3651,12 @@
         }
       ],
       "vo_len": 2.32,
-      "t_start": 342.64,
-      "t_end": 345.24
+      "t_start": 344.18,
+      "t_end": 346.79
     },
     {
       "id": "L081",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "warm",
       "vo": "Buffett compared it to a snowball. You need wet snow, and a really long hill.",
       "elements": [],
@@ -3794,12 +3699,12 @@
         }
       ],
       "vo_len": 5.81,
-      "t_start": 345.24,
-      "t_end": 351.33
+      "t_start": 346.79,
+      "t_end": 352.87
     },
     {
       "id": "L082",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "So what's the long hill?",
       "elements": [],
@@ -3816,7 +3721,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2
@@ -3825,12 +3730,12 @@
         }
       ],
       "vo_len": 1.94,
-      "t_start": 351.33,
-      "t_end": 353.54
+      "t_start": 352.87,
+      "t_end": 355.09
     },
     {
       "id": "L083",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "serious",
       "vo": "Time. He started at eleven and kept going into his nineties.",
       "elements": [],
@@ -3852,12 +3757,12 @@
         }
       ],
       "vo_len": 4.26,
-      "t_start": 353.54,
-      "t_end": 358.08
+      "t_start": 355.09,
+      "t_end": 359.63
     },
     {
       "id": "L084",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "The writer Morgan Housel ran a thought experiment.",
       "elements": [],
@@ -3874,7 +3779,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -3890,12 +3795,12 @@
         }
       ],
       "vo_len": 3.1,
-      "t_start": 358.08,
-      "t_end": 361.46
+      "t_start": 359.63,
+      "t_end": 363
     },
     {
       "id": "L085",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "Say Buffett starts at thirty with twenty-five thousand dollars, earns the same returns, and retires at sixty.",
       "elements": [],
@@ -3972,12 +3877,12 @@
         }
       ],
       "vo_len": 6.58,
-      "t_start": 361.46,
-      "t_end": 368.32
+      "t_start": 363,
+      "t_end": 369.86
     },
     {
       "id": "L086",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "How rich would he be?",
       "elements": [],
@@ -3994,7 +3899,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2
@@ -4003,12 +3908,12 @@
         }
       ],
       "vo_len": 1.94,
-      "t_start": 368.32,
-      "t_end": 370.53
+      "t_start": 369.86,
+      "t_end": 372.08
     },
     {
       "id": "L087",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "serious",
       "vo": "About twelve million dollars.",
       "elements": [],
@@ -4025,7 +3930,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -4046,12 +3951,12 @@
         }
       ],
       "vo_len": 1.55,
-      "t_start": 370.53,
-      "t_end": 372.36
+      "t_start": 372.08,
+      "t_end": 373.91
     },
     {
       "id": "L088",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "alarmed",
       "vo": "Twelve million? Instead of eighty billion?",
       "elements": [],
@@ -4068,22 +3973,22 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
-              "face": "alarmed"
+              "face": "shock"
             }
           ]
         }
       ],
       "vo_len": 2.32,
-      "t_start": 372.36,
-      "t_end": 374.96
+      "t_start": 373.91,
+      "t_end": 376.51
     },
     {
       "id": "L089",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "calm",
       "vo": "That's about ninety-nine point nine percent less. Same skill. Fewer years on the hill.",
       "elements": [],
@@ -4099,7 +4004,7 @@
                   "label": "HIS REAL NET WORTH (2020)",
                   "value": 80000,
                   "text": "~$80B",
-                  "color": "#556B2F"
+                  "color": "#F2B33D"
                 },
                 {
                   "label": "START AT 30, STOP AT 60",
@@ -4139,7 +4044,7 @@
                   "label": "HIS REAL NET WORTH (2020)",
                   "value": 80000,
                   "text": "~$80B",
-                  "color": "#556B2F"
+                  "color": "#F2B33D"
                 },
                 {
                   "label": "START AT 30, STOP AT 60",
@@ -4161,12 +4066,12 @@
         }
       ],
       "vo_len": 5.42,
-      "t_start": 374.96,
-      "t_end": 380.66
+      "t_start": 376.51,
+      "t_end": 382.21
     },
     {
       "id": "L090",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "So where did all that money go?",
       "elements": [],
@@ -4179,28 +4084,28 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 620,
               "y": 905,
               "scale": 1
             },
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1300,
               "y": 905,
               "scale": 1,
-              "face": "asking"
+              "face": "explaining"
             }
           ]
         }
       ],
       "vo_len": 2.71,
-      "t_start": 380.66,
-      "t_end": 383.65
+      "t_start": 382.21,
+      "t_end": 385.2
     },
     {
       "id": "L091",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "warm",
       "vo": "In 2010, he pledged that more than ninety-nine percent of his wealth would go to philanthropy.",
       "elements": [],
@@ -4261,12 +4166,12 @@
         }
       ],
       "vo_len": 6.19,
-      "t_start": 383.65,
-      "t_end": 390.13
+      "t_start": 385.2,
+      "t_end": 391.67
     },
     {
       "id": "L092",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "By the end of his life, he had given away more than seventy-six billion dollars.",
       "elements": [],
@@ -4283,7 +4188,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -4330,7 +4235,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -4359,12 +4264,12 @@
         }
       ],
       "vo_len": 5.81,
-      "t_start": 390.13,
-      "t_end": 396.21
+      "t_start": 391.67,
+      "t_end": 397.76
     },
     {
       "id": "L093",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "calm",
       "vo": "And for decades, he lived in the same Omaha house he bought in 1958.",
       "elements": [],
@@ -4410,12 +4315,12 @@
         }
       ],
       "vo_len": 5.42,
-      "t_start": 396.21,
-      "t_end": 401.91
+      "t_start": 397.76,
+      "t_end": 403.46
     },
     {
       "id": "L094",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "skeptical",
       "vo": "All those billions, and the same house?",
       "elements": [],
@@ -4432,7 +4337,7 @@
           },
           "cast": [
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1160,
               "y": 930,
               "scale": 1.2,
@@ -4442,12 +4347,12 @@
         }
       ],
       "vo_len": 2.71,
-      "t_start": 401.91,
-      "t_end": 404.9
+      "t_start": 403.46,
+      "t_end": 406.45
     },
     {
       "id": "L095",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "laughing",
       "vo": "The same house.",
       "elements": [],
@@ -4464,22 +4369,22 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 760,
               "y": 930,
               "scale": 1.2,
-              "face": "laughing"
+              "face": "smirk"
             }
           ]
         }
       ],
       "vo_len": 1.16,
-      "t_start": 404.9,
-      "t_end": 406.34
+      "t_start": 406.45,
+      "t_end": 407.89
     },
     {
       "id": "L096",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "curious",
       "vo": "So what's the lesson? Start investing at eleven?",
       "elements": [],
@@ -4492,28 +4397,28 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 620,
               "y": 905,
               "scale": 1
             },
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1300,
               "y": 905,
               "scale": 1,
-              "face": "asking"
+              "face": "explaining"
             }
           ]
         }
       ],
       "vo_len": 3.1,
-      "t_start": 406.34,
-      "t_end": 409.72
+      "t_start": 407.89,
+      "t_end": 411.27
     },
     {
       "id": "L097",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "laughing",
       "vo": "It wouldn't hurt.",
       "elements": [],
@@ -4526,29 +4431,29 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 620,
               "y": 905,
               "scale": 1,
-              "face": "laughing"
+              "face": "smirk"
             },
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1300,
               "y": 905,
               "scale": 1,
-              "face": "laughing"
+              "face": "smirk"
             }
           ]
         }
       ],
       "vo_len": 1.16,
-      "t_start": 409.72,
-      "t_end": 411.16
+      "t_start": 411.27,
+      "t_end": 412.71
     },
     {
       "id": "L098",
-      "speaker": "zara",
+      "speaker": "nadia",
       "emotion": "serious",
       "vo": "But this isn't financial advice. His results were rare, and past returns never promise future ones.",
       "elements": [],
@@ -4565,7 +4470,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -4595,7 +4500,7 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "nadia",
               "x": 760,
               "y": 930,
               "scale": 1.2
@@ -4605,12 +4510,12 @@
         }
       ],
       "vo_len": 6.19,
-      "t_start": 411.16,
-      "t_end": 417.63
+      "t_start": 412.71,
+      "t_end": 419.18
     },
     {
       "id": "L099",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "warm",
       "vo": "What his line shows is the shape of compounding. Slow, slow, slow, then fast.",
       "elements": [],
@@ -4680,12 +4585,12 @@
         }
       ],
       "vo_len": 5.42,
-      "t_start": 417.63,
-      "t_end": 423.33
+      "t_start": 419.18,
+      "t_end": 424.88
     },
     {
       "id": "L100",
-      "speaker": "zara",
+      "speaker": "vance",
       "emotion": "warm",
       "vo": "Remember the flat part at the start? That's where the long hill began.",
       "elements": [],
@@ -4730,14 +4635,14 @@
         }
       ],
       "vo_len": 5.03,
-      "t_start": 423.33,
-      "t_end": 428.65
+      "t_start": 424.88,
+      "t_end": 430.19
     },
     {
       "id": "L101",
-      "speaker": "dex",
+      "speaker": "kael",
       "emotion": "laughing",
-      "vo": "So the boring part was the important part. Scout, save that line!",
+      "vo": "So the boring part was the important part. Somebody save that line!",
       "elements": [],
       "shots": [
         {
@@ -4748,32 +4653,25 @@
           },
           "cast": [
             {
-              "who": "zara",
+              "who": "vance",
               "x": 620,
               "y": 905,
               "scale": 1,
-              "face": "laughing"
+              "face": "smirk"
             },
             {
-              "who": "dex",
+              "who": "kael",
               "x": 1300,
               "y": 905,
               "scale": 1,
-              "face": "laughing"
-            },
-            {
-              "who": "scout",
-              "x": 960,
-              "y": 280,
-              "state": "patrol",
-              "scale": 0.8
+              "face": "smirk"
             }
           ]
         }
       ],
       "vo_len": 4.65,
-      "t_start": 428.65,
-      "t_end": 433.57
+      "t_start": 430.19,
+      "t_end": 435.12
     }
   ]
 }

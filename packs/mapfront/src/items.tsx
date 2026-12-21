@@ -2,7 +2,7 @@
 // RULEBOOK section 7: one label and one number at a time; numbers pop or count in, then hold still.
 import React from 'react';
 import {Easing, interpolate, spring} from 'remotion';
-import {C, FONT_LABEL, FONT_MONO, ink} from './theme';
+import {C, D, FONT_LABEL, FONT_MONO, ink} from './theme';
 import {usXY, worldXY} from './map';
 import {Pin} from './sets';
 
@@ -303,44 +303,44 @@ export const NetWorth: React.FC<{it: any; c: ItemCtx}> = ({it, c}) => {
     <g opacity={appear}>
       {it.band && (
         <g>
-          <rect x={ax(it.band[0])} y={Y1 - 20} width={ax(it.band[1]) - ax(it.band[0])} height={Y0 - Y1 + 20} fill={C.watch} opacity={0.16} />
-          <path d={`M${ax(it.band[0])} ${Y1 - 20} L${ax(it.band[0])} ${Y0}`} stroke={C.watch} strokeWidth={4} strokeDasharray="12 10" />
+          <rect x={ax(it.band[0])} y={Y1 - 20} width={ax(it.band[1]) - ax(it.band[0])} height={Y0 - Y1 + 20} fill={D.cyan} opacity={0.1} />
+          <path d={`M${ax(it.band[0])} ${Y1 - 20} L${ax(it.band[0])} ${Y0}`} stroke={D.cyan} strokeWidth={4} strokeDasharray="12 10" />
           {it.bandLabel && (
-            <text x={ax(it.band[0]) + 18} y={Y1 + 90} fontFamily={FONT_LABEL} fontWeight={800} fontSize={30} letterSpacing={3} fill={C.navy}>{it.bandLabel}</text>
+            <text x={ax(it.band[0]) + 18} y={Y1 + 90} fontFamily={FONT_LABEL} fontWeight={800} fontSize={30} letterSpacing={3} fill={D.text}>{it.bandLabel}</text>
           )}
         </g>
       )}
       {/* axes */}
       {yTicks.map((v) => (
         <g key={v}>
-          <path d={`M${X0} ${vy(v)} L${X1} ${vy(v)}`} stroke="rgba(20,33,61,0.12)" strokeWidth={3} />
-          <text x={X0 - 18} y={vy(v) + 10} textAnchor="end" fontFamily={FONT_LABEL} fontWeight={700} fontSize={28} fill={C.navy}>{money(v)}</text>
+          <path d={`M${X0} ${vy(v)} L${X1} ${vy(v)}`} stroke={D.grid} strokeOpacity={2} strokeWidth={3} />
+          <text x={X0 - 18} y={vy(v) + 10} textAnchor="end" fontFamily={FONT_LABEL} fontWeight={700} fontSize={28} fill={D.text}>{money(v)}</text>
         </g>
       ))}
       {Array.from({length: amax / 10 + 1}, (_, i) => i * 10).map((a) => (
-        <text key={a} x={ax(a)} y={Y0 + 46} textAnchor="middle" fontFamily={FONT_LABEL} fontWeight={700} fontSize={28} fill={C.navy}>{a}</text>
+        <text key={a} x={ax(a)} y={Y0 + 46} textAnchor="middle" fontFamily={FONT_LABEL} fontWeight={700} fontSize={28} fill={D.text}>{a}</text>
       ))}
-      <text x={X1 + 46} y={Y0 + 46} fontFamily={FONT_LABEL} fontWeight={800} fontSize={26} letterSpacing={3} fill={C.navy}>AGE</text>
-      <path d={`M${X0} ${Y1 - 30} L${X0} ${Y0} L${X1 + 20} ${Y0}`} fill="none" stroke={C.navy} strokeWidth={5} strokeLinecap="round" />
+      <text x={X1 + 46} y={Y0 + 46} fontFamily={FONT_LABEL} fontWeight={800} fontSize={26} letterSpacing={3} fill={D.text}>AGE</text>
+      <path d={`M${X0} ${Y1 - 30} L${X0} ${Y0} L${X1 + 20} ${Y0}`} fill="none" stroke={D.cyan} strokeWidth={4} strokeLinecap="round" />
       {/* the line */}
       <clipPath id="nwclip"><rect x={X0 - 10} y={Y1 - 60} width={X1 - X0 + 60} height={Y0 - Y1 + 62} /></clipPath>
       <g clipPath="url(#nwclip)">
-        <polygon points={`${ax(0)},${Y0} ${line} ${ax(upto)},${Y0}`} fill={C.zJacket} opacity={0.14} />
-        <polyline points={line} fill="none" stroke={C.zJacket} strokeWidth={9} strokeLinejoin="round" strokeLinecap="round" />
+        <polygon points={`${ax(0)},${Y0} ${line} ${ax(upto)},${Y0}`} fill={D.amber} opacity={0.14} />
+        <polyline points={line} fill="none" stroke={D.amber} strokeWidth={9} strokeLinejoin="round" strokeLinecap="round" />
       </g>
       {/* marker at the current age */}
       {it.mark !== false && (
         <g>
-          <circle cx={ax(upto)} cy={vy(end)} r={16} fill={C.red} {...ink} />
+          <circle cx={ax(upto)} cy={vy(end)} r={22} fill={D.amber} opacity={0.25} /><circle cx={ax(upto)} cy={vy(end)} r={13} fill={D.amber} stroke="#fff" strokeWidth={3} />
           {k > 0.98 && it.markLabel && (
             <g transform={`translate(${ax(upto) + (it.markSide === 'left' ? -30 : 30)} ${Math.max(Y1 + 40, vy(end) - 30)})`}>
-              <text textAnchor={it.markSide === 'left' ? 'end' : 'start'} fontFamily={FONT_LABEL} fontWeight={900} fontSize={54} fill={C.navy} stroke="#fff" strokeWidth={10} paintOrder="stroke">{it.markLabel}</text>
+              <text textAnchor={it.markSide === 'left' ? 'end' : 'start'} fontFamily={FONT_LABEL} fontWeight={900} fontSize={54} fill="#fff" stroke={D.room} strokeWidth={10} paintOrder="stroke">{it.markLabel}</text>
             </g>
           )}
         </g>
       )}
       {it.source && (
-        <text x={X1 + 40} y={Y1 - 62} textAnchor="end" fontFamily={FONT_MONO} fontWeight={600} fontSize={22} fill={C.navy} opacity={0.8}>{it.source}</text>
+        <text x={X1 + 40} y={Y1 - 62} textAnchor="end" fontFamily={FONT_MONO} fontWeight={600} fontSize={22} fill={D.text} opacity={0.8}>{it.source}</text>
       )}
     </g>
   );
@@ -359,14 +359,14 @@ export const Bars: React.FC<{it: any; c: ItemCtx}> = ({it, c}) => {
         const y = i * (H + gap);
         return (
           <g key={i} opacity={interpolate(c.f, [i * 14, i * 14 + 6], [0, 1], clamp)}>
-            <text x={0} y={y - 16} fontFamily={FONT_LABEL} fontWeight={800} fontSize={32} letterSpacing={2} fill={C.navy}>{r.label}</text>
-            <rect x={0} y={y} width={w} height={H} rx={8} fill={r.color ?? C.zJacket} {...ink} />
-            <text x={w + 24} y={y + H * 0.72} fontFamily={FONT_LABEL} fontWeight={900} fontSize={H * 0.62} fill={C.navy} opacity={k}>{r.text}</text>
+            <text x={0} y={y - 16} fontFamily={FONT_LABEL} fontWeight={800} fontSize={32} letterSpacing={2} fill={D.text}>{r.label}</text>
+            <rect x={0} y={y} width={w} height={H} rx={8} fill={r.color ?? D.amber} stroke={D.cyan} strokeOpacity={0.4} strokeWidth={3} />
+            <text x={w + 24} y={y + H * 0.72} fontFamily={FONT_LABEL} fontWeight={900} fontSize={H * 0.62} fill={D.text} opacity={k}>{r.text}</text>
           </g>
         );
       })}
       {it.source && (
-        <text x={0} y={rows.length * (H + gap) + 10} fontFamily={FONT_MONO} fontWeight={600} fontSize={22} fill={C.navy} opacity={0.8}>{it.source}</text>
+        <text x={0} y={rows.length * (H + gap) + 10} fontFamily={FONT_MONO} fontWeight={600} fontSize={22} fill={D.text} opacity={0.8}>{it.source}</text>
       )}
     </g>
   );

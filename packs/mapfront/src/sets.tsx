@@ -1,7 +1,7 @@
 // Full-screen illustrated sets (RULEBOOK section 3). Each set has a back layer and an optional
 // front layer (desk, counter) drawn over the characters. All flat, 4 px navy outlines, no gradients.
 import React from 'react';
-import {C, FONT_LABEL, FONT_MONO, ink} from './theme';
+import {C, D, FONT_LABEL, FONT_MONO, ink} from './theme';
 import {Compass, Ocean, USMap, WorldMap, usXY} from './map';
 
 type SetProps = {opts: Record<string, any>; t: number};
@@ -34,59 +34,65 @@ const Pin: React.FC<{x: number; y: number; s?: number; color?: string}> = ({x, y
   </g>
 );
 
-// ---------- briefing room: the home set ----------
+// ---------- the war room: the home set (cast bible reference image) ----------
+const Monitor: React.FC<{x: number; y: number; w: number; h: number; k: number}> = ({x, y, w, h, k}) => (
+  <g>
+    <rect x={x} y={y} width={w} height={h} rx={6} fill="#0B1420" stroke="#24364F" strokeWidth={4} />
+    <rect x={x + 8} y={y + 8} width={w - 16} height={h - 16} rx={3} fill="#12233A" />
+    {[0, 1, 2].map((i) => (
+      <path key={i} d={`M${x + 18} ${y + 24 + i * (h - 40) / 3} L${x + 18 + (w - 50) * ((k * 7 + i * 3) % 10) / 10} ${y + 24 + i * (h - 40) / 3}`} stroke={D.cyan} strokeOpacity={0.4} strokeWidth={5} strokeLinecap="round" />
+    ))}
+  </g>
+);
 const Briefing: SetDef = {
-  back: ({opts}) => {
-    const board = opts.board === 'none' || !opts.board ? (opts.board === undefined ? 'us' : 'world') : opts.board;
+  back: ({opts, t}) => {
+    const board = opts.board === 'none' || !opts.board ? (opts.board === undefined ? 'world' : 'world') : opts.board;
     return (
       <g>
-        <Grid />
-        {/* wall trim */}
-        <rect x={0} y={0} width={1920} height={70} fill={C.slate} />
-        <rect x={0} y={64} width={1920} height={10} fill={C.zCollar} />
-        {/* the big map board */}
-        <rect x={250} y={120} width={1420} height={690} rx={10} fill={C.navy} />
-        <g>
-          <clipPath id="boardclip">
-            <rect x={266} y={136} width={1388} height={658} rx={4} />
-          </clipPath>
-          <g clipPath="url(#boardclip)">
-            {board === 'world' ? (
-              <g transform="translate(266 120) scale(0.72)">
-                <rect width={1920} height={1080} fill={C.water} />
-                <WorldMap highlight={opts.highlight} />
-              </g>
-            ) : board === 'us' ? (
-              <g transform="translate(270 60) scale(0.72)">
-                <rect width={1920} height={1080} fill={C.water} />
-                <USMap highlight={opts.highlight} />
-                {(opts.pins ?? []).map(([lon, lat]: [number, number], i: number) => {
-                  const [x, y] = usXY(lon, lat);
-                  return <Pin key={i} x={x} y={y} s={1.3} />;
-                })}
-              </g>
-            ) : (
-              <rect x={266} y={136} width={1388} height={658} fill={C.paper} />
-            )}
-          </g>
+        <rect width={1920} height={1080} fill={D.room} />
+        {/* ceiling beams */}
+        <rect x={0} y={0} width={1920} height={70} fill={D.roomDeep} />
+        {[120, 560, 1360, 1800].map((x) => <path key={x} d={`M${x - 60} 0 L${x + 60} 0 L${x + 20} 70 L${x - 20} 70 Z`} fill="#1A2638" />)}
+        <path d="M0 70 L1920 70" stroke="#24364F" strokeWidth={4} />
+        {/* side walls with monitors */}
+        <path d="M0 70 L250 110 L250 900 L0 980 Z" fill="#111D2E" />
+        <path d="M1920 70 L1670 110 L1670 900 L1920 980 Z" fill="#111D2E" />
+        <Monitor x={40} y={260} w={170} h={110} k={1} />
+        <Monitor x={40} y={400} w={170} h={110} k={2} />
+        <Monitor x={1710} y={260} w={170} h={110} k={3} />
+        <Monitor x={1710} y={400} w={170} h={110} k={4} />
+        {/* the big wall screen with a glowing map */}
+        <rect x={270} y={110} width={1380} height={640} rx={8} fill="#08111C" stroke="#24364F" strokeWidth={8} />
+        <clipPath id="wallclip"><rect x={282} y={122} width={1356} height={616} rx={4} /></clipPath>
+        <g clipPath="url(#wallclip)">
+          <rect x={282} y={122} width={1356} height={616} fill={D.ocean} />
+          {board === 'us' ? (
+            <g transform="translate(290 70) scale(0.7)"><USMap highlight={opts.highlight} /></g>
+          ) : (
+            <g transform="translate(270 70) scale(0.72)"><WorldMap highlight={opts.highlight} /></g>
+          )}
+          {(opts.pins ?? []).map(([lon, lat]: [number, number], i: number) => {
+            const [x, y] = usXY(lon, lat);
+            return <Pin key={i} x={290 + x * 0.7} y={70 + y * 0.7} s={0.9} />;
+          })}
+          {/* slow scan line */}
+          <rect x={282} y={122 + ((t * 60) % 616)} width={1356} height={3} fill={D.cyan} opacity={0.12} />
         </g>
-        <rect x={250} y={120} width={1420} height={690} rx={10} fill="none" stroke={C.navy} strokeWidth={16} />
-        {/* side shelves */}
-        <rect x={40} y={300} width={150} height={20} fill={C.wood} {...ink} />
-        <rect x={60} y={232} width={34} height={68} fill={C.red} {...ink} />
-        <rect x={100} y={244} width={30} height={56} fill={C.dVest} {...ink} />
-        <rect x={136} y={226} width={30} height={74} fill={C.zJacket} {...ink} />
-        <rect x={1730} y={300} width={150} height={20} fill={C.wood} {...ink} />
-        <circle cx={1805} cy={250} r={44} fill={C.paper} {...ink} />
-        <path d="M1805 250 L1805 222 M1805 250 L1826 262" {...ink} />
+        <rect x={270} y={110} width={1380} height={640} rx={8} fill="none" stroke={D.cyan} strokeOpacity={0.25} strokeWidth={2} />
       </g>
     );
   },
-  front: () => (
+  front: ({t}) => (
     <g>
-      <rect x={-20} y={890} width={1960} height={210} fill={C.slate} {...ink} />
-      <rect x={-20} y={872} width={1960} height={30} fill={C.zJacket} {...ink} />
-      <path d="M0 960 L1920 960" stroke="rgba(255,255,255,0.08)" strokeWidth={6} />
+      {/* the glowing map table */}
+      <path d="M-40 900 L1960 900 L1960 1100 L-40 1100 Z" fill="#0B1828" stroke="#24364F" strokeWidth={4} />
+      <path d="M-40 872 L1960 872 L1960 904 L-40 904 Z" fill="#132A44" stroke={D.cyan} strokeOpacity={0.6} strokeWidth={3} />
+      <g opacity={0.55}>
+        <path d="M120 1000 Q500 920 900 990 T1700 960" fill="none" stroke={D.amber} strokeWidth={4} strokeDasharray="14 10" strokeDashoffset={-t * 30} />
+        <path d="M300 1060 Q700 960 1200 1040 T1880 1010" fill="none" stroke={D.cyan} strokeWidth={3} strokeDasharray="10 12" strokeDashoffset={t * 25} />
+        {[[300, 1000], [900, 990], [1500, 965]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={7} fill={D.amber} />)}
+      </g>
+      <path d="M0 920 L1920 920" stroke={D.cyan} strokeOpacity={0.15} strokeWidth={2} />
     </g>
   ),
 };
@@ -99,10 +105,10 @@ const MapUS: SetDef = {
       <USMap highlight={opts.highlight} dim={opts.dim} />
       <Compass x={1800} y={960} />
       <g transform="translate(60 1010)">
-        <path d="M0 0 L200 0" stroke={C.navy} strokeWidth={6} />
-        <path d="M0 -10 L0 10 M100 -8 L100 8 M200 -10 L200 10" stroke={C.navy} strokeWidth={4} />
-        <text x={0} y={-18} fontFamily={FONT_MONO} fontWeight={600} fontSize={20} fill={C.navy}>0</text>
-        <text x={200} y={-18} textAnchor="end" fontFamily={FONT_MONO} fontWeight={600} fontSize={20} fill={C.navy}>500 MI</text>
+        <path d="M0 0 L200 0" stroke={D.cyan} strokeWidth={5} />
+        <path d="M0 -10 L0 10 M100 -8 L100 8 M200 -10 L200 10" stroke={D.cyan} strokeWidth={4} />
+        <text x={0} y={-18} fontFamily={FONT_MONO} fontWeight={600} fontSize={20} fill={D.text}>0</text>
+        <text x={200} y={-18} textAnchor="end" fontFamily={FONT_MONO} fontWeight={600} fontSize={20} fill={D.text}>500 MI</text>
       </g>
     </g>
   ),
@@ -442,7 +448,15 @@ const Hill: SetDef = {
 };
 
 // ---------- the graph board (for the recurring chart) ----------
-const Graph: SetDef = {back: () => <Grid color={C.paper} step={60} />};
+const Graph: SetDef = {
+  back: () => (
+    <g>
+      <rect width={1920} height={1080} fill={D.room} />
+      {Array.from({length: 33}, (_, i) => <path key={`v${i}`} d={`M${i * 60} 0 L${i * 60} 1080`} stroke={D.grid} strokeWidth={2} />)}
+      {Array.from({length: 19}, (_, i) => <path key={`h${i}`} d={`M0 ${i * 60} L1920 ${i * 60}`} stroke={D.grid} strokeWidth={2} />)}
+    </g>
+  ),
+};
 
 export const SETS: Record<string, SetDef> = {
   briefing: Briefing,

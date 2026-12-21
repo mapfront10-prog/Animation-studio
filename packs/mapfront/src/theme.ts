@@ -40,6 +40,11 @@ export const C = {
   tongue: '#E57373',
   gold: '#E2B33C',
 };
+// dark-mode maps and war room (cast bible): slate backdrops, cyan map lines, amber routes
+export const D = {
+  room: '#0E1726', roomDeep: '#0A111C', panel: '#16243A', ocean: '#0D1B2C', land: '#1B3A58', landHi: '#255076',
+  cyan: '#4FD6EA', cyanSoft: 'rgba(79,214,234,0.45)', amber: '#F2B33D', text: '#D7EEF4', grid: 'rgba(79,214,234,0.08)',
+};
 export const OUT = 4; // the 4 px navy outline
 export const ink = {stroke: C.navy, strokeWidth: OUT, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
 export const FONT_LABEL = 'Inter, sans-serif';

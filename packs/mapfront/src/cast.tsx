@@ -1,278 +1,267 @@
-// Zara, Dex and Scout as flat cut-out puppets traced from characters/*.jpg.
-// Head and body are separate layers; faces swap whole; no jointed limbs.
-// Busts are drawn with (0,0) at the bottom centre of the jacket, about 460 wide and 680 tall.
+// Vance, Nadia and Kael as cut-out puppets traced from characters/*-sheet.jpg (cast bible, Dec 21 2026).
+// Comic-illustration look: dark ink outline, flat colour plus one cel-shade tone. Head and body are
+// separate layers; faces swap whole (explaining, skeptical, shock, smirk); no jointed limbs.
+// Busts are drawn with (0,0) at the bottom centre of the jacket, about 470 wide and 650 tall.
 import React from 'react';
-import {C, ink} from './theme';
-import type {DexFace, ScoutState, ZaraFace} from './types';
 
-type FaceProps = {open: number; blink: boolean};
+export type Face = 'explaining' | 'skeptical' | 'shock' | 'smirk';
+const INK = '#1B1D26';
+const ink = {stroke: INK, strokeWidth: 4, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
 
-// ---------- shared face parts (head centre at 0,0) ----------
-const Dot: React.FC<{x: number; y: number}> = ({x, y}) => <circle cx={x} cy={y} r={9.5} fill={C.navy} />;
-const ClosedEye: React.FC<{x: number; y: number}> = ({x, y}) => <path d={`M${x - 15} ${y} Q${x} ${y + 7} ${x + 15} ${y}`} fill="none" {...ink} strokeWidth={5} />;
-const HappyEye: React.FC<{x: number; y: number}> = ({x, y}) => <path d={`M${x - 16} ${y + 4} Q${x} ${y - 14} ${x + 16} ${y + 4}`} fill="none" {...ink} strokeWidth={5.5} />;
-const WideEye: React.FC<{x: number; y: number}> = ({x, y}) => (
-  <g>
-    <circle cx={x} cy={y} r={16} fill="#fff" {...ink} />
-    <circle cx={x} cy={y} r={6} fill={C.navy} />
-  </g>
-);
-const Wink: React.FC<{x: number; y: number}> = ({x, y}) => <path d={`M${x - 15} ${y + 2} Q${x} ${y - 6} ${x + 15} ${y + 2}`} fill="none" {...ink} strokeWidth={5.5} />;
-const Brow: React.FC<{x: number; y: number; lift?: number; tilt?: number}> = ({x, y, lift = 0, tilt = 0}) => (
-  <path d={`M${x - 22} ${y - lift + tilt} Q${x} ${y - 13 - lift} ${x + 22} ${y - lift - tilt}`} fill="none" {...ink} strokeWidth={6} />
-);
-const Nose: React.FC = () => <path d="M2 -16 Q-12 4 4 9" fill="none" {...ink} strokeWidth={5} />;
-/** open talking mouth; o = 0..1 */
-const TalkMouth: React.FC<{o: number; y?: number; w?: number}> = ({o, y = 46, w = 22}) => {
-  const h = 8 + o * 20;
-  return <path d={`M${-w} ${y} Q0 ${y - 4} ${w} ${y} Q${w * 0.8} ${y + h} 0 ${y + h} Q${-w * 0.8} ${y + h} ${-w} ${y} Z`} fill={C.mouth} {...ink} strokeWidth={4.5} />;
-};
-const Grin: React.FC<{o: number; y?: number}> = ({o, y = 38}) => {
-  const h = 30 + o * 10;
+type Pal = {skin: string; skinShade: string; hair: string; iris: string; lip: string};
+type FaceP = {face: Face; open: number; blink: boolean; pal: Pal; brow?: number};
+
+// ---------- shared head ----------
+const HEAD = 'M-90 -22 C-94 -112 -50 -142 0 -142 C50 -142 94 -112 90 -22 C88 30 70 78 42 106 C24 122 -24 122 -42 106 C-70 78 -88 30 -90 -22 Z';
+const JAW_SHADE = 'M74 -46 C90 0 80 60 44 102 C34 112 20 118 8 120 C40 96 66 50 74 -46 Z';
+
+const Eye: React.FC<{x: number; face: Face; blink: boolean; side: -1 | 1; pal: Pal}> = ({x, face, blink, side, pal}) => {
+  const y = -14;
+  if (blink) return <path d={`M${x - 22} ${y} Q${x} ${y + 8} ${x + 22} ${y}`} fill="none" {...ink} strokeWidth={4.5} />;
+  let top = 13, bot = 9, iris = 9.5;
+  if (face === 'shock') { top = 21; bot = 18; iris = 7; }
+  if (face === 'smirk') { top = 8; bot = 5; }
+  if (face === 'skeptical' && side === 1) { top = 7; bot = 6; }
+  const d = `M${x - 22} ${y} Q${x - 4} ${y - top * 1.6} ${x + 22} ${y - 2} Q${x + 2} ${y + bot * 1.4} ${x - 22} ${y} Z`;
   return (
     <g>
-      <path d={`M-34 ${y} L34 ${y} Q30 ${y + h} 0 ${y + h} Q-30 ${y + h} -34 ${y} Z`} fill={C.mouth} {...ink} strokeWidth={4.5} />
-      <path d={`M-28 ${y + 2} L28 ${y + 2} L25 ${y + 10} L-25 ${y + 10} Z`} fill="#fff" />
-      <ellipse cx={0} cy={y + h - 8} rx={14} ry={6} fill={C.tongue} />
-      <path d={`M-34 ${y} L34 ${y} Q30 ${y + h} 0 ${y + h} Q-30 ${y + h} -34 ${y} Z`} fill="none" {...ink} strokeWidth={4.5} />
-    </g>
-  );
-};
-const OMouth: React.FC<{o: number; y?: number}> = ({o, y = 52}) => <ellipse cx={0} cy={y} rx={12 + o * 3} ry={16 + o * 6} fill={C.mouth} {...ink} strokeWidth={4.5} />;
-
-type AnyFace = ZaraFace | DexFace;
-/** eyes + brows + mouth for one of the four expressions */
-const Face: React.FC<{face: AnyFace} & FaceProps> = ({face, open, blink}) => {
-  const talking = open > 0.08;
-  const ex = 38, ey = -12;
-  if (face === 'alarmed')
-    return (
-      <g>
-        <Brow x={-ex} y={ey - 36} lift={10} />
-        <Brow x={ex} y={ey - 36} lift={10} />
-        <WideEye x={-ex} y={ey} />
-        <WideEye x={ex} y={ey} />
-        <Nose />
-        <OMouth o={talking ? open : 0.3} />
+      <path d={d} fill="#FBF8F2" />
+      <clipPath id={`eye${x}${face}`}><path d={d} /></clipPath>
+      <g clipPath={`url(#eye${x}${face})`}>
+        <circle cx={x + 1} cy={y - 1} r={iris} fill={pal.iris} />
+        <circle cx={x + 1} cy={y - 1} r={iris * 0.48} fill="#111" />
+        <circle cx={x + 4} cy={y - 4} r={2.6} fill="#fff" />
       </g>
-    );
-  if (face === 'laughing')
-    return (
-      <g>
-        <Brow x={-ex} y={ey - 34} lift={6} />
-        <Brow x={ex} y={ey - 34} lift={6} />
-        <HappyEye x={-ex} y={ey} />
-        <HappyEye x={ex} y={ey} />
-        <Nose />
-        <Grin o={talking ? open : 0.2} />
-      </g>
-    );
-  if (face === 'skeptical')
-    return (
-      <g>
-        <Brow x={-ex} y={ey - 32} lift={-2} tilt={-3} />
-        <Brow x={ex} y={ey - 32} lift={12} tilt={4} />
-        {blink ? <ClosedEye x={-ex} y={ey} /> : <Dot x={-ex} y={ey} />}
-        <Wink x={ex} y={ey + 2} />
-        <Nose />
-        {talking ? <TalkMouth o={open * 0.8} w={18} /> : <path d="M-22 48 Q6 54 28 36" fill="none" {...ink} strokeWidth={6} />}
-      </g>
-    );
-  // briefing (Zara) / asking (Dex): calm friendly smile
-  return (
-    <g>
-      <Brow x={-ex} y={ey - 32} />
-      <Brow x={ex} y={ey - 32} />
-      {blink ? <ClosedEye x={-ex} y={ey} /> : <Dot x={-ex} y={ey} />}
-      {blink ? <ClosedEye x={ex} y={ey} /> : <Dot x={ex} y={ey} />}
-      <Nose />
-      {talking ? <TalkMouth o={open} /> : <path d="M-26 40 Q0 60 26 40" fill="none" {...ink} strokeWidth={6} />}
+      {/* upper lid line, heavier like the sheets */}
+      <path d={`M${x - 23} ${y + 1} Q${x - 4} ${y - top * 1.6 - 1} ${x + 23} ${y - 2}`} fill="none" {...ink} strokeWidth={5} />
+      <path d={`M${x - 14} ${y + bot * 0.9} Q${x + 2} ${y + bot * 1.2} ${x + 16} ${y + 2}`} fill="none" stroke={INK} strokeWidth={2} opacity={0.5} />
     </g>
   );
 };
 
-// ---------- Zara ----------
-const ZaraBody: React.FC = () => (
-  <g>
-    {/* neck */}
-    <path d="M-32 -330 L-32 -215 L32 -215 L32 -330 Z" fill={C.zSkin} {...ink} />
-    {/* jacket */}
-    <path d="M-229 0 L-226 -120 Q-222 -196 -160 -214 L-46 -244 L46 -244 L160 -214 Q222 -196 226 -120 L229 0 Z" fill={C.zJacket} {...ink} />
-    {/* tee in the V */}
-    <path d="M-44 -243 L0 -160 L44 -243 Z" fill={C.cream} {...ink} strokeWidth={3} />
-    {/* lapels */}
-    <path d="M-46 -244 L-88 -230 L-40 -150 L0 -150 Z" fill={C.zCollar} {...ink} />
-    <path d="M46 -244 L88 -230 L40 -150 L0 -150 Z" fill={C.zCollar} {...ink} />
-    {/* shoulder tabs */}
-    <path d="M-196 -200 L-120 -224 L-112 -202 L-188 -178 Z" fill={C.zCollar} {...ink} />
-    <path d="M196 -200 L120 -224 L112 -202 L188 -178 Z" fill={C.zCollar} {...ink} />
-    {/* placket */}
-    <path d="M0 -150 L0 0" {...ink} />
-    {/* pockets with flaps */}
-    <rect x={-150} y={-112} width={104} height={86} fill="none" {...ink} />
-    <rect x={-156} y={-126} width={116} height={26} fill={C.zJacket} {...ink} />
-    <rect x={46} y={-112} width={104} height={86} fill="none" {...ink} />
-    <rect x={40} y={-126} width={116} height={26} fill={C.zJacket} {...ink} />
-    {/* map-pin badge */}
-    <path d="M98 -40 C78 -62 74 -76 74 -86 A24 24 0 0 1 122 -86 C122 -76 118 -62 98 -40 Z" fill={C.red} {...ink} />
-    <circle cx={98} cy={-87} r={8} fill="#fff" />
-  </g>
-);
+const Brow: React.FC<{x: number; side: -1 | 1; lift: number; tilt: number; color: string; thick?: number}> = ({x, side, lift, tilt, color, thick = 9}) => {
+  const y = -48 - lift;
+  const inner = x - side * 20, outer = x + side * 24;
+  // tilt > 0 lowers the inner end (frown), < 0 raises it (worry)
+  return (
+    <path
+      d={`M${inner} ${y + tilt} Q${x} ${y - 9} ${outer} ${y + 4} L${outer} ${y + 4 + thick * 0.4} Q${x} ${y - 9 + thick} ${inner} ${y + tilt + thick} Z`}
+      fill={color}
+      stroke={INK}
+      strokeWidth={2.5}
+      strokeLinejoin="round"
+    />
+  );
+};
 
-const ZaraHead: React.FC<{face: ZaraFace} & FaceProps> = (p) => (
-  <g>
-    {/* marker pen through the bun (behind) */}
-    <g transform="translate(-58 -196) rotate(-38)">
-      <rect x={-56} y={-9} width={98} height={18} rx={4} fill={C.red} {...ink} />
-      <rect x={-76} y={-10} width={24} height={20} rx={4} fill={C.navy} />
-    </g>
-    {/* bun */}
-    <circle cx={0} cy={-182} r={58} fill={C.zHair} {...ink} />
-    {/* hair tie */}
-    <g transform="translate(58 -140) rotate(32)">
-      <rect x={-22} y={-9} width={44} height={18} rx={4} fill={C.navy} />
-    </g>
-    {/* ears + earrings */}
-    <ellipse cx={-106} cy={8} rx={17} ry={23} fill={C.zSkin} {...ink} />
-    <ellipse cx={106} cy={8} rx={17} ry={23} fill={C.zSkin} {...ink} />
-    <circle cx={-110} cy={34} r={5} fill={C.gold} stroke={C.navy} strokeWidth={2} />
-    <circle cx={110} cy={34} r={5} fill={C.gold} stroke={C.navy} strokeWidth={2} />
-    {/* head */}
-    <ellipse cx={0} cy={0} rx={104} ry={116} fill={C.zSkin} {...ink} />
-    {/* hair cap with a side sweep */}
-    <path d="M-108 6 C-122 -96 -50 -128 0 -128 C66 -128 124 -96 108 6 C100 -44 74 -80 24 -86 C-20 -90 -70 -70 -94 -30 C-100 -16 -104 -6 -108 6 Z" fill={C.zHair} {...ink} />
-    <Face {...p} />
-  </g>
-);
-
-export const Zara: React.FC<{face: ZaraFace; open: number; blink: boolean; nod: number; breathe: number}> = ({face, open, blink, nod, breathe}) => (
-  <g>
-    <g transform={`scale(1 ${1 + breathe * 0.006})`}>
-      <ZaraBody />
-    </g>
-    <g transform={`translate(0 ${-412 - breathe * 2}) rotate(${nod * 2.2}) `}>
-      <ZaraHead face={face} open={open} blink={blink} />
-    </g>
-  </g>
-);
-
-// ---------- Dex ----------
-const DexBody: React.FC = () => (
-  <g>
-    <path d="M-30 -330 L-30 -215 L30 -215 L30 -330 Z" fill={C.dSkin} {...ink} />
-    {/* tee */}
-    <path d="M-90 -238 L90 -238 L96 0 L-96 0 Z" fill={C.dTee} {...ink} />
-    {/* vest panels */}
-    <path d="M-229 0 L-226 -120 Q-222 -196 -160 -214 L-62 -240 L-74 0 Z" fill={C.dVest} {...ink} />
-    <path d="M229 0 L226 -120 Q222 -196 160 -214 L62 -240 L74 0 Z" fill={C.dVest} {...ink} />
-    <path d="M-214 -120 L-214 0" stroke={C.dVestShade} strokeWidth={14} />
-    <path d="M214 -120 L214 0" stroke={C.dVestShade} strokeWidth={14} />
-    {/* PRESS patches */}
+const Mouth: React.FC<{face: Face; open: number; pal: Pal}> = ({face, open, pal}) => {
+  const y = 62;
+  const talk = open > 0.08;
+  if (face === 'shock' || talk) {
+    const w = face === 'shock' ? 20 : face === 'smirk' ? 22 : 24;
+    const h = face === 'shock' ? 26 + open * 8 : 8 + open * 18;
+    const lift = face === 'smirk' ? -6 : 0;
+    return (
+      <g>
+        <path d={`M${-w} ${y} Q0 ${y - 6} ${w} ${y + lift} Q${w * 0.7} ${y + h} 0 ${y + h} Q${-w * 0.7} ${y + h} ${-w} ${y} Z`} fill="#4A1A1C" {...ink} strokeWidth={3.5} />
+        {face !== 'shock' && <path d={`M${-w + 6} ${y + 1} Q0 ${y - 3} ${w - 6} ${y + 1 + lift} L${w - 8} ${y + 7 + lift} Q0 ${y + 5} ${-w + 8} ${y + 7} Z`} fill="#fff" />}
+        <ellipse cx={0} cy={y + h - 5} rx={w * 0.45} ry={4} fill="#C8565A" opacity={0.85} />
+      </g>
+    );
+  }
+  if (face === 'smirk') return <path d="M-24 64 Q2 70 22 56 Q28 52 32 54" fill="none" {...ink} strokeWidth={4.5} />;
+  if (face === 'skeptical') return <path d="M-24 62 Q-4 58 10 62 Q20 64 26 70" fill="none" {...ink} strokeWidth={4.5} />;
+  return (
     <g>
-      <rect x={-196} y={-178} width={104} height={34} rx={3} fill={C.dVestShade} />
-      <text x={-144} y={-153} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={24} fill="#fff" letterSpacing={1}>PRESS</text>
-      <rect x={92} y={-178} width={104} height={34} rx={3} fill={C.dVestShade} />
-      <text x={144} y={-153} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={24} fill="#fff" letterSpacing={1}>PRESS</text>
+      <path d="M-26 60 Q0 72 26 60" fill="none" {...ink} strokeWidth={4.5} />
+      <path d="M-12 76 Q0 80 12 76" fill="none" stroke={pal.lip} strokeWidth={4} strokeLinecap="round" opacity={0.6} />
     </g>
-    {/* notebook held in both hands */}
-    <rect x={-70} y={-150} width={140} height={150} fill="#fff" {...ink} />
-    <rect x={-70} y={-150} width={140} height={20} fill={C.red} {...ink} />
-    {[-100, -76, -52, -28].map((y) => (
-      <path key={y} d={`M-50 ${y} L50 ${y}`} stroke={C.dTee} strokeWidth={4} />
+  );
+};
+
+const FaceView: React.FC<FaceP> = ({face, open, blink, pal}) => {
+  const brow = face === 'shock' ? {l: [22, -7], r: [22, -7]} : face === 'skeptical' ? {l: [-4, 7], r: [10, -3]} : face === 'smirk' ? {l: [0, 3], r: [6, -1]} : {l: [3, 0], r: [3, 0]};
+  return (
+    <g>
+      <Brow x={-38} side={-1} lift={brow.l[0]} tilt={brow.l[1]} color={pal.hair} />
+      <Brow x={38} side={1} lift={brow.r[0]} tilt={brow.r[1]} color={pal.hair} />
+      <Eye x={-38} side={-1} face={face} blink={blink} pal={pal} />
+      <Eye x={38} side={1} face={face} blink={blink} pal={pal} />
+      {/* nose */}
+      <path d="M4 -8 Q10 18 14 30 Q8 38 -6 36" fill="none" {...ink} strokeWidth={3.5} />
+      <path d="M-14 32 Q-10 38 -4 36" fill="none" stroke={INK} strokeWidth={2.5} strokeLinecap="round" />
+      <Mouth face={face} open={open} pal={pal} />
+      {face === 'smirk' && <path d="M34 50 Q38 56 34 62" fill="none" stroke={INK} strokeWidth={2.5} strokeLinecap="round" opacity={0.6} />}
+    </g>
+  );
+};
+
+const Ears: React.FC<{pal: Pal; hideLeft?: boolean}> = ({pal}) => (
+  <g>
+    <path d="M-88 -18 C-110 -26 -112 22 -84 30 Z" fill={pal.skin} {...ink} />
+    <path d="M88 -18 C110 -26 112 22 84 30 Z" fill={pal.skin} {...ink} />
+    <path d="M-92 -8 Q-100 4 -90 16 M92 -8 Q100 4 90 16" fill="none" stroke={INK} strokeWidth={2.5} opacity={0.6} />
+  </g>
+);
+
+const Neck: React.FC<{pal: Pal}> = ({pal}) => (
+  <g>
+    <path d="M-38 -300 L-40 -220 L40 -220 L38 -300 Z" fill={pal.skin} {...ink} />
+    <path d="M-38 -296 Q0 -266 38 -296 L38 -270 Q0 -248 -38 -270 Z" fill={pal.skinShade} />
+  </g>
+);
+
+// ---------- Vance: navy trench coat, charcoal turtleneck, cyan compass pin ----------
+const V: Pal = {skin: '#D9A27E', skinShade: '#BE8562', hair: '#26272C', iris: '#5A3A26', lip: '#A9665A'};
+const VanceBody: React.FC = () => (
+  <g>
+    <Neck pal={V} />
+    {/* turtleneck */}
+    <path d="M-66 -230 Q-62 -270 -44 -276 L44 -276 Q62 -270 66 -230 L60 0 L-60 0 Z" fill="#3B3E46" {...ink} />
+    <path d="M-50 -264 Q0 -250 50 -264 M-54 -246 Q0 -232 54 -246" fill="none" stroke={INK} strokeWidth={2.5} opacity={0.55} />
+    {/* coat */}
+    <path d="M-236 0 L-232 -130 Q-226 -200 -160 -222 L-66 -240 L-26 -110 L-14 0 Z" fill="#24406B" {...ink} />
+    <path d="M236 0 L232 -130 Q226 -200 160 -222 L66 -240 L26 -110 L14 0 Z" fill="#24406B" {...ink} />
+    <path d="M-232 -120 Q-226 -60 -214 0 L-236 0 Z M150 -210 Q196 -150 206 0 L236 0 L232 -130 Q226 -200 160 -222 Z" fill="#1A2F52" />
+    {/* big lapels */}
+    <path d="M-66 -240 L-118 -230 L-150 -186 L-122 -176 L-140 -150 L-40 -60 L-26 -110 Z" fill="#2C4C7C" {...ink} />
+    <path d="M66 -240 L118 -230 L150 -186 L122 -176 L140 -150 L40 -60 L26 -110 Z" fill="#2C4C7C" {...ink} />
+    {/* epaulettes */}
+    <path d="M-206 -196 L-138 -224 L-132 -208 L-200 -180 Z M206 -196 L138 -224 L132 -208 L200 -180 Z" fill="#1A2F52" {...ink} strokeWidth={3} />
+    {/* buttons */}
+    {[-60, -20].map((y) => (
+      <g key={y}>
+        <circle cx={-50} cy={y} r={9} fill="#14233E" {...ink} strokeWidth={2.5} />
+        <circle cx={50} cy={y} r={9} fill="#14233E" {...ink} strokeWidth={2.5} />
+      </g>
     ))}
-    <ellipse cx={-76} cy={-70} rx={27} ry={33} fill={C.dSkin} {...ink} />
-    <ellipse cx={76} cy={-70} rx={27} ry={33} fill={C.dSkin} {...ink} />
+    {/* cyan compass pin */}
+    <g transform="translate(114 -150)">
+      <circle r={20} fill="#0F2A40" stroke="#33D1E6" strokeWidth={4} />
+      <circle r={30} fill="#33D1E6" opacity={0.16} />
+      <path d="M0 -15 L5 0 L0 15 L-5 0 Z M-15 0 L0 -4 L15 0 L0 4 Z" fill="#7FEFFF" />
+    </g>
   </g>
 );
-
-const Spikes = 'M-104 -20 L-112 -96 L-82 -84 L-80 -150 L-44 -110 L-22 -168 L4 -116 L36 -172 L50 -110 L84 -150 L84 -84 L112 -96 L104 -20 C96 -60 60 -80 0 -80 C-60 -80 -96 -60 -104 -20 Z';
-const DexHead: React.FC<{face: DexFace} & FaceProps> = (p) => (
+const VanceHair: React.FC = () => (
   <g>
-    <ellipse cx={-104} cy={8} rx={17} ry={23} fill={C.dSkin} {...ink} />
-    <ellipse cx={104} cy={8} rx={17} ry={23} fill={C.dSkin} {...ink} />
-    <ellipse cx={0} cy={0} rx={102} ry={114} fill={C.dSkin} {...ink} />
-    <path d={Spikes} fill={C.dHair} {...ink} />
-    {/* freckles */}
-    {[[-62, 22], [-50, 30], [-68, 34], [62, 22], [50, 30], [68, 34]].map(([x, y], i) => (
-      <circle key={i} cx={x} cy={y} r={3.4} fill="#C98A5A" />
-    ))}
-    {p.face === 'alarmed' && (
-      <g fill="#7FB7E6" stroke={C.navy} strokeWidth={2.5}>
-        <path d="M-100 -46 Q-92 -30 -100 -24 Q-108 -30 -100 -46 Z" />
-        <path d="M100 -46 Q108 -30 100 -24 Q92 -30 100 -46 Z" />
+    <path d="M-96 0 C-110 -84 -86 -164 -16 -176 C54 -188 112 -142 100 -8 C94 -58 88 -84 74 -100 C68 -80 50 -86 40 -102 C20 -86 -8 -96 -26 -118 C-42 -92 -70 -86 -82 -60 C-90 -44 -94 -24 -96 0 Z" fill={V.hair} {...ink} />
+    <path d="M-30 -118 C-10 -150 30 -156 62 -126 M-60 -130 C-40 -160 0 -170 30 -160 M10 -110 C30 -126 56 -118 74 -100" fill="none" stroke="#4A4C55" strokeWidth={4} strokeLinecap="round" />
+    {/* silver streaks at the temples */}
+    <path d="M-92 -10 C-94 -36 -90 -54 -82 -62 C-84 -40 -84 -26 -84 -6 Z" fill="#A7ADB6" />
+    <path d="M92 -10 C94 -36 90 -54 82 -62 C84 -40 84 -26 84 -6 Z" fill="#A7ADB6" />
+  </g>
+);
+export const Vance: React.FC<PuppetP> = (p) => (
+  <Bust body={<VanceBody />} pal={V} {...p}
+    under={null}
+    over={
+      <g>
+        {/* light stubble */}
+        <path d="M-78 30 C-70 80 -40 112 0 116 C40 112 70 80 78 30 C60 70 40 84 0 86 C-40 84 -60 70 -78 30 Z" fill="#5B4234" opacity={0.28} />
+        <path d="M-30 50 Q0 42 30 50 Q0 56 -30 50 Z" fill="#5B4234" opacity={0.3} />
+        <VanceHair />
       </g>
-    )}
-    <Face {...p} />
-  </g>
+    }
+  />
 );
 
-export const Dex: React.FC<{face: DexFace; open: number; blink: boolean; nod: number; breathe: number}> = ({face, open, blink, nod, breathe}) => (
+// ---------- Nadia: amber blazer, slate mock-neck, gold geometric glasses, angled bob, tablet ----------
+const N: Pal = {skin: '#C99470', skinShade: '#AE7856', hair: '#231B19', iris: '#3E2618', lip: '#A85B56'};
+const NadiaBody: React.FC = () => (
   <g>
-    <g transform={`scale(1 ${1 + breathe * 0.006})`}>
-      <DexBody />
+    <Neck pal={N} />
+    <path d="M-60 -232 Q-58 -268 -40 -276 L40 -276 Q58 -268 60 -232 L60 0 L-60 0 Z" fill="#343A42" {...ink} />
+    {/* blazer */}
+    <path d="M-222 0 L-218 -126 Q-212 -194 -150 -214 L-62 -236 L-20 -100 L-10 0 Z" fill="#C98A2E" {...ink} />
+    <path d="M222 0 L218 -126 Q212 -194 150 -214 L62 -236 L20 -100 L10 0 Z" fill="#C98A2E" {...ink} />
+    <path d="M140 -206 Q186 -150 196 0 L222 0 L218 -126 Q212 -194 150 -214 Z M-218 -116 Q-212 -60 -200 0 L-222 0 Z" fill="#A56E22" />
+    <path d="M-62 -236 L-106 -222 L-124 -184 L-100 -174 L-110 -150 L-30 -70 L-20 -100 Z" fill="#B87A26" {...ink} />
+    <path d="M62 -236 L106 -222 L124 -184 L100 -174 L110 -150 L30 -70 L20 -100 Z" fill="#B87A26" {...ink} />
+    <circle cx={0} cy={-46} r={8} fill="#8A5A1A" {...ink} strokeWidth={2.5} />
+    <path d="M-170 -60 L-110 -66" stroke={INK} strokeWidth={3} />
+    {/* slim dark tablet held against the chest */}
+    <g transform="translate(-112 -98) rotate(-8)">
+      <rect x={-62} y={-88} width={124} height={172} rx={12} fill="#474D57" {...ink} />
+      <rect x={-52} y={-78} width={104} height={150} rx={6} fill="#2E333B" />
+      <path d="M-40 -60 L30 -40" stroke="#5F6773" strokeWidth={6} strokeLinecap="round" />
     </g>
-    <g transform={`translate(0 ${-410 - breathe * 2}) rotate(${nod * 2.2})`}>
-      <DexHead face={face} open={open} blink={blink} />
-    </g>
+    <path d="M-88 -40 C-70 -46 -52 -36 -54 -16 C-56 0 -78 4 -94 -4 Z" fill={N.skin} {...ink} />
   </g>
 );
-
-// ---------- Scout (body centre at 0,0, about 420 wide) ----------
-export const scoutColor = (s: ScoutState) => ({patrol: C.patrol, watch: C.watch, alert: C.alert, zoom: C.zoom})[s];
-
-export const Scout: React.FC<{state: ScoutState; t: number; shadow?: boolean}> = ({state, t, shadow = true}) => {
-  const col = scoutColor(state);
-  const spin = state === 'alert' ? 0.55 + 0.45 * Math.abs(Math.sin(t * 40)) : 0.75 + 0.25 * Math.abs(Math.sin(t * 22));
-  const rotor = (x: number) => (
-    <g>
-      <ellipse cx={x} cy={-92} rx={62 * spin} ry={9} fill={C.greyLight} {...ink} strokeWidth={3.5} strokeDasharray={state === 'alert' ? '10 8' : undefined} />
-      <path d={`M${x - 16} -82 L${x + 16} -82 L${x + 12} -66 L${x - 12} -66 Z`} fill={C.sLens} {...ink} strokeWidth={3} />
-    </g>
-  );
+const NadiaBackHair: React.FC = () => (
+  <path d="M-104 -30 C-112 -120 -60 -164 4 -162 C70 -160 112 -118 104 -40 L98 70 C96 96 86 110 70 118 L60 60 L-60 60 L-82 132 C-104 120 -112 96 -112 64 Z" fill={N.hair} {...ink} />
+);
+const NadiaFrontHair: React.FC = () => (
+  <g>
+    {/* angled bob: longer on her right side, tucked behind the left ear */}
+    <path d="M-100 40 C-118 -60 -90 -150 6 -150 C60 -150 100 -116 102 -60 C80 -100 40 -116 4 -112 C-30 -96 -60 -70 -72 -20 C-78 20 -80 70 -68 132 C-90 122 -98 84 -100 40 Z" fill={N.hair} {...ink} />
+    <path d="M102 -60 C112 -20 108 20 100 40 C96 10 92 -20 84 -40 Z" fill={N.hair} {...ink} />
+    <path d="M-20 -120 C-50 -100 -70 -60 -76 -10 M20 -132 C50 -126 80 -108 96 -80" fill="none" stroke="#3E3330" strokeWidth={4} strokeLinecap="round" />
+  </g>
+);
+const Glasses: React.FC = () => {
+  const hex = (x: number) => `M${x - 30} -26 L${x - 18} -38 L${x + 18} -38 L${x + 30} -26 L${x + 26} 2 L${x + 12} 10 L${x - 14} 10 L${x - 28} 0 Z`;
   return (
-    <g>
-      {shadow && <ellipse cx={0} cy={210} rx={90} ry={14} fill="rgba(20,33,61,0.16)" />}
-      {/* arms to the rotors */}
-      <path d="M-70 -18 L-150 -66" {...ink} strokeWidth={10} stroke={C.sLens} />
-      <path d="M70 -18 L150 -66" {...ink} strokeWidth={10} stroke={C.sLens} />
-      <path d="M-70 -18 L-150 -66 M70 -18 L150 -66" fill="none" stroke={C.navy} strokeWidth={14} strokeLinecap="round" opacity={0.0} />
-      {rotor(-158)}
-      {rotor(158)}
-      {/* antenna */}
-      <path d="M8 -60 L18 -112" {...ink} strokeWidth={5} />
-      <circle cx={19} cy={-120} r={11} fill={col} {...ink} strokeWidth={3.5} />
-      {/* legs + skids */}
-      <path d="M-40 52 L-58 98 M40 52 L58 98 M-84 98 L-30 98 M30 98 L84 98" fill="none" {...ink} strokeWidth={5} />
-      {/* body */}
-      <ellipse cx={0} cy={0} rx={92} ry={64} fill={C.sBody} {...ink} />
-      <path d="M-88 18 Q0 34 88 18 Q74 60 0 64 Q-74 60 -88 18 Z" fill={C.sShade} {...ink} strokeWidth={3.5} />
-      {[-40, -20, 0, 20, 40].map((x) => (
-        <circle key={x} cx={x} cy={42} r={6.5} fill={col} stroke={C.navy} strokeWidth={2.5} />
-      ))}
-      {/* lens */}
-      <circle cx={0} cy={-10} r={42} fill={C.sLens} {...ink} />
-      <circle cx={0} cy={-10} r={29} fill="#fff" {...ink} strokeWidth={3} />
-      {state === 'zoom' ? (
-        <g>
-          <circle cx={0} cy={-10} r={18} fill={C.zoom} stroke={C.navy} strokeWidth={3} />
-          <circle cx={0} cy={-10} r={8} fill={C.navy} />
-        </g>
-      ) : (
-        <circle cx={0} cy={-8} r={state === 'alert' ? 9 : 14} fill={C.navy} />
-      )}
-      <circle cx={6} cy={-16} r={4} fill="#fff" />
-      {state === 'watch' && <path d="M-42 -10 A42 42 0 0 1 42 -10 Z" fill={C.sLens} {...ink} />}
-      {state === 'zoom' && (
-        <g fill="none" stroke={C.zoom} strokeWidth={6} strokeLinecap="round">
-          <path d="M-62 -52 L-62 -70 L-44 -70 M62 -52 L62 -70 L44 -70 M-62 32 L-62 50 L-44 50 M62 32 L62 50 L44 50" />
-        </g>
-      )}
-      {state === 'alert' && (
-        <g>
-          <path d="M-128 -10 L-150 -16 M-124 14 L-150 18 M128 -10 L150 -16 M124 14 L150 18" stroke={C.navy} strokeWidth={5} strokeLinecap="round" />
-          <text x={86} y={-112} fontFamily="Inter" fontWeight={900} fontSize={54} fill={C.alert}>!</text>
-        </g>
-      )}
+    <g fill="rgba(255,255,255,0.08)" stroke="#C9A24A" strokeWidth={6.5} strokeLinejoin="round">
+      <path d={hex(-40)} />
+      <path d={hex(40)} />
+      <path d="M-10 -22 Q0 -28 10 -22 M-70 -24 L-90 -30 M70 -24 L90 -30" fill="none" />
     </g>
   );
 };
+export const Nadia: React.FC<PuppetP> = (p) => (
+  <Bust body={<NadiaBody />} pal={N} {...p} under={<NadiaBackHair />} over={<g><NadiaFrontHair /><Glasses /></g>} />
+);
+
+// ---------- Kael: terracotta bomber, charcoal henley, crossbody strap, tousled hair ----------
+const K: Pal = {skin: '#E0B08C', skinShade: '#C69372', hair: '#4A2F22', iris: '#5C3A22', lip: '#B56A5E'};
+const KaelBody: React.FC = () => (
+  <g>
+    <Neck pal={K} />
+    {/* henley */}
+    <path d="M-66 -236 Q-62 -268 -40 -276 L40 -276 Q62 -268 66 -236 L60 0 L-60 0 Z" fill="#3A3E46" {...ink} />
+    <path d="M0 -272 L0 -190" stroke={INK} strokeWidth={3} />
+    {[-256, -232, -208].map((y) => <circle key={y} cx={0} cy={y} r={4.5} fill="#55595F" stroke={INK} strokeWidth={2} />)}
+    {/* bomber */}
+    <path d="M-230 0 L-228 -132 Q-222 -200 -158 -222 L-70 -244 L-50 0 Z" fill="#B5513F" {...ink} />
+    <path d="M230 0 L228 -132 Q222 -200 158 -222 L70 -244 L50 0 Z" fill="#B5513F" {...ink} />
+    <path d="M150 -214 Q194 -150 204 0 L230 0 L228 -132 Q222 -200 158 -222 Z M-228 -122 Q-222 -60 -210 0 L-230 0 Z" fill="#8F3D30" />
+    {/* ribbed collar */}
+    <path d="M-70 -244 Q-100 -262 -76 -292 L-58 -284 Q-78 -262 -54 -240 Z M70 -244 Q100 -262 76 -292 L58 -284 Q78 -262 54 -240 Z" fill="#7A3328" {...ink} strokeWidth={3} />
+    {/* zip pockets */}
+    <path d="M-178 -110 L-110 -122 M110 -122 L178 -110" stroke={INK} strokeWidth={3.5} />
+    <path d="M-68 -236 L-50 0 M68 -236 L50 0" stroke="#C9CDD2" strokeWidth={3} opacity={0.8} />
+    {/* crossbody strap */}
+    <path d="M110 -230 L150 -216 L-110 0 L-160 0 Z" fill="#2A2B30" {...ink} />
+    <path d="M128 -218 L-128 -6" stroke="#44464D" strokeWidth={3} opacity={0.8} />
+  </g>
+);
+const KaelHair: React.FC = () => (
+  <path
+    d="M-96 -8 C-112 -70 -96 -150 -36 -166 C-30 -184 -6 -188 6 -172 C24 -192 54 -184 58 -160 C98 -146 114 -90 96 -8 C90 -52 82 -78 66 -94 C62 -74 40 -76 30 -94 C18 -74 -6 -78 -14 -98 C-20 -76 -10 -62 -2 -56 C-24 -60 -32 -78 -30 -96 C-46 -80 -66 -74 -80 -56 C-86 -42 -92 -26 -96 -8 Z"
+    fill={K.hair}
+    {...ink}
+  />
+);
+export const Kael: React.FC<PuppetP> = (p) => (
+  <Bust body={<KaelBody />} pal={K} {...p} under={null} over={<g><KaelHair /><path d="M-40 -132 C-20 -120 0 -124 20 -140 M30 -128 C50 -118 66 -110 74 -96" fill="none" stroke="#6A4634" strokeWidth={4} strokeLinecap="round" /></g>} />
+);
+
+// ---------- the bust rig ----------
+type PuppetP = {face: Face; open: number; blink: boolean; nod: number; breathe: number};
+const Bust: React.FC<PuppetP & {body: React.ReactNode; pal: Pal; under: React.ReactNode; over: React.ReactNode}> = ({face, open, blink, nod, breathe, body, pal, under, over}) => (
+  <g>
+    <g transform={`scale(1 ${1 + breathe * 0.006})`}>{body}</g>
+    <g transform={`translate(0 ${-392 - breathe * 2}) rotate(${nod * 2.2}) scale(1.13)`}>
+      {under}
+      <Ears pal={pal} />
+      <path d={HEAD} fill={pal.skin} {...ink} />
+      <path d={JAW_SHADE} fill={pal.skinShade} opacity={0.7} />
+      <FaceView face={face} open={open} blink={blink} pal={pal} />
+      {over}
+    </g>
+  </g>
+);
+
+export const PUPPETS = {vance: Vance, nadia: Nadia, kael: Kael};
