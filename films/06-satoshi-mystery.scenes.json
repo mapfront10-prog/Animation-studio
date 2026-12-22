@@ -1,0 +1,4642 @@
+{
+  "format": "mapfront",
+  "composition": "MapFront",
+  "cast": [
+    "vance",
+    "nadia",
+    "kael"
+  ],
+  "title": "The Mystery of Satoshi Nakamoto, Bitcoin's Missing Creator",
+  "fps": 30,
+  "voices": {
+    "vance": "aura-2-zeus-en",
+    "nadia": "aura-2-thalia-en",
+    "kael": "aura-2-apollo-en"
+  },
+  "gap": 0.28,
+  "music_file": "music/mapfront-bed.mp3",
+  "music_volume": 0.07,
+  "scenes": [
+    {
+      "id": "L001",
+      "speaker": "vance",
+      "emotion": "curious",
+      "vo": "Somewhere, there's a pile of about a million bitcoin that hasn't moved since 2010.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "vault",
+              "x": 960,
+              "y": 520,
+              "at": 0.2,
+              "scale": 1.4,
+              "anim": "drop"
+            }
+          ]
+        },
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "vault",
+              "x": 960,
+              "y": 520,
+              "at": 0,
+              "scale": 1.4,
+              "anim": "drop",
+              "instant": true
+            }
+          ],
+          "at": 2.8
+        }
+      ],
+      "vo_len": 5.42,
+      "t_start": 0,
+      "t_end": 5.7
+    },
+    {
+      "id": "L002",
+      "speaker": "vance",
+      "emotion": "serious",
+      "vo": "Its owner built Bitcoin, then vanished. Nobody knows who they are.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.26,
+      "t_start": 5.7,
+      "t_end": 10.24
+    },
+    {
+      "id": "L003",
+      "speaker": "kael",
+      "emotion": "skeptical",
+      "vo": "Wait. Nobody? In 2026? With all that money just sitting there?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.26,
+      "t_start": 10.24,
+      "t_end": 14.78
+    },
+    {
+      "id": "L004",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "Nobody has proven it. At the October 2025 peak, that pile was worth about a hundred and thirty-nine billion dollars.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "AT THE 2025 PEAK",
+              "num": "$139B",
+              "x": 1230,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#B07A26"
+            },
+            {
+              "kind": "source",
+              "text": "ESTIMATE: 1.1M BTC x $126,080 · OCT 2025",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              1120,
+              470,
+              1.14
+            ],
+            "to": [
+              1120,
+              470,
+              1.18
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "us"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "AT THE 2025 PEAK",
+              "num": "$139B",
+              "x": 1230,
+              "y": 430,
+              "at": 0,
+              "align": "left",
+              "color": "#B07A26",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "ESTIMATE: 1.1M BTC x $126,080 · OCT 2025",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 4
+        }
+      ],
+      "vo_len": 7.74,
+      "t_start": 14.78,
+      "t_end": 22.8
+    },
+    {
+      "id": "L005",
+      "speaker": "vance",
+      "emotion": "warm",
+      "vo": "I'm Vance. With me are Nadia, our analyst, and Kael, our correspondent. Today: the mystery of Satoshi Nakamoto.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 480,
+              "y": 905,
+              "scale": 0.92
+            },
+            {
+              "who": "nadia",
+              "x": 960,
+              "y": 905,
+              "scale": 0.92
+            },
+            {
+              "who": "kael",
+              "x": 1440,
+              "y": 905,
+              "scale": 0.92
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.15
+            ],
+            "to": [
+              960,
+              560,
+              1.2
+            ]
+          },
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 480,
+              "y": 905,
+              "scale": 0.92
+            },
+            {
+              "who": "nadia",
+              "x": 960,
+              "y": 905,
+              "scale": 0.92
+            },
+            {
+              "who": "kael",
+              "x": 1440,
+              "y": 905,
+              "scale": 0.92
+            }
+          ],
+          "at": 3.6
+        }
+      ],
+      "vo_len": 6.97,
+      "t_start": 22.8,
+      "t_end": 30.05
+    },
+    {
+      "id": "L006",
+      "speaker": "kael",
+      "emotion": "curious",
+      "vo": "A name nobody can find. I love it. Where does it start?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "pull",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 30.05,
+      "t_end": 34.97
+    },
+    {
+      "id": "L007",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "The fall of 2008. Banks around the world are failing.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "map-world",
+          "cam": "pull",
+          "items": [
+            {
+              "kind": "pin",
+              "lon": -74,
+              "lat": 40.71,
+              "at": 0.3,
+              "side": "right",
+              "label": "NEW YORK",
+              "world": true
+            },
+            {
+              "kind": "pin",
+              "lon": -0.13,
+              "lat": 51.5,
+              "at": 1.2,
+              "side": "left",
+              "label": "LONDON",
+              "world": true
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 34.97,
+      "t_end": 39.12
+    },
+    {
+      "id": "L008",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "On October 31st, a short paper appears on a mailing list for cryptographers.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "paper",
+              "x": 960,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.3,
+              "anim": "slide",
+              "from": -1300
+            },
+            {
+              "kind": "chip",
+              "text": "OCTOBER 31, 2008",
+              "x": 48,
+              "y": 44,
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "vo_len": 5.03,
+      "t_start": 39.12,
+      "t_end": 44.43
+    },
+    {
+      "id": "L009",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "Its title: Bitcoin, a peer-to-peer electronic cash system. It's signed Satoshi Nakamoto.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              400,
+              1.2
+            ],
+            "to": [
+              960,
+              380,
+              1.35
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "paper",
+              "x": 960,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.6,
+              "anim": "pop"
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 44.43,
+      "t_end": 49.36
+    },
+    {
+      "id": "L010",
+      "speaker": "kael",
+      "emotion": "curious",
+      "vo": "Peer to peer. So, no bank in the middle?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 49.36,
+      "t_end": 53.12
+    },
+    {
+      "id": "L011",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "Exactly. Money goes straight from one person to another, checked by a network of computers.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              760,
+              366,
+              1.32
+            ],
+            "to": [
+              760,
+              366,
+              1.4
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 53.12,
+      "t_end": 59.21
+    },
+    {
+      "id": "L012",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "On January 3rd, 2009, the network goes live with its very first block.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "calendar",
+              "x": 760,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.3,
+              "anim": "pop",
+              "top": "JAN 2009",
+              "text": "3"
+            },
+            {
+              "kind": "prop",
+              "name": "coinbtc",
+              "x": 1250,
+              "y": 540,
+              "at": 1.2,
+              "scale": 1.1,
+              "anim": "pop"
+            }
+          ]
+        }
+      ],
+      "vo_len": 5.03,
+      "t_start": 59.21,
+      "t_end": 64.52
+    },
+    {
+      "id": "L013",
+      "speaker": "vance",
+      "emotion": "serious",
+      "vo": "Hidden inside it is a headline from that day's Times of London.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "newspaper",
+              "x": 960,
+              "y": 560,
+              "at": 0.2,
+              "scale": 1.8,
+              "anim": "drop"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: BITCOIN GENESIS BLOCK · JAN 3, 2009",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 64.52,
+      "t_end": 69.45
+    },
+    {
+      "id": "L014",
+      "speaker": "vance",
+      "emotion": "serious",
+      "vo": "Chancellor on brink of second bailout for banks.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "map-world",
+          "cam": {
+            "from": [
+              960,
+              400,
+              1.6
+            ],
+            "to": [
+              930,
+              380,
+              1.9
+            ]
+          },
+          "items": [
+            {
+              "kind": "pin",
+              "lon": -0.13,
+              "lat": 51.5,
+              "at": 0.2,
+              "side": "right",
+              "label": "THE TIMES · LONDON",
+              "world": true
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 69.45,
+      "t_end": 72.82
+    },
+    {
+      "id": "L015",
+      "speaker": "kael",
+      "emotion": "alarmed",
+      "vo": "So the very first block is a jab at the banks?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "shock"
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.26,
+      "t_start": 72.82,
+      "t_end": 77.36
+    },
+    {
+      "id": "L016",
+      "speaker": "nadia",
+      "emotion": "skeptical",
+      "vo": "Maybe. It also proves the block wasn't made before that day. It works like a timestamp.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              760,
+              366,
+              1.32
+            ],
+            "to": [
+              760,
+              366,
+              1.4
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 77.36,
+      "t_end": 83.83
+    },
+    {
+      "id": "L017",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "One more oddity. The fifty coins created in that first block can never be spent. Not even by Satoshi.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coinbtc",
+              "x": 960,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.3,
+              "anim": "pop"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: COINDESK",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coinbtc",
+              "x": 960,
+              "y": 540,
+              "at": 0,
+              "scale": 1.3,
+              "anim": "pop",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: COINDESK",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3.8
+        }
+      ],
+      "vo_len": 7.35,
+      "t_start": 83.83,
+      "t_end": 91.47
+    },
+    {
+      "id": "L018",
+      "speaker": "kael",
+      "emotion": "alarmed",
+      "vo": "Locked forever? On day one?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "shock"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.94,
+      "t_start": 91.47,
+      "t_end": 93.69
+    },
+    {
+      "id": "L019",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "Locked forever. Nobody knows if that was on purpose.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 93.69,
+      "t_end": 97.45
+    },
+    {
+      "id": "L020",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "Satoshi also wrote the rules. There will only ever be twenty-one million bitcoin.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "MAXIMUM SUPPLY",
+              "num": "21M",
+              "x": 1250,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#B07A26"
+            }
+          ]
+        }
+      ],
+      "vo_len": 5.03,
+      "t_start": 97.45,
+      "t_end": 102.76
+    },
+    {
+      "id": "L021",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "New coins come from mining. The reward started at fifty coins a block, and halves about every four years.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coinbtc",
+              "x": 640,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.2,
+              "anim": "pop"
+            },
+            {
+              "kind": "label",
+              "tag": "REWARD IN 2009",
+              "num": "50",
+              "x": 1050,
+              "y": 470,
+              "at": 0.3,
+              "align": "left",
+              "color": "#1D6FB8",
+              "until": 2.6
+            },
+            {
+              "kind": "label",
+              "tag": "REWARD SINCE 2024",
+              "num": "3.125",
+              "x": 1050,
+              "y": 470,
+              "at": 2.8,
+              "align": "left",
+              "color": "#1D6FB8"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: COINGECKO",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coinbtc",
+              "x": 640,
+              "y": 540,
+              "at": 0,
+              "scale": 1.2,
+              "anim": "pop",
+              "instant": true
+            },
+            {
+              "kind": "label",
+              "tag": "REWARD SINCE 2024",
+              "num": "3.125",
+              "x": 1050,
+              "y": 470,
+              "at": 0,
+              "align": "left",
+              "color": "#1D6FB8",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: COINGECKO",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3.8
+        }
+      ],
+      "vo_len": 7.35,
+      "t_start": 102.76,
+      "t_end": 110.4
+    },
+    {
+      "id": "L022",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "At that pace, the last bitcoin should be mined around the year 2140.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "LAST COIN MINED",
+              "num": "~2140",
+              "x": 1250,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#1D6FB8"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: COINGECKO",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 5.03,
+      "t_start": 110.4,
+      "t_end": 115.71
+    },
+    {
+      "id": "L023",
+      "speaker": "kael",
+      "emotion": "laughing",
+      "vo": "Good. So I've still got time.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "smirk"
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.32,
+      "t_start": 115.71,
+      "t_end": 118.31
+    },
+    {
+      "id": "L024",
+      "speaker": "kael",
+      "emotion": "curious",
+      "vo": "So who was doing all that mining at the start?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 118.31,
+      "t_end": 122.46
+    },
+    {
+      "id": "L025",
+      "speaker": "nadia",
+      "emotion": "serious",
+      "vo": "Mostly one miner. In 2013, researcher Sergio Demián Lerner found a pattern in the early blocks.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              760,
+              366,
+              1.32
+            ],
+            "to": [
+              760,
+              366,
+              1.4
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 122.46,
+      "t_end": 128.94
+    },
+    {
+      "id": "L026",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "It's called the Patoshi pattern. It points to one miner collecting about 1.1 million bitcoin.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "vault",
+              "x": 700,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.2,
+              "anim": "pop"
+            },
+            {
+              "kind": "label",
+              "tag": "PATOSHI MINER",
+              "num": "~1.1M BTC",
+              "x": 1050,
+              "y": 520,
+              "at": 0.3,
+              "align": "left",
+              "color": "#B07A26",
+              "size": 110
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: COINTELEGRAPH · SEP 2026",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "vault",
+              "x": 700,
+              "y": 540,
+              "at": 0,
+              "scale": 1.2,
+              "anim": "pop",
+              "instant": true
+            },
+            {
+              "kind": "label",
+              "tag": "PATOSHI MINER",
+              "num": "~1.1M BTC",
+              "x": 1050,
+              "y": 520,
+              "at": 0,
+              "align": "left",
+              "color": "#B07A26",
+              "size": 110,
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: COINTELEGRAPH · SEP 2026",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 128.94,
+      "t_end": 135.02
+    },
+    {
+      "id": "L027",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "Most people think that miner was Satoshi. But it has never been proven.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 5.03,
+      "t_start": 135.02,
+      "t_end": 140.33
+    },
+    {
+      "id": "L028",
+      "speaker": "kael",
+      "emotion": "skeptical",
+      "vo": "Okay. So what did Satoshi spend it on?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 140.33,
+      "t_end": 143.71
+    },
+    {
+      "id": "L029",
+      "speaker": "nadia",
+      "emotion": "laughing",
+      "vo": "Almost nothing. The best-known coins Satoshi moved were ten bitcoin, sent to another programmer in January 2009.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "smirk"
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "KNOWN SPENT",
+              "num": "10 BTC",
+              "x": 1240,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#3BA55C"
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              1125,
+              470,
+              1.14
+            ],
+            "to": [
+              1125,
+              470,
+              1.18
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "smirk"
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "KNOWN SPENT",
+              "num": "10 BTC",
+              "x": 1240,
+              "y": 430,
+              "at": 0,
+              "align": "left",
+              "color": "#3BA55C",
+              "instant": true
+            }
+          ],
+          "at": 3.4
+        }
+      ],
+      "vo_len": 6.58,
+      "t_start": 143.71,
+      "t_end": 150.57
+    },
+    {
+      "id": "L030",
+      "speaker": "kael",
+      "emotion": "curious",
+      "vo": "But what was one bitcoin even worth back then?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 150.57,
+      "t_end": 154.34
+    },
+    {
+      "id": "L031",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "Almost nothing. In May 2010, a programmer in Florida paid ten thousand bitcoin for two pizzas.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "map-us",
+          "cam": {
+            "from": [
+              1200,
+              700,
+              1.4
+            ],
+            "to": [
+              1250,
+              760,
+              1.6
+            ]
+          },
+          "opts": {
+            "highlight": {
+              "Florida": "#B07A26"
+            }
+          },
+          "items": [
+            {
+              "kind": "pin",
+              "lon": -81.66,
+              "lat": 30.33,
+              "at": 0.3,
+              "side": "left",
+              "label": "FLORIDA · MAY 2010"
+            }
+          ]
+        },
+        {
+          "set": "map-us",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "opts": {
+            "highlight": {
+              "Florida": "#B07A26"
+            }
+          },
+          "items": [
+            {
+              "kind": "pin",
+              "lon": -81.66,
+              "lat": 30.33,
+              "at": 0,
+              "side": "left",
+              "label": "FLORIDA · MAY 2010",
+              "instant": true
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 154.34,
+      "t_end": 160.81
+    },
+    {
+      "id": "L032",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "Those coins were worth about forty-one dollars.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "pizza",
+              "x": 660,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.3,
+              "anim": "pop"
+            },
+            {
+              "kind": "label",
+              "tag": "10,000 BTC IN 2010",
+              "num": "$41",
+              "x": 1050,
+              "y": 520,
+              "at": 0.3,
+              "align": "left",
+              "color": "#3BA55C"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: AP VIA FORTUNE · MAY 2025",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 160.81,
+      "t_end": 163.8
+    },
+    {
+      "id": "L033",
+      "speaker": "kael",
+      "emotion": "alarmed",
+      "vo": "And today?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "shock"
+            }
+          ]
+        }
+      ],
+      "vo_len": 0.77,
+      "t_start": 163.8,
+      "t_end": 164.85
+    },
+    {
+      "id": "L034",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "At this month's prices, about four hundred and seventy million dollars.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "pull",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "pizza",
+              "x": 660,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.3,
+              "anim": "pop"
+            },
+            {
+              "kind": "label",
+              "tag": "SAME COINS, DEC 2026",
+              "num": "$470M",
+              "x": 1050,
+              "y": 520,
+              "at": 0.3,
+              "align": "left",
+              "color": "#D62828"
+            },
+            {
+              "kind": "source",
+              "text": "ESTIMATE: 10,000 x ~$47,000 · FORTUNE, DEC 2026",
+              "at": 0.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.26,
+      "t_start": 164.85,
+      "t_end": 169.39
+    },
+    {
+      "id": "L035",
+      "speaker": "kael",
+      "emotion": "laughing",
+      "vo": "The most expensive pizza in history.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "smirk"
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.32,
+      "t_start": 169.39,
+      "t_end": 171.99
+    },
+    {
+      "id": "L036",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "So who was Satoshi? Let's look at the clues.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 171.99,
+      "t_end": 175.76
+    },
+    {
+      "id": "L037",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "On one early profile, Satoshi said they lived in Japan, with a birthday in April 1975.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "map-world",
+          "cam": {
+            "from": [
+              1500,
+              420,
+              1.5
+            ],
+            "to": [
+              1540,
+              420,
+              1.7
+            ]
+          },
+          "items": [
+            {
+              "kind": "pin",
+              "lon": 139.69,
+              "lat": 35.69,
+              "at": 0.3,
+              "side": "left",
+              "label": "JAPAN?",
+              "world": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: P2P FOUNDATION PROFILE",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "map-world",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "pin",
+              "lon": 139.69,
+              "lat": 35.69,
+              "at": 0,
+              "side": "left",
+              "label": "JAPAN?",
+              "world": true,
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: P2P FOUNDATION PROFILE",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 175.76,
+      "t_end": 182.23
+    },
+    {
+      "id": "L038",
+      "speaker": "nadia",
+      "emotion": "skeptical",
+      "vo": "But the first block quotes a British newspaper. Some read that as a hint of Britain.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "map-world",
+          "cam": "pull",
+          "items": [
+            {
+              "kind": "pin",
+              "lon": 139.69,
+              "lat": 35.69,
+              "at": 0,
+              "side": "left",
+              "label": "JAPAN?",
+              "world": true
+            },
+            {
+              "kind": "pin",
+              "lon": -0.13,
+              "lat": 51.5,
+              "at": 0.8,
+              "side": "right",
+              "label": "BRITAIN?",
+              "world": true
+            }
+          ]
+        },
+        {
+          "set": "map-world",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "pin",
+              "lon": 139.69,
+              "lat": 35.69,
+              "at": 0,
+              "side": "left",
+              "label": "JAPAN?",
+              "world": true,
+              "instant": true
+            },
+            {
+              "kind": "pin",
+              "lon": -0.13,
+              "lat": 51.5,
+              "at": 0,
+              "side": "right",
+              "label": "BRITAIN?",
+              "world": true,
+              "instant": true
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 182.23,
+      "t_end": 188.7
+    },
+    {
+      "id": "L039",
+      "speaker": "kael",
+      "emotion": "curious",
+      "vo": "So which is it? Japan or Britain?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 188.7,
+      "t_end": 191.69
+    },
+    {
+      "id": "L040",
+      "speaker": "vance",
+      "emotion": "skeptical",
+      "vo": "Maybe neither. A profile and a headline prove nothing. Satoshi could be one person, or a group.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              760,
+              366,
+              1.32
+            ],
+            "to": [
+              760,
+              366,
+              1.4
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ],
+          "at": 3.4
+        }
+      ],
+      "vo_len": 6.58,
+      "t_start": 191.69,
+      "t_end": 198.55
+    },
+    {
+      "id": "L041",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "Over the years, journalists have pointed at several people. None has been proven to be Satoshi.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 620,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "kael",
+              "x": 1300,
+              "y": 905,
+              "scale": 1
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.15
+            ],
+            "to": [
+              960,
+              560,
+              1.2
+            ]
+          },
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 620,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "kael",
+              "x": 1300,
+              "y": 905,
+              "scale": 1
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 198.55,
+      "t_end": 205.03
+    },
+    {
+      "id": "L042",
+      "speaker": "vance",
+      "emotion": "serious",
+      "vo": "One man claimed the title himself for years. In 2024, a UK High Court judge ruled he was not Satoshi.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "map-world",
+          "cam": {
+            "from": [
+              930,
+              380,
+              1.5
+            ],
+            "to": [
+              930,
+              370,
+              1.7
+            ]
+          },
+          "items": [
+            {
+              "kind": "pin",
+              "lon": -0.13,
+              "lat": 51.5,
+              "at": 0.3,
+              "side": "right",
+              "label": "HIGH COURT · LONDON",
+              "world": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: DAWN / AFP · MARCH 2024",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "map-world",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "pin",
+              "lon": -0.13,
+              "lat": 51.5,
+              "at": 0,
+              "side": "right",
+              "label": "HIGH COURT · LONDON",
+              "world": true,
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: DAWN / AFP · MARCH 2024",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 4
+        }
+      ],
+      "vo_len": 7.74,
+      "t_start": 205.03,
+      "t_end": 213.05
+    },
+    {
+      "id": "L043",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "The judge called the evidence overwhelming, and suggested Satoshi was more likely a group of people.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "source",
+              "text": "SOURCE: MORGAN LEWIS SUMMARY OF THE JUDGMENT · MAY 2024",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              760,
+              366,
+              1.32
+            ],
+            "to": [
+              760,
+              366,
+              1.4
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "source",
+              "text": "SOURCE: MORGAN LEWIS SUMMARY OF THE JUDGMENT · MAY 2024",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 213.05,
+      "t_end": 219.52
+    },
+    {
+      "id": "L044",
+      "speaker": "kael",
+      "emotion": "alarmed",
+      "vo": "So someone said he invented Bitcoin, and a court said no?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "shock"
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.26,
+      "t_start": 219.52,
+      "t_end": 224.06
+    },
+    {
+      "id": "L045",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "Exactly. Anyone can claim to be Satoshi. Proving it is much harder.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 224.06,
+      "t_end": 228.99
+    },
+    {
+      "id": "L046",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "Real proof would be simple. Move one of those early coins, or sign a message with Satoshi's keys.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coinbtc",
+              "x": 960,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.4,
+              "anim": "float"
+            }
+          ]
+        },
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coinbtc",
+              "x": 960,
+              "y": 540,
+              "at": 0,
+              "scale": 1.4,
+              "anim": "float",
+              "instant": true
+            }
+          ],
+          "at": 3.6
+        }
+      ],
+      "vo_len": 6.97,
+      "t_start": 228.99,
+      "t_end": 236.23
+    },
+    {
+      "id": "L047",
+      "speaker": "kael",
+      "emotion": "curious",
+      "vo": "And that's never happened?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.55,
+      "t_start": 236.23,
+      "t_end": 238.06
+    },
+    {
+      "id": "L048",
+      "speaker": "vance",
+      "emotion": "serious",
+      "vo": "Not in any way anyone has verified.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 238.06,
+      "t_end": 241.05
+    },
+    {
+      "id": "L049",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "Satoshi's last public forum post came on December 12th, 2010.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "office",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "chip",
+              "text": "DECEMBER 12, 2010",
+              "x": 48,
+              "y": 44,
+              "at": 0.1
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 241.05,
+      "t_end": 245.2
+    },
+    {
+      "id": "L050",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "In April 2011, an email to a developer said: I've moved on to other things.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "email",
+              "x": 960,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.5,
+              "anim": "slide",
+              "from": 1400
+            },
+            {
+              "kind": "chip",
+              "text": "APRIL 2011",
+              "x": 48,
+              "y": 44,
+              "at": 0.1
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: COINTELEGRAPH · APRIL 2024",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "email",
+              "x": 960,
+              "y": 540,
+              "at": 0,
+              "scale": 1.5,
+              "anim": "slide",
+              "from": 1400,
+              "instant": true
+            },
+            {
+              "kind": "chip",
+              "text": "APRIL 2011",
+              "x": 48,
+              "y": 44,
+              "at": 0,
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: COINTELEGRAPH · APRIL 2024",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 245.2,
+      "t_end": 251.29
+    },
+    {
+      "id": "L051",
+      "speaker": "vance",
+      "emotion": "laughing",
+      "vo": "In one of those last emails, Satoshi also asked not to be turned into a mysterious figure.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "smirk"
+            }
+          ],
+          "items": [
+            {
+              "kind": "source",
+              "text": "SOURCE: FORKLOG · DEC 2025",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              760,
+              366,
+              1.32
+            ],
+            "to": [
+              760,
+              366,
+              1.4
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "smirk"
+            }
+          ],
+          "items": [
+            {
+              "kind": "source",
+              "text": "SOURCE: FORKLOG · DEC 2025",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3.4
+        }
+      ],
+      "vo_len": 6.58,
+      "t_start": 251.29,
+      "t_end": 258.15
+    },
+    {
+      "id": "L052",
+      "speaker": "kael",
+      "emotion": "laughing",
+      "vo": "Well. That didn't work.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "smirk"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.55,
+      "t_start": 258.15,
+      "t_end": 259.98
+    },
+    {
+      "id": "L053",
+      "speaker": "kael",
+      "emotion": "skeptical",
+      "vo": "Just like that? Walked away from the whole thing?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.48,
+      "t_start": 259.98,
+      "t_end": 263.74
+    },
+    {
+      "id": "L054",
+      "speaker": "vance",
+      "emotion": "warm",
+      "vo": "Handed it to the community and went quiet. Fifteen years later, still quiet.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 620,
+              "y": 905,
+              "scale": 1
+            },
+            {
+              "who": "kael",
+              "x": 1300,
+              "y": 905,
+              "scale": 1
+            }
+          ]
+        }
+      ],
+      "vo_len": 5.03,
+      "t_start": 263.74,
+      "t_end": 269.06
+    },
+    {
+      "id": "L055",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "Now watch what that untouched pile has been worth over time.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 2010.9,
+              "ymax": 160,
+              "amax": 2027,
+              "at": 0.1,
+              "draw": 1.2,
+              "source": "1.1M BTC x BITCOIN PRICE · ESTIMATE",
+              "data": [
+                [
+                  2009,
+                  0
+                ],
+                [
+                  2010.9,
+                  0.00033
+                ],
+                [
+                  2011.9,
+                  0.0044
+                ],
+                [
+                  2012.9,
+                  0.015
+                ],
+                [
+                  2013.91,
+                  1.27
+                ],
+                [
+                  2013.99,
+                  0.83
+                ],
+                [
+                  2016,
+                  0.4
+                ],
+                [
+                  2017.96,
+                  21.8
+                ],
+                [
+                  2018.96,
+                  3.5
+                ],
+                [
+                  2020.99,
+                  32
+                ],
+                [
+                  2021.86,
+                  75.9
+                ],
+                [
+                  2021.99,
+                  51.7
+                ],
+                [
+                  2022.99,
+                  18.2
+                ],
+                [
+                  2024.99,
+                  102
+                ],
+                [
+                  2025.76,
+                  138.7
+                ],
+                [
+                  2026.96,
+                  51.7
+                ]
+              ],
+              "amin": 2009,
+              "xticks": [
+                2009,
+                2012,
+                2015,
+                2018,
+                2021,
+                2024,
+                2027
+              ],
+              "xlabel": "YEAR",
+              "from": 2009,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ]
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.26,
+      "t_start": 269.06,
+      "t_end": 273.59
+    },
+    {
+      "id": "L056",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "At the end of 2013, about eight hundred million dollars.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 2013.99,
+              "ymax": 160,
+              "amax": 2027,
+              "at": 0.1,
+              "draw": 1.8,
+              "source": "1.1M BTC x BITCOIN PRICE · ESTIMATE",
+              "data": [
+                [
+                  2009,
+                  0
+                ],
+                [
+                  2010.9,
+                  0.00033
+                ],
+                [
+                  2011.9,
+                  0.0044
+                ],
+                [
+                  2012.9,
+                  0.015
+                ],
+                [
+                  2013.91,
+                  1.27
+                ],
+                [
+                  2013.99,
+                  0.83
+                ],
+                [
+                  2016,
+                  0.4
+                ],
+                [
+                  2017.96,
+                  21.8
+                ],
+                [
+                  2018.96,
+                  3.5
+                ],
+                [
+                  2020.99,
+                  32
+                ],
+                [
+                  2021.86,
+                  75.9
+                ],
+                [
+                  2021.99,
+                  51.7
+                ],
+                [
+                  2022.99,
+                  18.2
+                ],
+                [
+                  2024.99,
+                  102
+                ],
+                [
+                  2025.76,
+                  138.7
+                ],
+                [
+                  2026.96,
+                  51.7
+                ]
+              ],
+              "amin": 2009,
+              "xticks": [
+                2009,
+                2012,
+                2015,
+                2018,
+                2021,
+                2024,
+                2027
+              ],
+              "xlabel": "YEAR",
+              "from": 2010.9,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$0.8B"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 273.59,
+      "t_end": 277.74
+    },
+    {
+      "id": "L057",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "At the 2017 peak, more than twenty billion.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 2017.96,
+              "ymax": 160,
+              "amax": 2027,
+              "at": 0.1,
+              "draw": 2,
+              "source": "1.1M BTC x BITCOIN PRICE · ESTIMATE",
+              "data": [
+                [
+                  2009,
+                  0
+                ],
+                [
+                  2010.9,
+                  0.00033
+                ],
+                [
+                  2011.9,
+                  0.0044
+                ],
+                [
+                  2012.9,
+                  0.015
+                ],
+                [
+                  2013.91,
+                  1.27
+                ],
+                [
+                  2013.99,
+                  0.83
+                ],
+                [
+                  2016,
+                  0.4
+                ],
+                [
+                  2017.96,
+                  21.8
+                ],
+                [
+                  2018.96,
+                  3.5
+                ],
+                [
+                  2020.99,
+                  32
+                ],
+                [
+                  2021.86,
+                  75.9
+                ],
+                [
+                  2021.99,
+                  51.7
+                ],
+                [
+                  2022.99,
+                  18.2
+                ],
+                [
+                  2024.99,
+                  102
+                ],
+                [
+                  2025.76,
+                  138.7
+                ],
+                [
+                  2026.96,
+                  51.7
+                ]
+              ],
+              "amin": 2009,
+              "xticks": [
+                2009,
+                2012,
+                2015,
+                2018,
+                2021,
+                2024,
+                2027
+              ],
+              "xlabel": "YEAR",
+              "from": 2013.99,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$21.8B"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 277.74,
+      "t_end": 281.12
+    },
+    {
+      "id": "L058",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "At the October 2025 record, about a hundred and thirty-nine billion.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 2025.76,
+              "ymax": 160,
+              "amax": 2027,
+              "at": 0.1,
+              "draw": 2.6,
+              "source": "1.1M BTC x BITCOIN PRICE · ESTIMATE",
+              "data": [
+                [
+                  2009,
+                  0
+                ],
+                [
+                  2010.9,
+                  0.00033
+                ],
+                [
+                  2011.9,
+                  0.0044
+                ],
+                [
+                  2012.9,
+                  0.015
+                ],
+                [
+                  2013.91,
+                  1.27
+                ],
+                [
+                  2013.99,
+                  0.83
+                ],
+                [
+                  2016,
+                  0.4
+                ],
+                [
+                  2017.96,
+                  21.8
+                ],
+                [
+                  2018.96,
+                  3.5
+                ],
+                [
+                  2020.99,
+                  32
+                ],
+                [
+                  2021.86,
+                  75.9
+                ],
+                [
+                  2021.99,
+                  51.7
+                ],
+                [
+                  2022.99,
+                  18.2
+                ],
+                [
+                  2024.99,
+                  102
+                ],
+                [
+                  2025.76,
+                  138.7
+                ],
+                [
+                  2026.96,
+                  51.7
+                ]
+              ],
+              "amin": 2009,
+              "xticks": [
+                2009,
+                2012,
+                2015,
+                2018,
+                2021,
+                2024,
+                2027
+              ],
+              "xlabel": "YEAR",
+              "from": 2017.96,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$139B",
+              "markSide": "left"
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.26,
+      "t_start": 281.12,
+      "t_end": 285.66
+    },
+    {
+      "id": "L059",
+      "speaker": "kael",
+      "emotion": "alarmed",
+      "vo": "That would put Satoshi among the richest people on Earth!",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "shock"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.87,
+      "t_start": 285.66,
+      "t_end": 289.81
+    },
+    {
+      "id": "L060",
+      "speaker": "nadia",
+      "emotion": "serious",
+      "vo": "On paper. Bitcoin swings hard. This month it's down more than sixty percent from that record.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 2026.96,
+              "ymax": 160,
+              "amax": 2027,
+              "at": 0.1,
+              "draw": 2.2,
+              "data": [
+                [
+                  2009,
+                  0
+                ],
+                [
+                  2010.9,
+                  0.00033
+                ],
+                [
+                  2011.9,
+                  0.0044
+                ],
+                [
+                  2012.9,
+                  0.015
+                ],
+                [
+                  2013.91,
+                  1.27
+                ],
+                [
+                  2013.99,
+                  0.83
+                ],
+                [
+                  2016,
+                  0.4
+                ],
+                [
+                  2017.96,
+                  21.8
+                ],
+                [
+                  2018.96,
+                  3.5
+                ],
+                [
+                  2020.99,
+                  32
+                ],
+                [
+                  2021.86,
+                  75.9
+                ],
+                [
+                  2021.99,
+                  51.7
+                ],
+                [
+                  2022.99,
+                  18.2
+                ],
+                [
+                  2024.99,
+                  102
+                ],
+                [
+                  2025.76,
+                  138.7
+                ],
+                [
+                  2026.96,
+                  51.7
+                ]
+              ],
+              "amin": 2009,
+              "xticks": [
+                2009,
+                2012,
+                2015,
+                2018,
+                2021,
+                2024,
+                2027
+              ],
+              "xlabel": "YEAR",
+              "from": 2025.76,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$52B",
+              "markSide": "left"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: ORIGINALPRICING / FORTUNE · DEC 2026",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.07
+            ],
+            "to": [
+              960,
+              560,
+              1.1
+            ]
+          },
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 2026.96,
+              "ymax": 160,
+              "amax": 2027,
+              "at": 0,
+              "draw": 2.2,
+              "data": [
+                [
+                  2009,
+                  0
+                ],
+                [
+                  2010.9,
+                  0.00033
+                ],
+                [
+                  2011.9,
+                  0.0044
+                ],
+                [
+                  2012.9,
+                  0.015
+                ],
+                [
+                  2013.91,
+                  1.27
+                ],
+                [
+                  2013.99,
+                  0.83
+                ],
+                [
+                  2016,
+                  0.4
+                ],
+                [
+                  2017.96,
+                  21.8
+                ],
+                [
+                  2018.96,
+                  3.5
+                ],
+                [
+                  2020.99,
+                  32
+                ],
+                [
+                  2021.86,
+                  75.9
+                ],
+                [
+                  2021.99,
+                  51.7
+                ],
+                [
+                  2022.99,
+                  18.2
+                ],
+                [
+                  2024.99,
+                  102
+                ],
+                [
+                  2025.76,
+                  138.7
+                ],
+                [
+                  2026.96,
+                  51.7
+                ]
+              ],
+              "amin": 2009,
+              "xticks": [
+                2009,
+                2012,
+                2015,
+                2018,
+                2021,
+                2024,
+                2027
+              ],
+              "xlabel": "YEAR",
+              "from": 2026.96,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$52B",
+              "markSide": "left",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: ORIGINALPRICING / FORTUNE · DEC 2026",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3.2
+        }
+      ],
+      "vo_len": 6.19,
+      "t_start": 289.81,
+      "t_end": 296.28
+    },
+    {
+      "id": "L061",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "So the pile is worth about fifty billion today. And it still hasn't moved.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "pull",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 2026.96,
+              "ymax": 160,
+              "amax": 2027,
+              "at": 0.1,
+              "draw": 2,
+              "source": "1.1M BTC x BITCOIN PRICE · ESTIMATE",
+              "data": [
+                [
+                  2009,
+                  0
+                ],
+                [
+                  2010.9,
+                  0.00033
+                ],
+                [
+                  2011.9,
+                  0.0044
+                ],
+                [
+                  2012.9,
+                  0.015
+                ],
+                [
+                  2013.91,
+                  1.27
+                ],
+                [
+                  2013.99,
+                  0.83
+                ],
+                [
+                  2016,
+                  0.4
+                ],
+                [
+                  2017.96,
+                  21.8
+                ],
+                [
+                  2018.96,
+                  3.5
+                ],
+                [
+                  2020.99,
+                  32
+                ],
+                [
+                  2021.86,
+                  75.9
+                ],
+                [
+                  2021.99,
+                  51.7
+                ],
+                [
+                  2022.99,
+                  18.2
+                ],
+                [
+                  2024.99,
+                  102
+                ],
+                [
+                  2025.76,
+                  138.7
+                ],
+                [
+                  2026.96,
+                  51.7
+                ]
+              ],
+              "amin": 2009,
+              "xticks": [
+                2009,
+                2012,
+                2015,
+                2018,
+                2021,
+                2024,
+                2027
+              ],
+              "xlabel": "YEAR",
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$52B",
+              "markSide": "left"
+            }
+          ]
+        },
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.07
+            ],
+            "to": [
+              960,
+              560,
+              1.1
+            ]
+          },
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 2026.96,
+              "ymax": 160,
+              "amax": 2027,
+              "at": 0,
+              "draw": 2,
+              "source": "1.1M BTC x BITCOIN PRICE · ESTIMATE",
+              "data": [
+                [
+                  2009,
+                  0
+                ],
+                [
+                  2010.9,
+                  0.00033
+                ],
+                [
+                  2011.9,
+                  0.0044
+                ],
+                [
+                  2012.9,
+                  0.015
+                ],
+                [
+                  2013.91,
+                  1.27
+                ],
+                [
+                  2013.99,
+                  0.83
+                ],
+                [
+                  2016,
+                  0.4
+                ],
+                [
+                  2017.96,
+                  21.8
+                ],
+                [
+                  2018.96,
+                  3.5
+                ],
+                [
+                  2020.99,
+                  32
+                ],
+                [
+                  2021.86,
+                  75.9
+                ],
+                [
+                  2021.99,
+                  51.7
+                ],
+                [
+                  2022.99,
+                  18.2
+                ],
+                [
+                  2024.99,
+                  102
+                ],
+                [
+                  2025.76,
+                  138.7
+                ],
+                [
+                  2026.96,
+                  51.7
+                ]
+              ],
+              "amin": 2009,
+              "xticks": [
+                2009,
+                2012,
+                2015,
+                2018,
+                2021,
+                2024,
+                2027
+              ],
+              "xlabel": "YEAR",
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$52B",
+              "markSide": "left",
+              "instant": true,
+              "from": 2026.96
+            }
+          ],
+          "at": 2.8
+        }
+      ],
+      "vo_len": 5.42,
+      "t_start": 296.28,
+      "t_end": 301.98
+    },
+    {
+      "id": "L062",
+      "speaker": "kael",
+      "emotion": "skeptical",
+      "vo": "How do we even know it hasn't moved?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 301.98,
+      "t_end": 305.36
+    },
+    {
+      "id": "L063",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "The blockchain is public. Researchers watch the coins tied to that early miner. They haven't been spent.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "source",
+              "text": "SOURCE: COINTELEGRAPH · SEP 2026",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              760,
+              366,
+              1.32
+            ],
+            "to": [
+              760,
+              366,
+              1.4
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "source",
+              "text": "SOURCE: COINTELEGRAPH · SEP 2026",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3.4
+        }
+      ],
+      "vo_len": 6.58,
+      "t_start": 305.36,
+      "t_end": 312.22
+    },
+    {
+      "id": "L064",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "Every so often, very old coins wake up, and people panic.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "map-world",
+          "cam": "pull"
+        }
+      ],
+      "vo_len": 4.26,
+      "t_start": 312.22,
+      "t_end": 316.76
+    },
+    {
+      "id": "L065",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "In 2020, fifty coins mined in early 2009 moved. Researchers said they weren't from the Patoshi miner.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coinbtc",
+              "x": 700,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.1,
+              "anim": "pop"
+            },
+            {
+              "kind": "label",
+              "tag": "MOVED IN MAY 2020",
+              "num": "50 BTC",
+              "x": 1050,
+              "y": 520,
+              "at": 0.3,
+              "align": "left",
+              "color": "#1D6FB8"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: DECRYPT · 2020",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coinbtc",
+              "x": 700,
+              "y": 540,
+              "at": 0,
+              "scale": 1.1,
+              "anim": "pop",
+              "instant": true
+            },
+            {
+              "kind": "label",
+              "tag": "MOVED IN MAY 2020",
+              "num": "50 BTC",
+              "x": 1050,
+              "y": 520,
+              "at": 0,
+              "align": "left",
+              "color": "#1D6FB8",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: DECRYPT · 2020",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3.4
+        }
+      ],
+      "vo_len": 6.58,
+      "t_start": 316.76,
+      "t_end": 323.62
+    },
+    {
+      "id": "L066",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "This September, six hundred old coins moved. Again, no link to Satoshi's pile was found.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "pull",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coinbtc",
+              "x": 700,
+              "y": 540,
+              "at": 0.2,
+              "scale": 1.1,
+              "anim": "pop"
+            },
+            {
+              "kind": "label",
+              "tag": "MOVED IN SEP 2026",
+              "num": "600 BTC",
+              "x": 1050,
+              "y": 520,
+              "at": 0.3,
+              "align": "left",
+              "color": "#1D6FB8"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: COINTELEGRAPH · SEP 2026",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "coinbtc",
+              "x": 700,
+              "y": 540,
+              "at": 0,
+              "scale": 1.1,
+              "anim": "pop",
+              "instant": true
+            },
+            {
+              "kind": "label",
+              "tag": "MOVED IN SEP 2026",
+              "num": "600 BTC",
+              "x": 1050,
+              "y": 520,
+              "at": 0,
+              "align": "left",
+              "color": "#1D6FB8",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: COINTELEGRAPH · SEP 2026",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 323.62,
+      "t_end": 329.71
+    },
+    {
+      "id": "L067",
+      "speaker": "kael",
+      "emotion": "skeptical",
+      "vo": "So every time, a false alarm.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.32,
+      "t_start": 329.71,
+      "t_end": 332.31
+    },
+    {
+      "id": "L068",
+      "speaker": "kael",
+      "emotion": "curious",
+      "vo": "Why does it even matter who Satoshi is?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 332.31,
+      "t_end": 335.69
+    },
+    {
+      "id": "L069",
+      "speaker": "vance",
+      "emotion": "serious",
+      "vo": "Because about one in every twenty bitcoin that will ever exist sits in that pile.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "SHARE OF ALL 21M",
+              "num": "~5%",
+              "x": 1250,
+              "y": 430,
+              "at": 0.3,
+              "align": "left",
+              "color": "#B07A26"
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              1130,
+              470,
+              1.14
+            ],
+            "to": [
+              1130,
+              470,
+              1.18
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "items": [
+            {
+              "kind": "label",
+              "tag": "SHARE OF ALL 21M",
+              "num": "~5%",
+              "x": 1250,
+              "y": 430,
+              "at": 0,
+              "align": "left",
+              "color": "#B07A26",
+              "instant": true
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 335.69,
+      "t_end": 341.77
+    },
+    {
+      "id": "L070",
+      "speaker": "nadia",
+      "emotion": "serious",
+      "vo": "If it ever moved, markets could panic. Some also worry future quantum computers could crack old wallets like these.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "vault",
+              "x": 960,
+              "y": 520,
+              "at": 0.2,
+              "scale": 1.4,
+              "anim": "pop"
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: CRYPTO.NEWS · DEC 2026",
+              "at": 0.2
+            }
+          ]
+        },
+        {
+          "set": "table",
+          "cam": {
+            "from": [
+              960,
+              540,
+              1.16
+            ],
+            "to": [
+              960,
+              540,
+              1.22
+            ]
+          },
+          "items": [
+            {
+              "kind": "prop",
+              "name": "vault",
+              "x": 960,
+              "y": 520,
+              "at": 0,
+              "scale": 1.4,
+              "anim": "pop",
+              "instant": true
+            },
+            {
+              "kind": "source",
+              "text": "SOURCE: CRYPTO.NEWS · DEC 2026",
+              "at": 0,
+              "instant": true
+            }
+          ],
+          "at": 3.8
+        }
+      ],
+      "vo_len": 7.35,
+      "t_start": 341.77,
+      "t_end": 349.41
+    },
+    {
+      "id": "L071",
+      "speaker": "vance",
+      "emotion": "calm",
+      "vo": "Some say the missing founder is a feature. With no one in charge, no one can be pressured.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              760,
+              366,
+              1.32
+            ],
+            "to": [
+              760,
+              366,
+              1.4
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ],
+          "at": 3.6
+        }
+      ],
+      "vo_len": 6.97,
+      "t_start": 349.41,
+      "t_end": 356.65
+    },
+    {
+      "id": "L072",
+      "speaker": "kael",
+      "emotion": "skeptical",
+      "vo": "And the other side?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            1160,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "kael",
+              "x": 1160,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        }
+      ],
+      "vo_len": 1.55,
+      "t_start": 356.65,
+      "t_end": 358.48
+    },
+    {
+      "id": "L073",
+      "speaker": "nadia",
+      "emotion": "calm",
+      "vo": "Others say a vanished founder with a giant pile of coins is a risk nobody can price.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ]
+        },
+        {
+          "set": "briefing",
+          "cam": {
+            "from": [
+              760,
+              366,
+              1.32
+            ],
+            "to": [
+              760,
+              366,
+              1.4
+            ]
+          },
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "nadia",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2,
+              "face": "skeptical"
+            }
+          ],
+          "at": 3.4
+        }
+      ],
+      "vo_len": 6.58,
+      "t_start": 358.48,
+      "t_end": 365.34
+    },
+    {
+      "id": "L074",
+      "speaker": "vance",
+      "emotion": "serious",
+      "vo": "This isn't financial advice. Bitcoin can fall as fast as it rises.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "focus": [
+            760,
+            430
+          ],
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 760,
+              "y": 930,
+              "scale": 1.2
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.65,
+      "t_start": 365.34,
+      "t_end": 370.27
+    },
+    {
+      "id": "L075",
+      "speaker": "vance",
+      "emotion": "warm",
+      "vo": "So, remember that pile from the start?",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "pull",
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 480,
+              "y": 905,
+              "scale": 0.92
+            },
+            {
+              "who": "nadia",
+              "x": 960,
+              "y": 905,
+              "scale": 0.92
+            },
+            {
+              "who": "kael",
+              "x": 1440,
+              "y": 905,
+              "scale": 0.92
+            }
+          ]
+        }
+      ],
+      "vo_len": 2.71,
+      "t_start": 370.27,
+      "t_end": 373.26
+    },
+    {
+      "id": "L076",
+      "speaker": "vance",
+      "emotion": "warm",
+      "vo": "Fifteen years. Swings of more than a hundred billion dollars. And not one coin touched.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "graph",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 2026.96,
+              "ymax": 160,
+              "amax": 2027,
+              "at": 0.1,
+              "draw": 3.2,
+              "source": "1.1M BTC x BITCOIN PRICE · ESTIMATE",
+              "data": [
+                [
+                  2009,
+                  0
+                ],
+                [
+                  2010.9,
+                  0.00033
+                ],
+                [
+                  2011.9,
+                  0.0044
+                ],
+                [
+                  2012.9,
+                  0.015
+                ],
+                [
+                  2013.91,
+                  1.27
+                ],
+                [
+                  2013.99,
+                  0.83
+                ],
+                [
+                  2016,
+                  0.4
+                ],
+                [
+                  2017.96,
+                  21.8
+                ],
+                [
+                  2018.96,
+                  3.5
+                ],
+                [
+                  2020.99,
+                  32
+                ],
+                [
+                  2021.86,
+                  75.9
+                ],
+                [
+                  2021.99,
+                  51.7
+                ],
+                [
+                  2022.99,
+                  18.2
+                ],
+                [
+                  2024.99,
+                  102
+                ],
+                [
+                  2025.76,
+                  138.7
+                ],
+                [
+                  2026.96,
+                  51.7
+                ]
+              ],
+              "amin": 2009,
+              "xticks": [
+                2009,
+                2012,
+                2015,
+                2018,
+                2021,
+                2024,
+                2027
+              ],
+              "xlabel": "YEAR",
+              "from": 2009,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$52B",
+              "markSide": "left"
+            }
+          ]
+        },
+        {
+          "set": "graph",
+          "cam": {
+            "from": [
+              960,
+              560,
+              1.07
+            ],
+            "to": [
+              960,
+              560,
+              1.1
+            ]
+          },
+          "items": [
+            {
+              "kind": "networth",
+              "upto": 2026.96,
+              "ymax": 160,
+              "amax": 2027,
+              "at": 0,
+              "draw": 3.2,
+              "source": "1.1M BTC x BITCOIN PRICE · ESTIMATE",
+              "data": [
+                [
+                  2009,
+                  0
+                ],
+                [
+                  2010.9,
+                  0.00033
+                ],
+                [
+                  2011.9,
+                  0.0044
+                ],
+                [
+                  2012.9,
+                  0.015
+                ],
+                [
+                  2013.91,
+                  1.27
+                ],
+                [
+                  2013.99,
+                  0.83
+                ],
+                [
+                  2016,
+                  0.4
+                ],
+                [
+                  2017.96,
+                  21.8
+                ],
+                [
+                  2018.96,
+                  3.5
+                ],
+                [
+                  2020.99,
+                  32
+                ],
+                [
+                  2021.86,
+                  75.9
+                ],
+                [
+                  2021.99,
+                  51.7
+                ],
+                [
+                  2022.99,
+                  18.2
+                ],
+                [
+                  2024.99,
+                  102
+                ],
+                [
+                  2025.76,
+                  138.7
+                ],
+                [
+                  2026.96,
+                  51.7
+                ]
+              ],
+              "amin": 2009,
+              "xticks": [
+                2009,
+                2012,
+                2015,
+                2018,
+                2021,
+                2024,
+                2027
+              ],
+              "xlabel": "YEAR",
+              "from": 2026.96,
+              "yticks": [
+                0,
+                40,
+                80,
+                120,
+                160
+              ],
+              "markLabel": "$52B",
+              "markSide": "left",
+              "instant": true
+            }
+          ],
+          "at": 3
+        }
+      ],
+      "vo_len": 5.81,
+      "t_start": 373.26,
+      "t_end": 379.34
+    },
+    {
+      "id": "L077",
+      "speaker": "vance",
+      "emotion": "warm",
+      "vo": "That silence is the only signature Satoshi left.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "table",
+          "cam": "push",
+          "items": [
+            {
+              "kind": "prop",
+              "name": "vault",
+              "x": 960,
+              "y": 520,
+              "at": 0.2,
+              "scale": 1.4,
+              "anim": "pop"
+            }
+          ]
+        }
+      ],
+      "vo_len": 3.1,
+      "t_start": 379.34,
+      "t_end": 382.72
+    },
+    {
+      "id": "L078",
+      "speaker": "kael",
+      "emotion": "laughing",
+      "vo": "The best mystery on the internet. And easily the most expensive.",
+      "elements": [],
+      "shots": [
+        {
+          "set": "briefing",
+          "cam": "push",
+          "opts": {
+            "board": "world"
+          },
+          "cast": [
+            {
+              "who": "vance",
+              "x": 480,
+              "y": 905,
+              "scale": 0.92,
+              "face": "smirk"
+            },
+            {
+              "who": "nadia",
+              "x": 960,
+              "y": 905,
+              "scale": 0.92,
+              "face": "smirk"
+            },
+            {
+              "who": "kael",
+              "x": 1440,
+              "y": 905,
+              "scale": 0.92,
+              "face": "smirk"
+            }
+          ]
+        }
+      ],
+      "vo_len": 4.26,
+      "t_start": 382.72,
+      "t_end": 387.26
+    }
+  ]
+}

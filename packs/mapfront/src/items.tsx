@@ -233,6 +233,53 @@ const PROPS: Record<string, React.FC<{it: any; t: number}>> = {
       ))}
     </g>
   ),
+  paper: ({it}) => (
+    <g>
+      <rect x={-150} y={-200} width={300} height={400} rx={6} fill="#F7F4EC" {...ink} />
+      <text x={0} y={-140} textAnchor="middle" fontFamily={FONT_LABEL} fontWeight={900} fontSize={26} fill={C.navy}>{it.title ?? 'BITCOIN'}</text>
+      {(it.sub ?? ['A PEER-TO-PEER', 'ELECTRONIC CASH SYSTEM']).map((l: string, i: number) => (
+        <text key={i} x={0} y={-112 + i * 20} textAnchor="middle" fontFamily={FONT_LABEL} fontWeight={700} fontSize={16} fill={C.navy}>{l}</text>
+      ))}
+      {Array.from({length: 10}, (_, i) => (
+        <path key={i} d={`M-120 ${-50 + i * 24} L${i % 4 === 3 ? 40 : 120} ${-70 + i * 24}`} stroke={C.grey} strokeWidth={6} strokeLinecap="round" />
+      ))}
+    </g>
+  ),
+  pizza: () => (
+    <g>
+      <circle r={150} fill="#E9A646" {...ink} />
+      <circle r={124} fill="#E06A3A" />
+      <circle r={124} fill="none" stroke="#F3D27A" strokeWidth={10} strokeDasharray="30 14" />
+      {[[-50, -40], [40, -60], [10, 30], [-60, 50], [70, 40], [-10, -90], [80, -10]].map(([x, y], i) => (
+        <circle key={i} cx={x} cy={y} r={17} fill="#B5372A" stroke={C.navy} strokeWidth={2.5} />
+      ))}
+      <path d="M0 0 L0 -150 M0 0 L130 75 M0 0 L-130 75" stroke="#B9742A" strokeWidth={4} />
+    </g>
+  ),
+  coinbtc: () => (
+    <g>
+      <circle r={130} fill="#F2B33D" {...ink} />
+      <circle r={104} fill="none" stroke="#C98A12" strokeWidth={8} />
+      <text x={0} y={52} textAnchor="middle" fontFamily={FONT_LABEL} fontWeight={900} fontSize={150} fill="#fff" stroke={C.navy} strokeWidth={5} paintOrder="stroke">₿</text>
+    </g>
+  ),
+  vault: ({t}) => (
+    <g>
+      <rect x={-200} y={-170} width={400} height={340} rx={24} fill="#5C6B7A" {...ink} />
+      <circle r={120} fill="#47535F" {...ink} />
+      <g transform={`rotate(${Math.sin(t) * 6})`}>
+        <circle r={46} fill="#8A97A4" {...ink} />
+        {[0, 60, 120, 180, 240, 300].map((a) => <path key={a} d="M0 -46 L0 -100" transform={`rotate(${a})`} {...ink} strokeWidth={10} stroke="#8A97A4" />)}
+      </g>
+      <rect x={150} y={-40} width={24} height={80} rx={6} fill="#2E3740" />
+    </g>
+  ),
+  email: () => (
+    <g>
+      <rect x={-180} y={-120} width={360} height={240} rx={14} fill="#F7F4EC" {...ink} />
+      <path d="M-180 -110 L0 30 L180 -110" fill="none" {...ink} />
+    </g>
+  ),
   ledger: () => (
     <g>
       <rect x={-170} y={-120} width={340} height={240} rx={8} fill={C.paper} {...ink} />
@@ -275,12 +322,13 @@ export const NETWORTH: [number, number][] = [
   [0, 0], [11, 0.000000115], [21, 0.00002], [26, 0.00014], [30, 0.001], [38, 0.025], [43, 0.034], [44, 0.019],
   [47, 0.067], [48, 0.1], [52, 0.25], [56, 1], [59, 3.6], [77, 62], [88, 84], [90, 84.5], [95, 148], [96, 157.5],
 ];
-const valueAt = (age: number) => {
-  for (let i = 1; i < NETWORTH.length; i++) {
-    const [a0, v0] = NETWORTH[i - 1], [a1, v1] = NETWORTH[i];
+const valueAt = (age: number, data: [number, number][] = NETWORTH) => {
+  if (age <= data[0][0]) return data[0][1];
+  for (let i = 1; i < data.length; i++) {
+    const [a0, v0] = data[i - 1], [a1, v1] = data[i];
     if (age <= a1) return v0 + ((v1 - v0) * (age - a0)) / (a1 - a0);
   }
-  return NETWORTH.at(-1)![1];
+  return data.at(-1)![1];
 };
 const money = (b: number) => (b >= 1 ? `$${b >= 10 ? b.toFixed(0) : b.toFixed(1)}B` : b >= 0.001 ? `$${(b * 1000).toFixed(b >= 0.01 ? 0 : 1)}M` : b >= 0.000001 ? `$${Math.round(b * 1e6)}K` : `$${(b * 1e9).toFixed(0)}`);
 
@@ -288,16 +336,19 @@ export const NetWorth: React.FC<{it: any; c: ItemCtx}> = ({it, c}) => {
   const X0 = 230, X1 = 1760, Y0 = 860, Y1 = 170;
   const ymax: number = it.ymax ?? 160; // $ billions at the top of the axis
   const amax: number = it.amax ?? 100;
-  const ax = (a: number) => X0 + ((X1 - X0) * a) / amax;
+  const data: [number, number][] = it.data ?? NETWORTH;
+  const amin: number = it.amin ?? 0;
+  const ax = (a: number) => X0 + ((X1 - X0) * (a - amin)) / (amax - amin);
   const vy = (v: number) => Y0 - ((Y0 - Y1) * Math.min(v, ymax * 1.08)) / ymax;
   const from: number = it.from ?? it.upto;
   const k = interpolate(c.f, [6, (it.draw ?? 2.2) * c.fps], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
   const upto = from + (it.upto - from) * k;
   const pts: string[] = [];
-  for (let a = 0; a <= upto + 0.001; a += 0.25) pts.push(`${ax(a).toFixed(1)},${vy(valueAt(a)).toFixed(1)}`);
+  const stepA = (amax - amin) / 400;
+  for (let a = amin; a <= upto + 0.001; a += stepA) pts.push(`${ax(a).toFixed(1)},${vy(valueAt(a, data)).toFixed(1)}`);
   const line = pts.join(' ');
   const yTicks: number[] = it.yticks ?? [0, 40, 80, 120, 160];
-  const end = valueAt(upto);
+  const end = valueAt(upto, data);
   const appear = interpolate(c.f, [0, 6], [0, 1], clamp);
   return (
     <g opacity={appear}>
@@ -317,15 +368,15 @@ export const NetWorth: React.FC<{it: any; c: ItemCtx}> = ({it, c}) => {
           <text x={X0 - 18} y={vy(v) + 10} textAnchor="end" fontFamily={FONT_LABEL} fontWeight={700} fontSize={28} fill={D.text}>{money(v)}</text>
         </g>
       ))}
-      {Array.from({length: amax / 10 + 1}, (_, i) => i * 10).map((a) => (
+      {((it.xticks as number[] | undefined) ?? Array.from({length: Math.floor((amax - amin) / 10) + 1}, (_, i) => amin + i * 10)).map((a) => (
         <text key={a} x={ax(a)} y={Y0 + 46} textAnchor="middle" fontFamily={FONT_LABEL} fontWeight={700} fontSize={28} fill={D.text}>{a}</text>
       ))}
-      <text x={X1 + 46} y={Y0 + 46} fontFamily={FONT_LABEL} fontWeight={800} fontSize={26} letterSpacing={3} fill={D.text}>AGE</text>
+      <text x={X1 + 20} y={Y0 + 84} textAnchor="end" fontFamily={FONT_LABEL} fontWeight={800} fontSize={24} letterSpacing={3} fill={D.text}>{it.xlabel ?? 'AGE'}</text>
       <path d={`M${X0} ${Y1 - 30} L${X0} ${Y0} L${X1 + 20} ${Y0}`} fill="none" stroke={D.cyan} strokeWidth={4} strokeLinecap="round" />
       {/* the line */}
       <clipPath id="nwclip"><rect x={X0 - 10} y={Y1 - 60} width={X1 - X0 + 60} height={Y0 - Y1 + 62} /></clipPath>
       <g clipPath="url(#nwclip)">
-        <polygon points={`${ax(0)},${Y0} ${line} ${ax(upto)},${Y0}`} fill={D.amber} opacity={0.14} />
+        <polygon points={`${ax(amin)},${Y0} ${line} ${ax(upto)},${Y0}`} fill={D.amber} opacity={0.14} />
         <polyline points={line} fill="none" stroke={D.amber} strokeWidth={9} strokeLinejoin="round" strokeLinecap="round" />
       </g>
       {/* marker at the current age */}
